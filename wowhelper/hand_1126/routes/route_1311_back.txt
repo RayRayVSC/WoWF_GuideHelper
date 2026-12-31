@@ -1,0 +1,69 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.3333 94.2360 run
+p 51.1689 94.2976 run narrow noedge
+p 51.0954 94.2343 run narrow noedge
+p 51.1079 93.9808 run narrow noedge
+p 51.1211 93.7538 run narrow noedge
+p 51.1341 93.5321 run narrow noedge
+p 51.1471 93.3104 run narrow noedge curve
+p 51.1481 93.2750 run narrow noedge curve
+p 51.1469 93.2397 run narrow noedge curve
+p 51.1380 93.1041 run narrow noedge
+p 51.1291 92.9685 run narrow noedge
+p 51.1141 92.7431 run narrow noedge
+p 51.0991 92.5184 run narrow noedge
+p 51.0841 92.2937 run narrow noedge curve
+p 51.0829 92.2618 run narrow noedge curve
+p 51.0834 92.2299 run narrow noedge curve
+p 51.0949 91.9762 run narrow noedge
+p 51.1683 91.9127 run narrow noedge
+p 51.1775 91.6907 run narrow noedge
+p 51.1867 91.4686 run narrow noedge curve
+p 51.1867 91.4214 run narrow noedge curve
+p 51.1828 91.3745 run narrow noedge curve
+p 51.1751 91.3287 run narrow noedge curve
+p 51.1403 91.1660 run narrow noedge
+p 51.1056 91.0032 run narrow noedge
+p 51.0709 90.8404 run narrow noedge curve
+p 51.0594 90.7964 run narrow noedge curve
+p 51.0444 90.7548 run narrow noedge curve
+p 51.0261 90.7163 run narrow noedge curve
+p 50.9727 90.6176 run narrow noedge
+p 50.8456 90.6176 run narrow noedge
+p 50.7185 90.6176 run narrow noedge
+p 50.5914 90.6176 run narrow noedge
+p 50.5278 90.4525 run narrow noedge curve
+p 50.5103 90.3974 run narrow curve
+p 50.4990 90.3388 run curve
+p 50.4940 90.2783 run narrow noedge curve
+p 50.4879 90.0687 run narrow noedge
+p 50.4819 89.8592 run narrow curve
+p 50.4833 89.7995 run curve
+p 50.4909 89.7408 run curve
+p 50.5045 89.6846 run curve
+p 50.5239 89.6323 run curve
+p 50.5484 89.5851 run curve
+p 50.5776 89.5443 run curve
+p 50.6879 89.4127 run
+p 50.7982 89.2810 run
+p 50.9085 89.1493 run
+p 50.9163 89.1396 run
+p 50.9805 89.0566 run narrow noedge curve
+p 51.0080 89.0151 run narrow noedge curve
+p 51.0309 88.9677 run narrow noedge curve
+p 51.0487 88.9156 run narrow curve
+p 51.0611 88.8601 run curve
+p 51.0947 88.6576 run
+p 51.1283 88.4552 run
+p 51.1619 88.2528 run
+p 51.1633 88.2443 run
+p 51.2005 87.9963 run
+p 51.2377 87.7482 run
+p 51.2749 87.5002 run
+p 51.2782 87.4747 run
+p 51.3009 87.2541 run
+p 51.3236 87.0335 run
+p 51.3460 86.8128 run stop

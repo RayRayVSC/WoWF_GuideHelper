@@ -1,0 +1,92 @@
+id	name	fix
+setup_head	開始安裝。已經有的會略過，隨時可以再執行一次。
+setup_step	〔%s〕%s
+title_game	遊戲資料夾
+title_prepare	第一次出發的準備
+title_private	自己的走路紀錄不進 git
+and	、
+state_there	已經有了
+state_done	完成
+state_skipped	略過
+state_needs_yes	要你決定
+state_missing	還缺
+state_failed	沒有完成
+state_text	：%s
+answer_yes	（按 Enter 同意，輸入 n 略過）
+answer_no	（輸入 y 同意，按 Enter 略過）
+config_bad	沒有寫入。wowhelper\data\nav\config.json 的內容和原本的格式不同（%s）。
+venv_make	建立專案自己的 Python 環境，放在 .venv 資料夾
+venv_other	.venv 資料夾是用 Python %s 建立的，專案要 3.10。把 .venv 改名或刪掉，再執行一次 setup.bat。
+pip_start	下載並安裝 %s 個套件，約 90 MB
+pip_get	下載 %s
+pip_put	安裝下載好的套件
+pip_no_net	連不到網路，套件沒有裝好。接上網路後，再執行一次 setup.bat。
+pip_failed	套件沒有裝好。pip 最後說：%s
+pip_no_load	套件裝好了，但是載入不了（%s）。可能是 Windows 少了 Visual C++ 執行階段：執行 winget install --id Microsoft.VCRedist.2015+.x64 -e，再執行一次 setup.bat。
+needs_packages	要先裝好 Python 套件。執行 .\setup.bat --only packages
+needs_map3d	要先有立體地圖。執行 .\setup.bat --only map3d
+needs_executor	要先有走路執行器。執行 .\setup.bat --only executor
+needs_game	要先知道遊戲資料夾在哪裡。執行 .\setup.bat --only game
+game_saved	%s（已記在 config.json 的 game_dir）
+game_not_there	%s 裡沒有這個遊戲。要的是裡面有 _forever_ 資料夾的那一個。
+game_none	找不到遊戲資料夾。用 --game 指定，例如 .\setup.bat --game "D:\Games\World of Warcraft"
+game_many	找到 %s 個遊戲資料夾：%s。用 --game 指定其中一個。
+game_list	找到這幾個遊戲資料夾：
+game_pick	輸入號碼，或貼上遊戲資料夾的路徑。按 Enter 先略過：
+game_type	找不到遊戲資料夾。貼上它的路徑，裡面要有 _forever_ 資料夾。按 Enter 先略過：
+map3d_no_files	%s 裡沒有遊戲檔案（.build.info），做不出立體地圖。用 --game 指定遊戲資料夾。
+prep_there	第一次出發要用的東西都算好了。
+prep_not_there	第一次出發要用的東西還沒算好，或是地圖、程式更新過了。
+prep_no_packages	缺少 Python 套件（%s）。執行 .\setup.bat --only packages
+prep_roads	%s 整理走過的路
+prep_tracks	%s 整理路上的軌跡
+prep_walker	%s 試排一次去找會走動的人
+prep_shop	%s 試排一次走到店裡的人
+prep_walls	%s 整理牆和障礙物
+prep_failed	沒有完成。第一次出發會多等十幾秒，其他都一樣。詳細紀錄在 %s
+prep_done	第一次出發要用的東西都算好了，用了 %s 秒。
+addon_ask_none	把遊戲插件放進 %s 嗎？只加這一個資料夾，其他插件不動。
+addon_ask_other	遊戲裡的 NavHud 和專案的版本不同。用專案的版本更新 %s 嗎？
+addon_yes	要把遊戲插件放進 %s。同意的話，加上 --addon
+addon_new	已放進 %s。遊戲開著的話，關掉重開才會載入。
+addon_updated	已更新 %s。遊戲開著的話，在遊戲裡輸入 /reload
+addon_no	沒有放進遊戲。少了它，程式讀不到座標和方向，角色走不了。
+addon_no_write	不能寫入 %s。先關掉遊戲再執行一次，或自己把 wowhelper\addon\NavHud 複製過去。
+settings_ok	都對。看的是最近用過的帳號和角色。
+settings_wrong	有 %s 項要改。看的是最近用過的帳號和角色。
+settings_now	%s：現在是 %s
+settings_unset	%s：還沒有設定
+settings_key	選項 → 按鍵綁定，把「%s」設成%s。或在聊天欄輸入 /run SetBinding("%s","%s") SaveBindings(GetCurrentBindingSet())
+settings_run	第一次用 /run，遊戲會問要不要允許自定義腳本，選「是」。
+settings_late	遊戲在登出或 /reload 時才寫下設定。剛改過的話，先輸入 /reload，再執行一次。
+window_no_game	遊戲沒有開啟，還量不到。開著遊戲再執行一次。
+window_ask	遊戲視窗現在是 %s，程式要的是 %s。現在調整嗎？
+window_yes	遊戲視窗現在是 %s，要調成 %s。同意的話，加上 --window
+window_done	已調成 %s
+window_no	遊戲視窗現在是 %s。這個大小沒有量過，程式可能讀錯畫面。
+window_screen	螢幕是 %s，放不下 %s 的遊戲視窗，所以沒有改。其他大小沒有量過，程式可能讀錯畫面。
+window_full	遊戲現在不是視窗模式。選項 → 影像 → 顯示模式，選「視窗模式」，再執行一次。
+window_refused	遊戲視窗沒有變成要的大小，現在是 %s。再執行一次 .\setup.bat --only window
+char_done	已記下現在登入的角色。編號只存在這台電腦的 config.json。
+char_kept	沿用設定裡的角色。現在登入的是另一個。
+char_no_game	遊戲沒有開啟，還讀不到。登入要用的角色，再執行一次。
+char_unread	讀不到角色（%s）。角色要登入，畫面左上角要有一小條色塊，遊戲視窗不能縮到最小。沒有色塊的話，把遊戲關掉重開。
+char_ask	設定裡是另一個角色。改成現在登入的這一個嗎？
+char_yes	設定裡是另一個角色。要改成現在登入的這一個，加上 --character
+private_done	git 會略過 %s 個走路資料檔的變動，自己的走路紀錄和角色編號不會被提交。
+private_none	這個資料夾不是用 git 下載的，不用設定。
+list_head	現在的狀況
+next_head	接下來照順序做
+next_restart	把遊戲關掉重開	新放進去的插件，重開遊戲才會載入。
+end_go	都好了。點兩下 wowhelper\navmenu.bat 就能出發。
+end_again	做完後，再執行一次 setup.bat，它會接著檢查。
+press_enter	按 Enter 關閉這個視窗
+stopped	已中斷。再執行一次就會接著做。
+menu_lacks	實際走路還缺：%s
+menu_ask	現在補齊嗎？
+menu_later	要補的話，執行 .\setup.bat --only %s
+menu_go	按 Enter 打開選單
+bat_python	還沒有 Python 3.10（64 位元）。選一種方法安裝：
+bat_python	1. 打開命令提示字元，執行 winget install --id Python.Python.3.10 -e
+bat_python	2. 從 https://www.python.org/downloads/release/python-31011/ 下載 Windows installer (64-bit) 來安裝
+bat_python	裝好後，再執行一次 setup.bat。

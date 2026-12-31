@@ -1,0 +1,26 @@
+kind	key	text_zh	note
+map	1453	暴風城	
+map	1454	奧格瑪	
+map	1455	鐵爐堡	
+map	1456	雷霆崖	
+map	1457	達納蘇斯	
+map	1458	幽暗城	
+map	1415	東部王國	
+map	1459	奧特蘭克山谷	
+map	1460	戰歌峽谷	
+map	1461	阿拉希盆地	
+map	2521	微風島	
+map	2482	海加爾山	
+map	2652	辛德拉斯	
+title	Barber	理髮師	
+title	Transmogrifier	塑形師	
+title	Supply Officer	軍需官	
+title	Former Paladin of the Silver Hand	前白銀之手聖騎士	
+title	Tailoring Recipes	裁縫配方	
+title	Darkspear Islands Battlemaster	暗矛群島戰場軍官	
+title	Magister	魔導師	
+side	N	北側	
+side	S	南側	
+side	E	東側	
+side	W	西側	
+event	8118	holiday_fireworks	

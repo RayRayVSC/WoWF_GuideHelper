@@ -1,0 +1,23 @@
+# ui_regions_2364x1330.tsv - (talk3, 2026-11-27) where the click pick may left-click, in pixels of the 2364 x 1330 client.
+# kind	x0	y0	x1	y1	name
+# allow = the band a body 2-4.5 yd in front of the character can occupy (critique M2: the proven click 1173.7,647.7
+# and the Zggi body 1125..1235 x 640..1010 lie inside; popups at the top, the options close button, most of the bag
+# area and the action bars lie outside). deny = interface rectangles inside or near the band, measured on
+# logs/nav2/hand_jorgen_328.png, hand_zggi_95.png, hand_zggi_291.png (third-size views and full-size crops) and
+# WowHelperNav.cs NavRegions. A point must lie in an allow rectangle and in no deny rectangle.
+allow	860	420	1560	1075	body_band
+deny	0	0	640	64	navhud_strip
+deny	0	440	800	1180	chat_and_left_icons
+deny	520	760	1010	1065	player_frame_pet_bars_spell_icons
+deny	1550	880	1860	1020	target_frame
+deny	400	1080	1960	1330	cast_bars_action_bars
+deny	1840	0	2364	340	buffs_clock_minimap
+deny	1990	330	2364	1330	quest_tracker
+deny	30	110	820	1100	npc_window_left
+deny	1690	130	1790	180	options_close_button
+# clickpick4b (2026-11-27 night): the owner's layout of that evening, measured on logs/nav2/goldshire_look_1127_2212.png and
+# clickpick_4959_1127_200850_0.png, margin 8 px. The own unit frame (1036..1279 x 959..1063) gets NO row on purpose: a deny
+# rectangle hides its bar edges from the edge detector, the cut above the bottom interface disappears and blind ladder
+# points come back (wowhelper_dev/clickpick4b/NOTES_clickpick4b.md, review). Re-measure when the owner moves frames.
+deny	1101	905	1340	975	pet_frame_1127
+deny	781	905	1040	987	player_buffs_1127

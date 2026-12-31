@@ -1,0 +1,1269 @@
+key	text
+banner_dry	〔環境測試〕不會真的走
+banner_live	〔實際走路〕確認後會真的走
+boat_prompt_title	暴風港 → 黑海岸奧伯丁
+boat_prompt_board	等前往奧伯丁的船剛靠穩，確認舷梯已接上暴風港碼頭，再點「舷梯已接好」。船即將離開時請等下一班。
+boat_prompt_disembark	請看奧伯丁碼頭。船已停穩，舷梯接上目的地碼頭時，點「舷梯已接好」。
+boat_prompt_board_crossed	前往奧伯丁的船停穩、舷梯接好後，請自行走到甲板站定，再點「已通過舷梯」。
+boat_prompt_disembark_crossed	船靠穩後請自行下船，沿固定碼頭朝鎮內走，到約 31.23,41.18 附近站定，再點「已通過舷梯」。
+boat_prompt_ready	舷梯已接好
+boat_prompt_crossed	已通過舷梯
+boat_prompt_cancel	停止這趟航程
+title_main	NPC 選單
+item_city	{city}（{n} 個 NPC）
+item_report	看最近的走路結果
+item_help	使用說明
+item_by_district	依分區找
+item_by_category	依類別找（訓練師、商人……）
+item_search	用名字或稱號搜尋（中文或英文都可以）
+item_all	列出全部 NPC
+crumb_sep	 › 
+district_none	未分區
+district_with_note	{district}（{note}）
+note_multi	好幾個地方都有
+note_border	在分區交界
+note_border_to	離{district}的邊界 {yd} 碼
+note_multi_part	{district} {n} 點
+note_colon	：
+note_near	{district}{dir}
+near_paren	（{near}）
+subplace_tag	［{place}］
+dir_N	北側
+dir_S	南側
+dir_E	東側
+dir_W	西側
+dir_NE	東北側
+dir_NW	西北側
+dir_SE	東南側
+dir_SW	西南側
+cat_other	其他
+list_empty	（這裡沒有 NPC）
+mark_reached	[到過]
+mark_reached_silent	[到過，沒對話]
+mark_reached_lastfail	[到過，上次沒到]
+mark_never	[沒試過]
+mark_unreach	[走不到]
+mark_blocked	[不開放]
+mark_notlisted	[不在清單]
+mark_nodata	[沒有資料]
+class_reached	到過（程式走到並確認過）
+class_never	沒試過
+class_unreach	試過但還走不到
+class_blocked	不能從選單出發
+class_notlisted	走路程式的清單裡沒有他
+class_nodata	這張地圖還沒有走路資料
+title_paren	（{title}）
+roles_sep	、
+list_sep	、
+role_gossip	對話
+role_questgiver	任務
+role_quest	任務
+role_vendor	商人
+role_trainer	訓練師
+role_repair	修理
+role_flightmaster	飛行
+role_spirithealer	靈魂醫者
+role_spiritguide	靈魂指引者
+role_innkeeper	旅店
+role_banker	銀行
+role_petitioner	公會
+role_tabard	外袍
+role_battlemaster	戰場
+role_auctioneer	拍賣
+role_stablemaster	獸欄
+role_barber	理髮
+role_transmogrifier	塑形
+role_roaming	會走動
+page_info	第 {page}/{pages} 頁（PgUp PgDn）
+prompt_line	> 
+typed_number	已輸入編號：{num}（按 Enter 確定）
+msg_bad_number	「{text}」不是 1 到 {n} 之間的編號。
+prompt_search	請輸入名字或稱號的一部分（中文或英文，例如 溫德爾、獵人訓練師），再按 Enter：
+search_crumb	搜尋「{text}」
+prompt_continue	按 Enter 回到選單。
+bye	已離開選單。
+help_text	使用說明\n・navmenu.bat 是實際走路（確認後角色會真的走）；navmenu_dry.bat 是環境測試（不會叫角色走路，只顯示會做什麼）。\n・先選城市，再選「依分區找」「依類別找」或「用名字搜尋」，最後選 NPC。在第一頁也可以直接打 / 搜尋暴風城的 NPC。\n・用 ↑↓ 移動，按 → 或 Enter 進入；← 回上一層；在第一頁按 Esc 會問你要不要離開；q 離開。也可以直接打編號再按 Enter。\n・NPC 清單每一行是名字、稱號、功能、狀態。狀態：走得到、上次沒走到、路線改過（改過之後還沒走過）、還沒走過、走不到、上次沒遇到（會走動的 NPC）、不開放、暫停、無法執行。\n・「依分區找」「依類別找」每一行的數字是「走到過／開放」：你的角色走到過幾位、開放幾位。\n・選了 NPC 之後只有兩項：「出發（走過去並對話）」會自己挑走法，確認畫面第二行寫用的是哪一種；「其他」裡可以自己挑走法，也可以打方括號裡的字母。\n・確認畫面出來後，按 Enter 出發；鍵盤要先安靜一下（至少半秒），所以一直按著 Enter 不會出發。→ 不會出發。\n・走路途中按一次 Ctrl+C 就會要求中止。請等程式放開按鍵，無須再按 y。\n・王座廳有精英攻擊風險。請先按 Enter，再單獨按 y 確認出發。這些目的地不排入無人值守的行程。\n・出發前選單會先看人物：死了、在水裡、在戰鬥、騎著坐騎、聊天框開著、或站在走路程式不能出發的地方（例如運河的釣魚碼頭、法師塔裡），都會先告訴你，什麼都不會啟動；能用立體地圖從人物現在的位置走過去時，按 m。\n・走路程式停下來留下「停機記錄」時，選單會說原因，人物處理好之後按 y 清掉，接著就出發；畫面中斷留下的旗標、上次中止留下的旗標也一樣是看過人物之後按 y。\n・結果一確定就顯示結果畫面，可以先選下一位；選好後按出發，選單會收下上一趟紀錄並執行出發前檢查。要離開請按 q，選單會先記下行程結果。\n・「看最近的走路結果」：先列每一類的人數，再一頁一頁列出每一位的狀態，選一位可以看他的頁面。\n・請在 PowerShell、命令提示字元或 Windows Terminal 裡開；Git Bash 的視窗不能實際走路。\n{stay}
+detail_district	分區：{district}
+detail_roles	功能：{roles}
+detail_starts	可以接的任務：{quests}
+detail_ends	可以交的任務：{quests}
+more_n	……另有 {n} 個
+warn_prefix	！注意：
+warn_never	你的紀錄裡還沒有走到過這個 NPC。目前走不到的 NPC 列在 README.md。
+warn_unreach	程式上次試的時候沒走到這個 NPC{why}，這次很可能還是走不到。
+warn_lastfail	清單上記為到過，但上次重走沒有開到視窗。
+warn_patrol	這個 NPC 會走動，位置不固定。
+warn_event	{event}期間才會在，現在可能不在。
+warn_throne_room	暴風要塞王座廳有致命風險！其他玩家觸發任務時，衛兵可能變成敵對精英龍人。獵人曾在此死亡。請全程留意畫面，遇險按 Ctrl+C 中止走路。
+risk_title	〔高風險行程〕需兩次確認
+risk_first	第一次確認（1/2）　前往「{name}」有遭攻擊的風險。按 Enter 繼續，其他鍵取消。
+risk_second	第二次確認（2/2）　確定冒險前往「{name}」？請輸入 y 確認，按 Enter 或其他鍵取消。
+risk_cancelled	未完成兩次確認，已取消出發。
+action_visit	用走路程式走過去並對話〔A〕
+action_go	只帶人物到他旁邊（不對話）〔T〕
+action_refused	{action}——不能用：{why}
+refuse_map	走路程式目前只能從暴風城出發，{city}還不行。
+refuse_nodata	這張地圖沒有走路資料。
+refuse_notlisted	走路程式的清單裡沒有這個 NPC，送出去也不會走。
+refuse_blocked	這個 NPC 的狀態是 {state}，選單不讓出發。
+refuse_state_skip	這位被標成「略過」，選單不讓出發；要開放的話告訴維護者。
+refuse_state_avoid_area	這個 NPC 在避開區裡面，選單不讓出發。
+refuse_state_event	這個 NPC 只在節慶或活動期間出現，選單不讓出發。
+refuse_nostand	沒有站位，不能只走到旁邊。
+msg_refused	不能出發：{why}
+confirm_title_dry	〔環境測試〕不會真的走
+confirm_title_live	〔實際走路〕按 Enter 出發
+confirm_id	編號 {id}
+confirm_reminder	出發前會先停止 barwatch 和錄製。請讓人物站好並關閉聊天框。途中按一次 Ctrl+C 即要求中止，請等程式放開按鍵。
+confirm_keys	Enter＝出發，← 或 Esc＝回上一頁，q＝離開
+prompt_confirm	直接按 Enter 出發；打 b 再按 Enter 回上一頁：
+dry_done	環境測試：沒有啟動任何程式。實際走路時會執行：
+dry_logged	已記在 {file}
+pre_human_needed	有「要人處理」的檔案 {file}，上次停機還沒處理完，所以不出發。內容：\n{text}
+pre_stop_file	有停止檔 {file}，走路程式會馬上停，所以不出發。
+pre_stop_flag	有中止旗標 {file}（可能是上次中止留下的），走路會馬上停，所以不出發。請先確認沒有別的程式在用它，再自己處理。
+pre_barwatch_stop	{file} 已經存在；這次走完之後，啟動程式會把它刪掉，barwatch 會重新啟動。
+pre_menu_lock	另一個選單（程式編號 {pid}）正在走路，一次只能走一趟。
+pre_stale_lock	找到舊的選單鎖定檔 {file}，那個選單已經結束了，這次會蓋過去。
+pre_proc_unknown	無法讀取正在執行的程式清單，不能確定有沒有別的走路程式在跑，所以不出發。
+pre_busy	有別的走路或操作程式正在執行：{names}。一次只能有一個程式控制角色，所以不出發。
+pre_refused	不出發，原因：
+pre_warn_confirm	上面有注意事項。仍要出發請按 Enter（或 y）；按 n、Esc 或 ← 回上一頁；q 離開選單（→ 不會出發，其他鍵也是回上一頁）。
+pre_warn_confirm_lines	上面有注意事項。仍要出發請直接按 Enter；打 b 再按 Enter 回上一頁，打 q 離開選單：
+pre_warn_not_quiet	注意事項那一頁出來後鍵盤一直有按鍵（可能按住了 Enter），{secs} 秒內都沒有停，這次沒有出發。放開按鍵再選一次。
+pre_warn_line_back	打的是「{text}」，沒有出發。要出發請在注意事項那一頁直接按 Enter。
+live_started	已啟動，走路紀錄寫在 {log}
+live_status	已經過 {secs} 秒：{phase}
+phase_checks	起步檢查中（等聊天框關上、檢查角色）
+phase_planning	排路線
+phase_walking	走路中：第 {leg} 段，約 {yd} 碼
+phase_interact	到了站位，正在開視窗確認
+phase_patrol_wait	已到第 {point} 個候位點，正在等候巡邏 NPC（最多 {limit} 秒）
+phase_patrol_check	正在確認巡邏 NPC 的身分與距離
+phase_round_check	整輪行程正在檢查下一站
+phase_finishing	已有結果，正在結束這趟行程
+phase_done	走路程式已結束
+phase_driver_error	走路程式已退出（結束碼 {code}）
+phase_launcher_error	啟動程序已退出（結束碼 {code}）
+phase_abort_requested	已要求中止，等待走路程式放開按鍵並停下
+phase_abort_reported	走路程式已回報停止，等待啟動程序結束
+phase_abort_wrapper	走路程式已退出，等待啟動程序結束
+phase_abort_ended	已收到停止回覆，啟動程序已結束（結束碼 {code}）
+phase_abort_no_reply	啟動程序已結束（結束碼 {code}），未收到停止回覆
+live_human_needed	停機說明檔 {file} 的內容：
+abort_flag_failed	無法建立中止旗標：{err}
+abort_flag_set	已建立中止旗標 {file}，等走路程式放開按鍵、自己結束。走路程式結束之前，選單會一直留在這個畫面。
+abort_flag_removed	走路程式已結束，中止旗標已移除。
+abort_recorder_note	走完之後的自動錄製可能因為中止旗標而提早結束。
+abort_timeout	等了 60 秒走路程式還沒結束。中止旗標 {file} 還在（刪掉的話角色可能繼續走），選單會繼續等。請看遊戲畫面：可能還有按鍵按著。選單不會強制關掉任何程式。
+verdict_head	結果：{text}
+verdict_reason	原因：{reason}
+verdict_exit	走路程式結束碼 {rc}
+verdict_secs	花了 {secs} 秒
+verdict_yd	走了 {yd} 碼
+verdict_incomplete_note	（紀錄沒有結束行，走路程式可能還沒跑完或被中斷。）
+verdict_dead_note	角色死了，請先看遊戲畫面再決定。
+verdict_other	看不出結果（{verdict}）
+verdict_visited	開到視窗，確認到了
+verdict_silent	人在，但沒有對話
+verdict_no_dialogue	人在，但沒有對話
+verdict_not_found	到了位置，沒看到這個 NPC
+verdict_no_label	沒看到他的名字（可能要先接任務）
+verdict_unreached	走不到
+verdict_failed	沒走到
+verdict_needs_demo	走不到：要有人先帶路示範
+verdict_wrong_npc_answers	走到了，但一直是旁邊的 NPC 回應
+verdict_wrong_floor_suspected	可能在另一層樓
+verdict_skip	沒有執行（狀態是略過）
+verdict_revisit_failed	這一趟沒到（{state}）；清單上仍記為到過
+verdict_nothing	沒有執行：編號不在清單裡，或在避開區
+verdict_hard_stop	停機，要人處理（{word}）
+verdict_dead	角色死亡
+verdict_stopped	已中止
+verdict_editbox	視窗開著，而且輸入框有游標（算到了；請看遊戲畫面）
+verdict_arrived	走到了
+verdict_go_failed	沒走到
+verdict_combat	遇到戰鬥，沒走完
+verdict_refused	沒有起步：{reason}
+verdict_gave_up	沒有起步：等聊天輸入框關上等了 180 秒還沒關
+verdict_usage	沒有起步：啟動指令寫錯
+verdict_nolog	沒有找到走路紀錄
+verdict_incomplete	紀錄還沒結束
+verdict_unknown	看不出結果
+verdict_dryrun	環境測試
+report_title	最近的走路結果（{file}）
+report_map	== {city} ==
+report_norun	選單還沒走過
+report_ok	連兩次走到
+report_notyet	還沒達標
+report_summary	程式到過的 NPC 有 {reach} 個，其中 {ok} 個最近兩次都走到、沒有停機。
+report_stable	判定：穩定（每一個到過的 NPC 最近兩次都走到）。
+report_not_stable	判定：還不穩定。
+report_note	說明：只算這個選單用「用走路程式走過去並對話」（詳細頁的「出發」選到走路程式，或「其他」裡的〔A〕）走的紀錄，和一次走多個 NPC 之後用 --batch-record 記下的紀錄（每個 NPC 算一趟）；用別的方式走的不算。沒有起步的紀錄（沒通過起步檢查、等輸入框逾時、找不到紀錄）不算一次；同一個 NPC 的任何一趟停機都算沒達標。「視窗開著、輸入框有游標」目前算走到，要等維護者決定。
+report_rejudged	有 {rows} 筆記成「這一趟沒到」（revisit_failed）的紀錄，重讀它的走路紀錄檔後是「站到 NPC 身邊、硬目標就是它，但它對這個角色沒有話說」，這份報告算走到（上面標 *；menu_runs.tsv 沒有改寫）：{ids}
+report_rejudge_nolog	有 {rows} 筆 revisit_failed 的紀錄找不到它的走路紀錄檔，沒辦法重讀，仍算沒到：{ids}
+report_tally_title	== {city}：全部開放的 NPC 共 {open} 個（依選單記下的走路結果） ==
+report_tally_counts	  走路程式自己：至少走到一次 {reached} 個；走過但沒走到 {tried} 個；還沒走過 {never} 個（用錄製路線、手動、立體地圖走到的列在下面）
+report_tally_tried_ids	  走過但沒走到：{ids}
+report_tally_more	 ……另外 {n} 個
+report_tally_notopen	  不算開放的：封鎖 {blocked} 個、暫停（等維護者決定）{held} 個、不在清單或沒有資料 {other} 個
+report_tally_goal_done	目標「每一個開放的 NPC 都成功走到過」：已達成（程式走到 {prog} 個，只靠手動路線走到 {hand} 個）。
+report_tally_goal_left	目標「每一個開放的 NPC 都成功走到過」：還差 {left} 個（程式走到 {prog} 個，只靠手動路線走到 {hand} 個）。
+err_no_data	找不到選單資料 {file}。請先執行 python -B npcmenu_build.py 產生資料。
+map_unnamed	地圖 {map}
+confirm_keys_live	Enter 或 y＝出發，←、Esc 或 n＝回上一頁，q＝離開（→ 不會出發）
+prompt_confirm_live	直接按 Enter 出發；打 b 再按 Enter 回上一頁：
+confirm_right_ignored	→ 不會出發。要出發請按 {start}，回上一頁請按 ← 或 Esc。
+confirm_not_quiet	確認畫面出來後鍵盤一直有按鍵（可能按住了 Enter），{secs} 秒內都沒有停，這次沒有出發。放開按鍵再選一次。
+confirm_line_back	打的是「{text}」，沒有出發。要出發請直接按 Enter。
+mark_held	[暫停]
+mark_unknown	[狀態不明]
+class_unknown	走路程式清單上的狀態選單看不懂，不讓出發
+state_empty	（空白）
+refuse_held	這位先暫停；要開放的話告訴維護者。
+hold_throne_room	王座廳有精英攻擊風險，自動行程會跳過。請用選單點名，完成兩次確認後再出發。
+note_override	分區是手動指定的
+note_unverified	位置沒有核對過
+msg_search_empty	「{text}」裡沒有可以找的字（只有標點符號），請換一個名字或稱號。
+warn_unverified_pos	清單座標僅供參考，實際站位可能有偏差。
+warn_side_unknown	資料裡沒有寫他對聯盟友不友善（也可能是怪物），請先看遊戲畫面。
+pre_no_bash	找不到 Git Bash：{file}。沒有它就不能啟動走路程式。
+live_start_failed	啟動失敗：{err}。沒有任何程式在走。
+live_watch_error	顯示進度時出錯（{err}）；選單會繼續等走路程式結束。
+abort_flag_reasserted	啟動程式起步時刪掉了中止旗標，選單已經再建一次 {file}；走路程式一起步就會停下來。
+abort_not_started	走路程式還沒起步（還在起步檢查）。中止旗標會一直留著，走路程式一起步就會停下來。
+abort_already	已經要求中止了，正在等走路程式自己結束。選單不會強制關掉任何程式。
+err_live_no_console	不能用 --live：這個視窗不是 Windows 的主控台（例如 Git Bash 的視窗）。在這種視窗裡按 Ctrl+C 會直接關掉選單和啟動程式，角色卻還會繼續走，沒有人看著。請在 PowerShell、命令提示字元或 Windows Terminal 裡用 navmenu.bat --live 開啟。
+warn_live_no_console	注意：用了 --live-without-console。這個視窗不是 Windows 的主控台，走路途中沒有辦法從選單中止。
+action_hand	照錄好的路線走過去並對話（同一條路線上的 {n} 位一次走完）〔C〕
+mark_hand	[手動路線]
+class_hand	手動路線走到過（走路程式自己還沒走到）
+refuse_hand_noroute	hand_routes.tsv 裡沒有這位 NPC 的路線
+refuse_hand_nostart	hand_routes.tsv 裡這條路線的起點座標不對
+refuse_hand_badscript	手動路線的腳本路徑不在 wowhelper 資料夾裡（不可用絕對路徑或 ..），不執行：{file}
+refuse_hand_noscript	找不到手動路線的腳本：{file}
+hand_go_not_arrived	沒有走到手動路線的起點（結果：{verdict}），腳本不執行。
+hand_started	手動路線的腳本已啟動，輸出記在：{log}
+hand_result_line	  NPC {id}：{verdict}（interact2 result={word}）
+hand_missing	腳本的輸出裡沒有這些 NPC 的結果，沒有記錄：{ids}
+hand_done	手動路線結束（腳本結束碼 {rc}），記下 {n} 位 NPC 的結果；輸出：{log}
+mark_hand_verified	[路線，驗證過]
+refuse_hand_held_mate	同一個路線腳本上有暫停中（等維護者決定）的 NPC：{ids}，整條路線不執行
+detail_hand_route	錄製路線：{script}，起點 {x},{y}；說明：{note}
+detail_hand_first	走路程式自己還走不到他：「出發」會照錄好的路線走（先走到起點，再跑路線腳本，最後沿原路走回起點）
+hand_end_line	路線腳本結束：代碼 {code}（{why}），人物最後的位置 {pos}
+report_tally_hand_verified	  從選單重播錄製路線走到（已驗證）{n} 個：{ids}
+report_tally_hand_unverified	  有錄製路線、手動走到過一次但重播還沒驗證 {n} 個：{ids}
+report_tally_hand_noroute	  手動走到過、但 hand_routes.tsv 沒有路線 {n} 個：{ids}
+report_tally_menu_goal	選單走得到的開放 NPC：{walk} 個（共 {open} 個；和清單上「走得到」同一個算法：最近一次沒走到的、路線改過之後還沒走過的不算）。
+pre_round_running	另一輪批次正在跑（{file}：{mark} {what}），一次只能有一個程式控制角色，所以不出發。要停那一輪請建立 data/npcmenu/ROUND_STOP，等這個檔消失。
+round_ctrl_c_abort	收到 Ctrl+C：這一輪不再開始下一組，已建立中止旗標 {flag} 和 {stop}（下一輪開始之前請先刪掉 {stop}）。
+hand_bw_removed	手動路線做完了，已刪掉 {file}；barwatch_auto 之後可以重新啟動 barwatch。
+hand_bw_absent	手動路線做完了；{file} 本來就不在。
+hand_bw_kept	路線腳本還在跑，{file} 先留著。
+hand_bw_failed	{file} 刪不掉：{err}
+action_mesh	用立體地圖排路線走過去並對話〔M〕
+detail_mesh_missing	立體地圖的檔案找不到，用立體地圖的走法先不能用；在專案根目錄執行 setup.bat 可以產生。
+refuse_mesh_missing	找不到立體地圖的程式或資料：{files}
+refuse_mesh_noscript	找不到立體地圖路線的執行腳本：{file}
+mesh_plan_failed_short	排不出路線（{why}）
+mesh_plan_line	起點 {start}（{kind}），路線長 {len} 碼，一路上升 {up} 碼、下降 {down} 碼，換樓層 {floors} 次，經過門 {doors} 個；NPC 在 {npc}，站位 {stand}
+mesh_kind_known_point	走路程式走得到的已知點
+mesh_kind_given	指定的起點
+mesh_started	立體地圖路線的腳本已啟動，輸出記在：{log}
+mesh_go_not_arrived	沒有走到立體地圖路線的起點（結果：{verdict}），腳本不執行。
+mesh_result_line	  NPC {id}：{verdict}（result={word}）
+mesh_end_line	立體地圖路線結束：代碼 {code}（{why}），人物最後的位置 {pos}，重排路線 {replans} 次
+mesh_noend	立體地圖路線的腳本沒有印出結束行（MESHGO_END，結束碼 {rc}），記為沒走到；最後一行：{last}
+mark_mesh	[立體路線]
+class_mesh	立體地圖路線走到過（走路程式自己還沒走到）
+report_tally_mesh	  立體地圖路線走到 {n} 個（其中 {only} 個只靠立體地圖，程式和手動路線都還沒走到）：{ids}
+report_tally_goal_done_mesh	目標「每一個開放的 NPC 都成功走到過」：已達成（程式走到 {prog} 個，只靠手動路線走到 {hand} 個，只靠立體地圖走到 {mesh} 個）。
+report_tally_goal_left_mesh	目標「每一個開放的 NPC 都成功走到過」：還差 {left} 個（程式走到 {prog} 個，只靠手動路線走到 {hand} 個，只靠立體地圖走到 {mesh} 個）。
+mesh_plan_warn	（排路線的注意事項：{warn}）
+action_seek	主動去找（會走動的 NPC）〔S〕
+detail_seek_missing	主動去找要用的檔案找不到，這個走法先不能用；在專案根目錄執行 setup.bat 可以產生。
+refuse_seek_missing	找不到主動去找要用的程式或資料：{files}
+refuse_seek_notwalker	他不會走動（巡邏路點表和區域走動清單裡都沒有他），請用別的走法（走路程式、錄好的路線或立體地圖）。
+refuse_seek_noscript	找不到主動去找的執行腳本：{file}
+seek_plan_failed	排不出主動去找的走法（{why}），不出發。
+seek_plan_failed_short	排不出走法（{why}）
+seek_noplan_visit	排不出主動去找的走法（{why}），這次改用一般走法。
+seek_failure_planner_exit	規劃程式異常退出
+seek_failure_planner_reply	規劃結果不完整或互相矛盾
+seek_failure_planner_directory	回報的路線資料夾與這一趟不同
+seek_failure_planner_gate	無法確認路線通過安全檢查
+why_plan_unverified_what	這份尋人計畫未通過複查，人物已停止，沒有沿用這份路線。
+why_plan_unverified_do	請從選單重新規劃這位 NPC 的路線。若再次停止，請保留這趟紀錄。
+seek_plan_line	走法：{mode}；起點 {start}（{kind}），從起點接上路線 {approach} 碼，一圈 {loop} 碼，分 {chunks} 段；估計最晚 {worst} 秒內會遇到，時限 {limit} 秒
+seek_mode_loop	逆著他的巡邏圈走一整圈
+seek_mode_line	來回的路掃一趟，再在盡頭等他回來
+seek_mode_area	在他走動的範圍裡繞圈（沒有路點，不保證遇到）
+confirm_mesh_norecord	（結果只由選單記一列 mesh_route；腳本自己的 --hand-record 關掉：MESHGO_RECORD=0）
+seek_started	主動去找的腳本已啟動，輸出記在：{log}
+seek_go_not_arrived	沒有走到主動去找的起點（結果：{verdict}），腳本不執行。
+seek_result_line	  NPC {id}：{verdict}（result={word}）
+seek_end_line	主動去找結束：代碼 {code}（{why}），人物最後的位置 {pos}，走了 {chunks} 段，{secs} 秒
+seek_noend	主動去找的腳本沒有印出結束行（SEEK_END，結束碼 {rc}），記為沒遇到；最後一行：{last}
+note_state_absent	不在這個伺服器（圖片確認）
+note_state_nointeract	在，但不能互動
+note_tag	〔{state}：{note}〕
+detail_note	註記：{state}（{date}）：{note}
+report_tally_seek	  其中主動去找遇到 {n} 個（已算在上一行）：{ids}
+report_tally_goal_absent	  不算圖片確認不在這個伺服器的 {n} 個（{ids}）：開放的 NPC {open} 個，還差 {left} 個（上一行照原樣把他們算在內；哪一行當目標由維護者決定）。
+note_state_timed	定時才出現（現在不在）
+notrun_tag	〔無法執行〕
+list_legend_notrun	灰字＝無法執行（不在這個伺服器或定時才出現）；要恢復，改 data/npcmenu/npc_notes.tsv 他那一列
+refuse_notrun	現在無法執行：{state}
+detail_notrun	這位 NPC 現在無法執行，下面的動作都不會出發。要恢復：改 data/npcmenu/npc_notes.tsv 他那一列（刪掉，或把狀態改成別的）。
+detail_back	返回上一頁（這位現在無法執行）
+report_tally_goal_notrun	  不算現在無法執行的 {n} 個（{parts}）：開放的 NPC {open} 個，還差 {left} 個（上一行照原樣把他們算在內；哪一行當目標由維護者決定）。
+report_notrun_part	{state} {n} 個：{ids}
+report_notrun_sep	；
+status_ok	走得到
+status_new	還沒走過
+status_fail	走不到
+status_shut	不開放
+status_held	暫停
+status_notrun	無法執行
+status_unknown	？
+reason_notrun	{state}
+reason_held	暫停中；要開放的話告訴維護者
+reason_shut_state	清單上是「{state}」
+reason_shut_skip	手動標成略過
+reason_shut_event	節慶或活動時才出現
+reason_shut_avoid_area	在避開區裡
+reason_unknown	走路紀錄讀不到
+reason_fail	試過 {n} 次沒到，最後一次 {t}：{verdict}
+reason_new_never	選單還沒試過
+reason_new_unv	有錄製路線，還沒從選單重播成功
+reason_new_hnr	只有手動走到過，還沒有錄製路線
+reason_new_mesh	只有立體地圖路線走到過
+detail_status	狀態：{word}
+detail_status_why	狀態：{word}（{why}）
+detail_last_reached	最後走到：{t}
+detail_never_reached	最後走到：還沒有走到過
+detail_idline	編號 {id}　{en}
+confirm_crumb	確認
+count_head_walk	走到過
+count_head_open	開放
+count_slash	／
+count_shut	（另 {shut} 個不開放）
+key_sep	　
+key_move	↑↓ 選
+key_enter	→ 進入
+key_back	← 返回
+key_search	/ 搜尋
+key_quit	q 離開
+lkey_num	打編號按 Enter
+lkey_letters	打編號或字母（{letters}）按 Enter
+lkey_back	b 返回
+lkey_search	/名字 搜尋
+lkey_quit	q 離開
+lpage_info	第 {page}/{pages} 頁（n p 換頁）
+item_city_browse	{city}（{n} 個 NPC，還沒開放走路，只能看）
+if_preview_city	{city}（{n} 個 NPC，部分路線可離線預演）
+if_preview_city_note	到 NPC 詳細頁可以離線預演已通過檢查的路線。
+if_preview_unwalked	可離線檢查路線和互動目標
+if_preview_action	離線預演
+if_preview_confirm	從模擬起點沿路線走到「{name}」（編號 {id}），預演抵達後的互動。
+if_preview_result	離線預演完成，共 {points} 個路線點、{yards} 碼。預演已到達站位，模擬互動的目標是 NPC {id}。
+if_preview_failed	離線預演未完成，路線檢查結果為 {reason}。
+if_preview_unavailable	這個目標在目前模式沒有可用的離線路線
+if_walk_city	{city}（{n} 個 NPC，其中 {ready} 位可出發）
+if_walk_city_note	{ready} 位 NPC 有往返路線。選擇標示「可出發」的 NPC，進入詳細頁後按出發。
+status_if_ready	可出發
+if_walk_ready	有經檢查的鐵爐堡路線
+if_walk_no_history	選單尚無前往這位 NPC 的走路紀錄。
+if_walk_way	沿鐵爐堡路線前往 NPC
+if_walk_unavailable	這位 NPC 尚無可正式出發的鐵爐堡往返路線
+if_walk_end	成功開啟對話後，人物會留在 NPC 身邊並保留視窗。
+if_walk_opened	已開啟「{name}」（{id}）的視窗，人物留在他身邊。
+if_walk_failed	未確認開啟「{name}」的視窗。{reason}
+if_error_unknown_start	無法辨認起點。請回到鐵爐堡地鐵到站點（76.41, 51.23）或上一趟抵達的 NPC 站位再出發。地鐵門前（76.93, 51.28）也可出發，路線會先往外走。
+if_error_uncalibrated_minimap	小地圖比例不符。請在鐵爐堡室內把小地圖調到縮放 3，再按出發。
+if_error_wrong_floor	人物所在樓層與路線不符。請回到路線起點所在的樓層再試；地鐵到站點在 76.41, 51.23。
+if_error_wrong_map	人物目前不在鐵爐堡。請抵達鐵爐堡地鐵到站點（76.41, 51.23）再出發。
+if_error_route_changed	路線檔案或接段未通過核對。請先選其他可出發的 NPC，並將下方紀錄交給開發者核對路線。
+if_error_nosoft	遊戲未選到指定的互動對象。請確認 NPC 在附近且可互動，再回到站位重試。
+if_error_safety_latch	前一次走路留下了安全停用紀錄。請查看上次停止原因，確認人物安全，再依選單提示恢復出發。
+if_error_stop_flag	走路已收到停止要求。請確認人物狀態，依選單的停止提示處理後再出發。
+if_error_driver_busy	另一個走路程式正在使用人物。請等它結束後再出發。
+if_error_menu_busy	目前的選單無法取得走路控制權。請等另一個選單的走路結束，再從同一個選單出發。
+if_error_wrong_character	目前角色與走路設定不同。請切換到專案設定的角色再試。
+if_error_no_hud	讀不到人物的位置或狀態。請確認遊戲視窗已顯示並可讀取狀態列，再按出發。
+if_error_editbox	目前正在輸入文字。請關閉輸入欄後再出發。
+if_error_moving	人物仍在移動。請在路線起點站定，再按出發。
+if_error_unsafe_character_state	人物目前狀態不適合走路。請確認人物存活、已下坐騎、已離開戰鬥與水面，再按出發。
+if_error_unknown_window	互動視窗與預期 NPC 不符。請確認人物位置及開啟的視窗，回到已辨認的起點再試。
+if_error_returned	NPC 沒有開啟對話，人物已沿核對過的路線回到原起點。
+if_error_returned_tram	NPC 沒有開啟對話，人物已沿核對過的路線回到鐵爐堡地鐵到站點。
+if_error_no_dialogue	NPC 沒有開啟對話。請先確認人物目前位置，再從已辨認的站位出發。
+if_error_walk_stalled	人物在途中停滯。請查看走路紀錄的最後位置，回到地鐵到站點或上一位 NPC 的站位後再出發。
+if_error_aborted	這次走路已停止。請確認人物的位置後再出發。
+if_error_other	請查看下方走路紀錄，結果代碼為 {code}。
+here_mark	　〔人物在這裡〕
+pos_fail	讀不到人物的位置，所以沒有標示人物在哪裡
+pos_elsewhere	人物不在選單上的城裡（地圖 {map}）
+pos_busy	有一趟走路正在進行，所以這次沒有讀人物的位置
+pos_district	人物在：{district}
+pos_district_unknown	位置不明
+browse_note	{city}還沒開放走路：可以看清單、搜尋、看詳細資料，不能出發
+count_browse	{n} 個 NPC
+status_browse	還沒開放
+reason_browse	{city}還沒開放走路
+refuse_browse	{city}還沒開放走路
+col_name	名字
+col_quest_count	任務數
+col_title	稱號
+col_roles	功能
+col_status	狀態
+class_head	── {label} ──
+class_head_last	── 不開放、暫停、無法執行 ──
+class_none	其他
+detail_go	出發（走過去並對話）
+detail_other	其他
+other_crumb	其他
+way_hand	走法：照錄好的路線
+way_visit	走法：走路程式
+way_mesh	走法：用立體地圖從人物現在的位置走過去
+way_seek	走法：主動去找（他會走動，程式沿他的路線逆著跑去遇他）
+refuse_noway	還沒有可以用的走法（{why}）
+why_what_label	發生什麼事：{text}
+why_do_label	你可以：{text}
+why_raw_label	程式的原話：
+why_raw_label_unknown	原因：
+note_start_head	上一次停機留下的停機記錄還在，所以還不能出發。
+note_text_label	停機記錄的內容：
+note_blocks	它還在的時候，出發前選單會先問你。
+note_question	人物處理好了嗎？按 y 清除這個停機記錄，之後就能再出發；按 o 看程式的原話；按 n 先留著。
+note_prompt_line	人物處理好了就打 y 再按 Enter，清除停機記錄；打 o 看程式的原話；直接按 Enter 或打其他字會先留著：
+note_enter_ignored	Enter 不會清除停機記錄。處理好了請按 y，先留著請按 n 或 Esc。
+note_right_ignored	→ 不會清除停機記錄。處理好了請按 y，先留著請按 n 或 Esc。
+note_kept_flash	沒有出發：停機記錄還在。人物處理好之後，再選一次出發，按 y 清除。
+note_gate_cleared	停機記錄已清除，接著出發。
+why_nogo_fishing_dock_what	人物站在禁區（運河的釣魚碼頭）裡。那裡的石階通到水裡，程式不在裡面起步。
+why_nogo_fishing_dock_do	請把人物走上石階、回到運河邊的步道，再出發。
+why_nogo_bank_ropes_what	人物站在禁區（銀行大廳的排隊繩那一帶）裡。繩子圍成很多小道，程式在那裡會一直撞到，所以不在裡面起步。
+why_nogo_bank_ropes_do	請把人物走出排隊繩、站到大廳門口或街上，再出發。
+why_nogo_canal_water_what	人物站在禁區（運河的水邊，以前有人溺水的地方）裡，程式不在裡面起步。
+why_nogo_canal_water_do	請把人物帶上岸、回到運河邊的步道，再出發。
+why_nogo_field_what	人物站在禁區（程式以前在這裡撞到東西、自己記下的障礙區）裡，程式不在裡面起步。
+why_nogo_field_do	請把人物往旁邊走開幾步、站到空曠的街上，再出發。
+why_nogo_what	人物站在走路程式的禁區裡，程式不在禁區裡起步。
+why_nogo_do	請把人物走出這一區、回到街上，再出發。
+why_offgraph_what	人物站的地方走路程式不認得（例如樓上、沒走過的店裡）。
+why_offgraph_do	請先把人物帶回走過的街道，再從選單直接出發。
+why_levels_what	人物在有好幾層的地方（例如法師塔）裡，程式找不到從這裡出去的路。
+why_levels_do	請把人物走出這個地方、回到街上，再出發。
+why_moving_what	出發的時候人物在動（可能有人正在操作人物），程式不起步。
+why_moving_do	請讓人物站著不動、手離開鍵盤和滑鼠，再出發。
+why_editbox_what	聊天框或輸入框開著（游標在裡面）。程式為了不讓按鍵打進聊天框，沒有起步，或在半路停下來了。
+why_editbox_do	請在遊戲裡按 Esc 或 Enter 關掉聊天框或輸入框；人物停在半路的話，先看一下它在哪裡，再出發。
+why_waitgaveup_what	等了 3 分鐘，人物一直在動或聊天框一直開著，程式沒有起步。
+why_waitgaveup_do	請關掉聊天框、讓人物站著不動，再出發。
+why_window_what	人物面前有視窗開著（商人、訓練師或對話的視窗），腳本不敢繼續。
+why_window_do	請在遊戲裡按 Esc 關掉視窗，再出發。
+why_capture_what	遊戲畫面擷取得太慢（每秒張數太低），程式看不清楚，所以沒有起步，或在半路停下來了。
+why_capture_do	請確認遊戲視窗沒有縮小、螢幕沒有關掉或睡眠；人物停在半路的話，先看一下它在哪裡，再出發。
+why_barwatch_what	快捷列監控 barwatch 沒有在時限內結束，程式不能和它同時按鍵。
+why_barwatch_do	請等幾秒讓 barwatch 結束（或把它關掉），再出發。
+why_blindgap_what	上一次走路時畫面中斷過，程式放開了所有按鍵並留下旗標檔。
+why_blindgap_do	請在遊戲畫面看一下人物在哪裡、有沒有在水邊或掉下去；選單會問你人物有沒有事，按 y 就把旗標清掉。
+why_stopfile_what	有停止檔或中止旗標，走路停下來了（如果是你按了 Ctrl+C，這是正常的）。
+why_stopfile_do	確認是誰放的停止檔；不需要了就刪掉，再出發。
+why_stopnote_what	上一次停機留下的停機記錄還在，走路程式不肯出發。
+why_stopnote_do	人物處理好之後，在選單裡按 y 清除停機記錄，再出發。
+why_noroute_what	走到一半卡住，或找不到路走過去。
+why_no_link_what	從人物目前的位置接不上通往目的地的已知道路，程式沒有嘗試走這段。
+why_no_link_do	請先回到走過的街道再出發。若仍找不到路，可以補錄缺少的路段。
+why_noroute_do	請看一下人物卡在哪裡，把它帶到開闊的街上，再出發；一直卡在同一個地方就告訴維護者。
+why_takenover_what	人物不在路線的起點，或走的時候離路線太遠，程式沒有繼續走。可能是路上被東西擋開，或有人動了人物。
+why_takenover_do	請看一下人物在哪裡，把它帶回起點附近的街上、站著別動，再出發；你自己在操作的話，操作完再出發。
+why_notseen_what	到了 NPC 附近，但沒看到他，或對話的時候看丟了他。
+why_notseen_do	他可能剛好走開或被擋住。等一下再出發一次；一直看不到就告訴維護者。
+why_stand_far_what	停下來的位置離{name} {d} 碼，太遠了，開不了對話。
+why_stand_far_do	這是路線的站位要調整，請告訴維護者是哪一位 NPC；人物不用特別處理。
+why_notback_what	見過 NPC（或試過了），但回程沒有走回起點。
+why_notback_do	請看一下人物在哪裡，把它帶回街上，再出發。
+why_timelimit_what	走了太久還沒到，腳本自己停下來了。
+why_timelimit_do	請看一下人物在哪裡，把它帶回街上，再出發。
+why_flags_what	人物在掉落、游泳或死亡，或是有人動了人物，腳本馬上停下來。
+why_flags_do	請先看遊戲畫面：在水裡就先上岸，死了就先復活，然後把人物帶回街上再出發。
+why_combat_what	路上遇到戰鬥，程式停下來了。
+why_combat_do	請先在遊戲裡處理戰鬥，確定安全之後再出發。
+why_dead_what	人物死了（或已經是靈魂），走路程式停下來了。
+why_dead_do	請先看遊戲畫面。在選單再按一次「出發」，選單會先告訴你人物現在的狀態，也可以讓程式跑回屍體；或自己復活之後再出發。
+why_water_what	前面有水，程式為了安全停下來了。
+why_water_do	請看一下人物的位置，離開水邊再出發；同一個地方一直這樣就告訴維護者。
+why_hud_what	讀不到遊戲畫面上的狀態列（遊戲視窗可能縮小了、換了角色，或人物不在遊戲裡）。
+why_hud_do	請確認遊戲開著、人物在遊戲裡、視窗沒有縮小，再出發。
+why_map_what	人物不在暴風城，程式只會在暴風城裡走。
+why_map_do	請先把人物帶回暴風城，再出發。
+why_busy_what	有別的程式正在控制人物（或舊的程式還沒結束）。
+why_busy_do	請等它結束，或告訴維護者，再出發。
+why_noexec_what	腳本的某一步連續兩次沒有回報結果（走路的執行程式沒有起步，或起步了卻沒有回報），腳本停下來了。人物停在上一步走到的地方：可能還在起點，也可能在路線中間或回程上。
+why_noexec_do	請先看遊戲畫面：人物還在動的話，在遊戲裡按一下讓它停下的鍵：一直往前跑就按一下 W；在原地轉圈就按一下它轉的那一邊的方向鍵（往左轉按 ←，往右轉按 →）；一直往後退就按一下 S。確認人物已經站定之後，把人物帶回街上、站在安全的地方，然後再出發；連續發生就告訴維護者。
+why_cleartarget_what	到站後要清掉舊的選取目標，但沒有成功（可能有視窗或輸入框開著）。
+why_cleartarget_do	請在遊戲裡關掉視窗、按 Esc 清掉目標，再出發。
+why_plan_gate_water_what	規劃的尋人路線經過地圖標記的水域，程式已停止，沒有沿這條路線尋人。
+why_plan_gate_water_do	請先保留本次紀錄，等路線和水域標記核對後再試。
+why_usage_what	路線檔或計畫有問題，腳本沒有開始走。
+why_usage_do	這要改程式或資料，請把這段畫面告訴維護者。
+why_exechung_what	走路的執行程式卡住或中途結束，沒有回報結果（卡住的會被強制關掉）。按鍵可能還按著，人物可能還在動。
+why_exechung_do	請先看遊戲畫面！人物還在動的話，在遊戲裡按一下讓它停下的鍵：一直往前跑就按一下 W；在原地轉圈就按一下它轉的那一邊的方向鍵（往左轉按 ←，往右轉按 →）；一直往後退就按一下 S；一直在跳就按一下空白鍵。然後確認人物已經站定、站在安全的地方（不在水裡、不在邊緣），再出發；連續發生兩次就告訴維護者。
+why_mmzoom_what	小地圖的縮放不是程式需要的那一格。程式靠小地圖判斷水和邊緣有多遠，縮放不對會看錯距離，所以為了安全不走。
+why_mmzoom_do	請在遊戲裡把小地圖的縮放調到{level}，再出發。0 看得最遠、5 最近；數字鍵盤的 + 放大、- 縮小，一次一格。看不懂就告訴維護者。
+mmzoom_level_one	第 {level} 格
+mmzoom_level_two	第 {out} 格或第 {inn} 格（遊戲用的是室外那一組縮放設定時調到第 {out} 格，用的是室內那一組時調到第 {inn} 格；不確定是哪一組時，先調到第 {out} 格再出發一次）
+mmzoom_level_unknown	下面「程式的原話」最後寫的那一格（level 後面的數字）
+why_levelunknown_what	人物在有好幾層樓的地方（例如法師塔）裡，程式分不出人物現在在哪一層，所以不從這裡走。
+why_levelunknown_do	請把人物走出這個地方、回到街上（或程式自己走到過的地方），再出發。
+why_noanswer_what	走到了 NPC 旁邊，也試了和他對話，但沒有開到他的視窗。
+why_noanswer_do	請看一眼人物在哪裡（腳本通常已經把它走回起點）；等一下再出發一次，一直這樣就告訴維護者是哪一位 NPC。
+why_wrongwindow_what	走到了 NPC 附近，但開出來的是旁邊另一位 NPC 的視窗，沒有開到要找的這一位。
+why_wrongwindow_do	遊戲裡如果還開著別人的視窗，先按 Esc 關掉；再出發一次，一直這樣就告訴維護者是哪一位 NPC（站位可能要調整）。
+why_blocked_what	走到了 NPC 附近，但要再靠近他的時候被擋住（或遊戲說距離太遠），開不了他的視窗。
+why_blocked_do	請看一眼人物在哪裡；這多半是路線的站位要調整，請告訴維護者是哪一位 NPC。
+why_notmet_what	把他平常走動的路線走完了（整圈走完，或掃過、等過），都沒有遇到他。
+why_notmet_do	他可能正好走到別的地方，或今天不在。人物通常已經走回起點；等一下再出發一次，一直遇不到就告訴維護者。
+why_steps_what	追他的時候走的步數到了腳本訂的上限，還沒追到他，腳本停下來了（回程可能沒有走完）。
+why_steps_do	請看一下人物在哪裡，把它帶回街上，再出發；一直這樣就告訴維護者。
+note_busy_head	另一個走路程式或另一輪批次還在跑，這個停機記錄可能是它留下的，現在不能清除：
+ui6e_result_early	結果已確定，可以選下一位並按出發。
+ui6e_wait_line	正在接手上一趟的行程紀錄（已等 {secs} 秒），接著會自動出發。按 Esc 取消
+ui6e_wait_line_lines	正在接手上一趟的行程紀錄（已等 {secs} 秒），接著會自動出發。按 Ctrl+C 取消
+ui6e_wait_done	上一趟的走路程式已結束、紀錄已寫入；現在做出發前檢查。
+ui6e_wait_cancelled	已取消這次出發。上一趟結束後，選單會收下紀錄。
+queue_wait_expired	上一次按的出發已作廢（排隊等待超過 {mins} 分鐘），請重按。
+queue_wait_game_gone	上一次按的出發已作廢（等待期間遊戲已關閉或讀不到畫面），請重按。
+queue_confirm_expired	上一次打開的確認畫面已經過期，出發已作廢，請重按。
+ui6e_mismatch	注意：上一趟先顯示的結果是「{early}」，走路程式結束後的紀錄是「{final}」，以紀錄為準（{log}）。
+ui6e_go_early	已走到路線起點，腳本現在出發。這一段的結果會由選單記錄。
+ui6e_mismatch_go	注意：走到起點的結果先顯示「到了」，走路程式結束後的紀錄是「{final}」，以紀錄為準。
+ui6e_leave_done	上一趟的走路程式已結束，紀錄已寫入。
+ui6e_go_bg	已走到路線起點，可以選下一位並按出發。
+ui6e_orphan_done	上次離開選單時還在整理的走路程式已結束，紀錄補記好了（結果「{verdict}」，紀錄 {log}）。
+ui6e_orphan_bw_kept	{file} 還在：現在有別的走路程式或選單在跑，先不刪；出發前檢查會再提醒。
+int3_note_wait_line	走路程式留下了停機記錄，要等它在背景整理完才能清除（已等 {secs} 秒）；按 Esc 先不等
+int3_note_wait_line_lines	走路程式留下了停機記錄，要等它在背景整理完才能清除（已等 {secs} 秒）；按 Ctrl+C 先不等
+int3_note_wait_done	走路程式已結束、紀錄已寫入；現在可以處理停機記錄。
+int3_note_wait_skipped	沒有等走路程式整理完：停機記錄先留著；下次選出發時會先問你。
+int3_note_later	注意：走路程式在背景整理時留下了停機記錄；下次選出發時會自動歸檔。
+int3_orphan_nolog	上次離開選單時還在整理的那一趟，紀錄檔已經不在（{log}），沒辦法補記；已刪掉 {file}。
+int3_orphan_bad	上次離開選單時留下的 {file} 讀不懂，沒辦法補記那一趟；已刪掉。
+sc_result_early_note	這趟已停機。走路程式結束後，可以查看並處理停機記錄。按 Esc 可先返回。
+retry_lead	再出發一次（你剛剛按了 Enter，不用再確認）。
+retry_line	按 Enter 再出發一次；Esc 或 ← 回上一頁。
+retry_line_rez	按 Enter 繼續去找{name}（原本要做的事）；Esc 或 ← 回上一頁。
+retry_prompt_line	直接按 Enter（或打 y 再按 Enter）再出發一次；打 n 再按 Enter 回上一頁：
+retry_not_quiet	鍵盤一直有按鍵（可能按住了 Enter），{secs} 秒內都沒有停，這次沒有再出發。放開按鍵，再從選單選一次出發。
+retry_no_dead	人物現在還是死亡狀態，馬上再出發也會被擋下。請先在遊戲裡復活，再從選單按「出發」（選單會先看人物的狀態）。
+retry_no_map	人物現在不在暴風城（在{map}），馬上再出發也會被擋下。請先把人物帶回暴風城，再從選單按「出發」。
+retry_no_life_unknown	選單讀不到人物的狀態，不知道人物是不是已經復活。確認人物活著、在暴風城之後，再從選單按「出發」。
+retry_no_strip	選單還是讀不到遊戲畫面上的狀態列，馬上再出發也會被擋下。請先確認遊戲開著、視窗沒有縮小，再從選單按「出發」。
+retry_no_moved	人物還在停下來的地方（離那裡 {yd} 碼），馬上再出發會在同一個地方停下。請先照上面「你可以」那一行做，再從選單按「出發」。
+retry_no_moved_unknown	選單不確定人物有沒有離開停下來的地方。請先照上面「你可以」那一行做，再從選單按「出發」。
+retry_no_water	這一次是因為水停下來的，馬上用同一條路再走，可能又走到水邊。請先回選單換別的走法，或告訴維護者。
+retry_no_fixed	這個原因要先改路線或資料，馬上再出發還是會停在同一個地方。請告訴維護者。
+retry_no_blindgap	畫面中斷的旗標還在，之後的走路都會擋下。請先看人物在哪裡，確認沒事再刪掉旗標檔，然後再出發。
+map_named	{name}
+map_now	人物現在在{map}，位置 {pos}。
+map_nothing_started	這一次沒有出發，什麼都沒有啟動。
+note_alive_again	人物已經復活了（剛剛讀到的狀態是活的），這份記錄可以清掉。按 y 清除之後，直接到出發前的確認畫面。
+dead_title	〔人物死亡〕
+dead_head	人物現在是死亡狀態，這一次不會出發，什麼都沒有啟動。
+dead_state_body	發生什麼事：人物死了，還沒有釋放靈魂（還倒在死掉的地方），在{map}，位置 {pos}。
+dead_state_ghost_here	發生什麼事：人物已經釋放靈魂，現在是靈魂，在{map}，位置 {pos}。
+dead_state_ghost_away	發生什麼事：人物已經釋放靈魂，現在是靈魂，在{map}，位置 {pos}，不在{city}。
+dead_corpse_known	屍體在{map}，位置 {pos}（{src}）。
+dead_corpse_yd	離人物現在約 {yd} 碼。
+dead_src_json	走路程式記下的死亡位置
+dead_src_rec	照錄下的人物軌跡：死的那一刻的位置
+dead_src_note	跑屍時停機記錄寫的位置
+dead_src_strip	人物倒下的位置
+dead_corpse_unknown	程式不知道屍體在哪裡，請自己跑回去（遊戲的小地圖上有指向屍體的箭頭）。
+dead_do_by_hand	在遊戲裡復活（靈魂跑回屍體旁邊按「接受」復活，或在墓地找靈魂醫者），復活之後再按「出發」。
+dead_norun_off	（讓程式跑回屍體的功能現在關著。）
+dead_norun_nocorpse	程式不知道屍體在哪裡，所以不能替你跑回去。
+dead_norun_corpse_away	屍體不在暴風城，程式跑不過去，請自己跑回去。
+dead_norun_ghost_away	靈魂在別的地圖，程式只能從暴風城裡起步。請先自己把靈魂跑進暴風城（從墓地往城門走，過了城門的橋就會換到暴風城的地圖），再按一次「出發」，到時候就可以讓程式跑完剩下的路。
+dead_norun_noroute	程式沒有從墓地跑回暴風城的路線，請自己釋放靈魂、跑回暴風城之後，再按「出發」。
+dead_run_body	（程式會先替你按「釋放靈魂」，再從墓地跑回屍體。）
+dead_note_dead_clears	按 y 也會清除記這次死亡的停機記錄（{file}）。
+dead_note_other	還有一份停機記錄（原因不是這次死亡），要先處理它，才能讓程式跑回屍體。
+dead_keys	y＝讓程式跑回屍體（到了會停下來，由你看畫面決定何時復活）；其他鍵＝回上一頁
+dead_prompt_line	打 y 再按 Enter，讓程式跑回屍體（到了會停下來，由你看畫面決定何時復活）；直接按 Enter 回上一頁：
+dead_back_flash	沒有出發：人物還是死亡狀態。復活之後再選一次出發。
+dead_alive_already	人物已經是活的，不用跑屍。
+rez_head	靈魂已經跑到屍體旁邊（離屍體約 {yd} 碼，屍體在 {pos}），遊戲在問要不要復活。
+rez_question	請看遊戲畫面，確認屍體附近沒有敵人。按 y 讓程式按下復活；按 n 不復活（你可以自己在遊戲裡按，或晚一點再回來按）。
+rez_prompt_line	確認安全就打 y 再按 Enter，讓程式按下復活；直接按 Enter 或打其他字先不復活：
+rez_enter_ignored	Enter 不會復活。確認安全請按 y，先不復活請按 n 或 Esc。
+rez_right_ignored	→ 不會復活。確認安全請按 y，先不復活請按 n 或 Esc。
+rez_kept	沒有復活。停機記錄先留著；你可以自己在遊戲裡按「接受」復活，或之後在選單再按一次「出發」，選單會再問你一次。
+rez_ok	復活了。程式讓人物休息了一下，現在可以繼續。
+verdict_cr_ok	復活了
+verdict_cr_alive	人物已經是活的
+verdict_cr_refused	程式沒有按復活
+verdict_cr_combat	復活了，但人物在戰鬥中
+verdict_cr_dryrun	環境測試（沒有真的跑）
+why_rezlook_what	靈魂已經跑到屍體旁邊，遊戲在問要不要復活。程式看不到附近有沒有敵人，所以停下來等你看。
+why_rezlook_do	看遊戲畫面確認安全，再決定要不要復活（下面會問你）。
+why_crnocorpse_what	程式不知道屍體在哪裡，沒有跑。
+why_crnocorpse_do	請自己跑回屍體（小地圖上有箭頭），復活之後再出發。
+why_crnoway_what	程式找不到從這裡跑到屍體旁邊的路，或跑到一半沒走到。
+why_crnoway_do	請看人物在哪裡，自己把靈魂跑回屍體旁邊復活，復活之後再出發。
+why_crtimeout_what	跑屍跑太久（超過 15 分鐘），程式停下來了。
+why_crtimeout_do	請看人物在哪裡，自己把靈魂跑回屍體旁邊復活，復活之後再出發。
+why_crghost_what	靈魂離程式知道的路線太遠，或照路線跑了還沒進到暴風城，程式停下來了。
+why_crghost_do	請自己把靈魂跑進暴風城（過了城門的橋就會換地圖），再在選單按「出發」，讓程式跑剩下的路。
+why_crrelease_what	程式要按「釋放靈魂」，但沒有成功（找不到那個按鈕，或按了之後人物還不是靈魂）。
+why_crrelease_do	請看遊戲畫面，自己按「釋放靈魂」，再在選單按「出發」。
+why_crnorez_what	靈魂到了屍體附近，但遊戲一直沒有問要不要復活。
+why_crnorez_do	請看遊戲畫面：靈魂要再靠近屍體一點，遊戲才會出現「接受」復活的按鈕；自己靠近按下去，復活之後再出發。
+why_crrez_what	程式要按「接受」復活，但沒有成功，或按了之後人物還是死的。
+why_crrez_do	請看遊戲畫面：人物還是靈魂的話，自己按「接受」復活；已經活了就可以再出發。
+why_crrefused_what	程式沒有按復活：人物不是在屍體旁邊的靈魂（還沒釋放、在別的地圖，或離屍體超過 40 碼）。
+why_crrefused_do	請看遊戲畫面：靈魂要在屍體旁邊 40 碼內才能復活；靠近之後在選單按「出發」，或自己在遊戲裡按「接受」。
+why_crcombat_what	復活了，但休息完的時候人物在戰鬥中。
+why_crcombat_do	請先在遊戲裡處理戰鬥，確定安全之後再出發。
+why_legstop_what	照路線走去下一位 NPC 的時候，遇到腳本不敢繼續的狀況（例如換了地圖、碰到水、掉下去），腳本停下來了，也沒有走回程。
+why_legstop_do	請先看遊戲畫面，人物在哪裡、有沒有危險；把它帶回街上站好，再出發。一直這樣就告訴維護者是哪一段。
+why_leg_notarrived_what	走去{name}的路上沒有走到（中途停住）；為了安全，腳本之後沒有再按任何鍵，也沒有走回程，人物停在半路。
+why_leg_notarrived_do	請看一下人物在哪裡，把它帶回街上再出發；一直這樣就告訴維護者是哪一位 NPC（那一段路線要調整）。
+dead_norun_latch	畫面中斷的旗標還在，所以這一次不能讓程式跑回屍體。
+dead_norun_busy	現在不能讓程式跑回屍體：出發前的檢查會擋下來，原因如下。處理好之後再按一次「出發」。
+rez_busy	現在不能讓程式按下復活：出發前的檢查會擋下來，原因如下。處理好之後再按一次「出發」，或自己在遊戲裡按「接受」復活。
+warn_blindflag	上次走路時畫面中斷過；出發時選單會先問你人物有沒有事。
+config_bad	menu_config.json 第 {line} 行寫錯了（{msg}），這次先用預設值開選單；請告訴維護者。
+leave_question	要離開選單嗎？（y＝離開，其他鍵＝留下）
+leave_question_line	要離開選單嗎？打 y 再按 Enter 離開，直接按 Enter 留下：
+rep_row	{name}　{district}　{status}
+msg_search_none	找不到「{text}」，換個名字、稱號或編號試試。
+status_lastfail	上次沒走到
+status_changed	路線改過
+status_walker_miss	上次沒遇到
+reason_walker_ok	會走動，不一定每次遇到
+reason_walker_miss	{t}
+reason_lastfail	{t}，{why}
+reason_changed	改過之後還沒走過
+reason_ok_old	{date} 走過
+nts_nointeract	先前按互動鍵沒有反應
+nts_questonly	僅提供任務，舊紀錄可能已過期
+nts_silent	他沒有開對話視窗
+short_notseen	沒看到人
+short_noanswer	沒開到視窗
+short_nothingtosay	沒選中他
+short_stand_far	站的位置離他太遠
+short_noroute	路上卡住
+short_no_link	找不到安全路線
+short_takenover	離開了路線
+short_water	前面有水
+short_combat	遇到戰鬥
+short_hud	讀不到狀態列
+short_aspect	遊戲視窗比例不符
+why_aspect_what	遊戲視窗比例和校正時不同，小地圖可能讀錯位置，這趟沒有出發。
+why_aspect_do	請把遊戲視窗調回原本的比例（例如 2370 × 1333），再出發。
+short_framesize	讀不到畫面尺寸
+why_framesize_what	無法確認遊戲畫面的寬高，這趟沒有出發。
+why_framesize_do	請確認遊戲視窗已展開，畫面上的狀態列可見，再出發。
+short_offgraph	起點走路程式不認得
+short_levels	在好幾層的地方
+short_levelunknown	在好幾層的地方
+short_nogo	在禁區裡起步
+short_nogo_fishing_dock	在釣魚碼頭起步
+short_nogo_bank_ropes	在銀行排隊繩那裡起步
+short_nogo_canal_water	在運河水邊起步
+short_nogo_field	在障礙區起步
+short_map	不在暴風城
+short_dead	人物死了
+short_editbox	聊天框開著
+short_moving	人物在動
+short_stopfile	中途被停下
+short_notmet	沒遇到他
+short_blindgap	畫面中斷
+short_window	有視窗開著
+short_exechung	執行程式卡住
+short_noexec	執行程式沒回報
+short_uiframe	頭像框擋住
+short_modkeys	有人按著鍵盤
+short_wrongwindow	開到別人的視窗
+short_blocked	被擋住
+short_legstop	路上停下
+short_leg_notarrived	路上沒走到
+short_notback	沒走回起點
+short_timelimit	走太久
+short_flags	人物在掉落或游泳
+short_capture	畫面太慢
+short_other	原因不明
+event_holiday_fireworks	節日煙火活動
+event_childrens_week	兒童週
+event_scourge_invasion	天譴軍入侵
+event_other	特別活動
+detail_nothingtosay	先前紀錄顯示可能無法開窗（{why}）。以這次互動為準，選中本人就算走到。
+detail_mesh_only	只能用立體地圖走（走路程式的清單裡沒有他）：在「其他」裡選立體地圖。
+busy_page	現在有別的程式在控制人物（{who}），出發後會等它結束再走（按 Esc 不等）。
+quest_no_zh	（沒有中文名）{en}
+refuse_mesh_event	他只在{event}期間才會在，現在可能不在；走路程式的清單裡也沒有他。
+refuse_mesh_unverified	他的位置是推算的，沒在遊戲裡核對過；走路程式的清單裡也沒有他，所以不出發。
+busy_who_round	另一個整輪行程
+busy_who_menu	另一個選單視窗
+busy_who_walker	走路程式
+way_go	走法：只帶人物到他旁邊（不對話）
+confirm_portal	會經過法師塔的傳送門，一次把 {n} 位都走完：{names}（大約 {secs} 秒）
+confirm_portal_watch	這條路線目前不排進整輪，要有人看著走；請看著畫面。
+confirm_group	同一條路線上一起走：{names}
+confirm_secs	上次這樣走大約花了 {secs} 秒。
+confirm_load_city_secs	目前沒有可用的地圖快照。依最近一次同城紀錄估計，出發前載入整張暴風城地圖約需 {secs} 秒。
+confirm_load_city	目前沒有可用的地圖快照，出發前需要載入整張暴風城地圖。尚無近期載入時間可供估算。
+confirm_load_city_memory	建圖預估峰值約 {peak:.1f} GiB，目前可用 {available:.1f} GiB。若另留 {reserve:g} GiB，建議出發前有 {total:.1f} GiB 可用。
+confirm_nothingtosay	這次若未開窗，選中本人也算走到（{why}）。
+confirm_way_new	這個走法還沒走過。
+confirm_way_ok	開到視窗
+confirm_way_ok_go	走到了
+confirm_way_fail	沒走到（{why}）
+confirm_way_state	這個走法上次：{t} {result}；用這個走法開到視窗 {k} 次。
+confirm_way_state_go	這個走法上次：{t} {result}；用這個走法走到 {k} 次。
+end_go	走到之後停在他旁邊，不對話。
+end_stay	到了之後會停在他旁邊（對話視窗目前還是會被程式關掉，按一下互動鍵就能再打開）；下次出發時會先照原路走出來，再接著走。
+end_back	對話完會關掉視窗，人物走回路線起點。
+end_close	對話完會關掉視窗，人物停在他旁邊。
+pre_human_needed_plain	上一次停機留下的停機記錄還在。
+pre_stop_file_plain	有停止檔，走路程式會馬上停，所以不出發；如果不是你放的，請告訴維護者。
+busy_what	現在有別的程式在控制人物（{who}）。一次只能有一個程式控制人物。
+busy_tidy	另一個選單視窗的上一趟正在結束（已等 {secs} 秒）。
+pre_cut_walk	上次的選單在走路途中被關掉了，那一趟沒有正常結束；先在遊戲畫面看一下人物，沒事再出發。
+busy_do	等它結束再出發（選單會每 5 秒看一次，結束就告訴你）。按 Esc 不等了。
+busy_do_short	等它結束再出發。
+busy_wait_line	等別的程式結束中（已等 {secs} 秒）；按 Esc 不等了
+busy_wait_cancelled	沒有出發：別的程式還在控制人物。
+busy_gone	別的程式已經結束了。
+blind_do_menu	請在遊戲畫面看一下人物在哪裡、有沒有在水邊或掉下去；沒事就按 y，選單會移走旗標並接著出發。
+blind_question	人物沒事嗎？按 y 移走旗標並出發；按 n 先不出發。
+blind_prompt_line	人物沒事就打 y 再按 Enter，移走旗標並出發；直接按 Enter 先不出發：
+blind_enter_ignored	Enter 不會移走旗標。人物沒事請按 y，先不出發請按 n 或 Esc。
+blind_right_ignored	→ 不會移走旗標。人物沒事請按 y，先不出發請按 n 或 Esc。
+blind_kept	旗標先留著；它還在的時候，出發都會先問你。
+blind_move_failed	旗標沒有移走（{err}），這次沒有出發；請告訴維護者。
+blind_moved	旗標已移走（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+stopflag_busy	發生什麼事：有走路程式正在用上次中止的旗標停下來，等它結束再出發。
+stopflag_question	要把旗標移走並出發嗎？（y／n）
+stopflag_prompt_line	要移走旗標並出發就打 y 再按 Enter；直接按 Enter 先不出發：
+stopflag_enter_ignored	Enter 不會移走旗標。要移走並出發請按 y，先不出發請按 n 或 Esc。
+stopflag_right_ignored	→ 不會移走旗標。要移走並出發請按 y，先不出發請按 n 或 Esc。
+stopflag_kept	旗標先留著；它還在的時候，走路會馬上停。
+stopflag_move_failed	旗標沒有移走（{err}），這次沒有出發；請告訴維護者。
+stopflag_moved	旗標已移走（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+npc_this	這位 NPC
+npc_id_name	NPC {id}
+npc_other	別的 NPC
+res_window	結果：開到{name}的視窗了（共 {secs} 秒）
+res_selected	已走到{name}旁邊並選中本人。這次沒有開窗（{why}），仍算走到。
+res_no_dialogue	結果：走到{name}旁邊，他沒有開視窗，他對這個角色沒有話說（{why}）；這樣就算走到。
+res_nowindow	結果：沒開到{name}的視窗。
+res_go_arrived	結果：人物走到{name}旁邊了（只帶過去，沒有和他對話，不算走到他；共 {secs} 秒）
+res_go_failed	結果：沒走到{name}旁邊。
+res_owner_stopped	你中途停下了這一趟；人物在 {pos}。
+place_at_npc	人物現在在：{name}旁邊
+place_stopped	人物停在 {pos}
+leg_arrived_hand	已走到路線起點（{secs} 秒），接著照錄好的路線走進去。
+leg_arrived_seek	已走到起點（{secs} 秒），接著開始找他。
+leg_failed	沒走到路線的起點，路線沒有開始走。
+prompt_back_npc	按 Enter 回到這位 NPC 的頁面。
+offer_m_line	按 m 用立體地圖從人物現在的位置走過去（會先給你看確認畫面）；按其他鍵回到這位 NPC 的頁面。
+offer_m_line_lines	打 m 再按 Enter，用立體地圖從人物現在的位置走過去；直接按 Enter 回到這位 NPC 的頁面：
+note_kept_plain	停機記錄先留著；它還在的時候，出發都會先問你。
+retry_still_there	人物還在剛才停下來的地方附近，現在出發會在同一個地方再停一次。
+retry_still_there_do_m	按 m 用立體地圖從這裡走過去，或先把人物走回街上。
+retry_still_there_do	先把人物走回街上，再出發。
+nogo_place	走路程式的禁區裡
+nogo_place_fishing_dock	運河的釣魚碼頭
+nogo_place_bank_ropes	銀行大廳的排隊繩那一帶
+nogo_place_canal_water	運河的水邊
+nogo_place_field	程式自己記下的障礙區
+nogo_place_levels	法師塔裡（好幾層樓重疊的地方）
+nogo_exit	街上
+nogo_exit_fishing_dock	石階上面、運河邊的步道
+nogo_exit_bank_ropes	大廳門口或街上
+nogo_exit_canal_water	岸上的步道
+nogo_exit_field	旁邊空曠的街上
+nogo_exit_levels	法師塔外面的街上
+place_what	人物站在{place}，走路程式從這裡不能出發。
+place_do_m	按 m 用立體地圖從人物現在的位置走過去；或自己把人物走到{exit}再出發。
+place_do	請自己把人物走到{exit}再出發。
+start_swim_what	人物在水裡，走路程式在水裡不能用。
+start_swim_do	先把人物游上岸（運河最近的上岸點是貿易區北邊西端的石階），站到街上再出發；或告訴維護者。
+start_combat_what	人物正在戰鬥，現在走路程式會先跑開而不是往{name}走。
+start_combat_do	打完或脫離戰鬥再出發。
+start_mounted_what	人物騎在坐騎上，程式不能照跑步的速度走。
+start_mounted_do	先下坐騎再出發。
+start_editbox_what	遊戲的聊天框開著，按鍵會打進聊天框。
+start_editbox_do	在遊戲裡按 Esc 關掉聊天框，再出發。
+start_window_what	{who}的視窗開著。
+start_window_do	在遊戲裡關掉它再出發。
+note_head_plain	走路程式留下了停機記錄。
+note_question_m	人物處理好了嗎？按 y 清除停機記錄；按 m 清除它並用立體地圖從人物現在的位置走過去；按 o 看程式的原話；按 n 先留著。
+note_prompt_line_m	處理好了就打 y 再按 Enter；打 m 清除並用立體地圖走；打 o 看程式的原話；直接按 Enter 先留著：
+note_cleared_plain	已清除停機記錄（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+note_clear_failed_plain	停機記錄沒有清除（{err}）；請告訴維護者。
+why_nothingtosay_what	已到附近，但沒選中{name}。即使沒有開窗，也要選中本人才能確認到站（{reason}）。
+why_nothingtosay_do	再出發一次；一直選不中就告訴維護者（站的位置可能要調整）。
+why_uiframe_what	看到他了，但畫面下方中間的人物頭像框剛好擋在要點的位置，程式沒有點。
+why_uiframe_do	把頭像框移到別的地方（或告訴維護者），再出發一次。
+why_modkeys_what	程式沒有按互動鍵，因為當時有人按著 Shift、Ctrl 或 Alt（或正在打字）。
+why_modkeys_do	放開鍵盤，再出發一次。
+why_near_what	到了附近，但沒到指定的點。
+why_near_do	請看一下人物在哪裡；要對話的話再出發一次。
+jennea_entry	只拜訪詹妮亞。先走上法師塔坡道，穿過傳送門，再沿大廳走到她身旁。確認互動目標後按一次 F。
+jennea_local	從法師塔大廳直接到詹妮亞身旁。確認互動目標後按一次 F，開窗後停在原地。
+jennea_keep_required	這條路線需要開啟到站停留與保留視窗。
+why_jennea_stall_what	詹妮亞的路線有一段走不動，人物未到達該段終點，程式已停下。
+why_jennea_stall_do	請核對下方的停下座標和畫面。若已在塔內大廳，可先走到加利昂身旁，再選詹妮亞出發。
+short_jennea_stall	詹妮亞路線卡住
+why_jennea_origin_what	目前位置接近舊轉角，但無法從上一趟的傳送紀錄和現在的朝向確認可以接續，人物沒有移動。
+why_jennea_origin_do	若人在塔內大廳，請先站到加利昂身旁，再選詹妮亞出發。
+short_jennea_origin	無法確認大廳位置
+why_label_nomatch_what	已到預定站位。程式無法從名牌確認{name}，未確認開窗。
+why_label_nomatch_do	請看人物身旁是否有這位 NPC。若仍選著上一位，請先核對畫面上的名字。
+why_unknown_what	程式回了一個選單不認得的結果。
+why_unknown_do	把下面程式的原話告訴維護者。
+why_edge_what	前面是落差或沒有欄杆的邊緣，程式為了安全停下來了。
+why_edge_do	請看一下人物的位置，離開邊緣再出發；同一個地方一直這樣就告訴維護者。
+why_otherfloor_what	他好像在另一層樓，程式在這一層找不到他。
+why_otherfloor_do	請告訴維護者是哪一位 NPC（站位或路線要改到他那一層）。
+why_stepsout_what	要再靠近他的時候，人物會走出可以走的範圍（例如走下台階或走出門），程式沒有再靠近。
+why_stepsout_do	請告訴維護者是哪一位 NPC（站位要調整）。
+why_leftover_what	人物面前還開著上一個視窗，程式沒有按鍵。
+why_leftover_do	在遊戲裡按 Esc 關掉視窗，再出發。
+why_noscale_what	程式讀不到這張地圖的比例，算不出距離。
+why_noscale_do	請告訴維護者。
+why_keylost_what	按鍵沒有作用（人物沒有照按鍵動），程式停下來了。
+why_keylost_do	請看遊戲畫面：遊戲視窗是不是在選單畫面或被別的視窗擋住；確認人物站定之後再出發。
+why_fallinconsistent_what	人物掉下去的時間和位置對不上，程式不確定人物在哪裡，停下來了。
+why_fallinconsistent_do	請看人物在哪裡，把它帶回街上，再出發。
+why_portal_what	未能確認人物抵達傳送門另一側並接上路線。即使走到指定座標，也可能還在不同樓層。
+why_portal_do	請先查看人物所在樓層。若人在塔下，請回到街上再出發，避免在原地反覆嘗試。
+why_clickpick_what	點他身體選人的時候停下來了（人物被動到了，或遊戲有反應）。
+why_clickpick_do	請看一下遊戲畫面，有視窗就按 Esc 關掉，再出發一次。
+abort_script_set	已要求停下：目前這一步做完就停，不會再走回起點。人物停在哪裡會在結束時寫出來。
+abort_flag_set_plain	已要求停下：等走路程式放開按鍵、自己結束；結束之前選單會留在這個畫面。
+phase_leg_lead	先走到路線起點：
+phase_slow	（比平常久）
+phase_loading	載入地圖
+phase_stand	挑站的位置
+phase_stopping	停下來了，正在結束
+sphase_prep	準備中
+sphase_walk	往{name}走（第 {i}／{n} 段）
+sphase_talk	到了，正在和{name}對話
+sphase_seek	正在找{name}（第 {i} 段）
+sphase_back	走回路線起點
+sphase_end	結束中
+live_started_plain	已出發。
+raw_script_end	腳本結束碼 {rc}；輸出：{log}
+leave_wait_head	選單正在等上一趟結束並記下結果。要強制離開請按 Ctrl+C 兩次。
+leave_wait_line	正在結束上一趟行程（已等 {secs} 秒）
+leave_ctrl_c_once	再按一次 Ctrl+C 就強制離開（上一趟會在背景自己結束，下次開選單時補記）。
+leave_forced	選單先離開了；上一趟的走路程式會在背景自己結束，下次開選單時補記紀錄。它結束之前，下次出發會被擋下。
+crash_head	選單出錯了，畫面留著給維護者看。按 Enter 關閉。
+crash_saved	（這段內容也存在 {file}）
+crash_enter	按 Enter 關閉。
+seek_planning_plain	正在排主動去找的走法（不會動到角色，可能要幾十秒）……
+seek_no_wait	沒遇到的話會停下來告訴你，不會站著等。
+seek_warn_round_skip_plain	他走動的路線經過要小心的地方（例如運河邊），出發後請看著畫面。
+confirm_portal_nosecs	會經過法師塔的傳送門，一次把 {n} 位都走完：{names}
+notrun_short_timed	現在不在（定時才出現）
+notrun_short_absent	不在這個伺服器（看圖確認過）
+end_stay_mesh	到了之後會停在他旁邊（對話視窗目前還是會被程式關掉，按一下互動鍵就能再打開）；下次出發要從那裡用立體地圖走（按 m），或先自己把人物走到街上。
+end_back_tour	對話完會關掉視窗，人物一定會走回路線起點（法師塔外面的街上），不會停在他旁邊。
+end_back_seek	對話完人物會走回起點；會走動的 NPC 不停在他旁邊。
+stay_same_what	人物已經在{name}旁邊了（上次走到這裡就停下來）。
+stay_same_do	要跟他說話，直接在遊戲裡對他按互動鍵；要去別的地方，請選別的 NPC。
+stay_refuse_what	人物還停在{name}旁邊（上次用立體地圖走到這裡就停下來）。那裡可能在店裡或樓上，走路程式常常從那裡出不去，選單也沒有照原路走回去的路線。
+stay_refuse_do_m	按 m 用立體地圖從人物現在的位置走過去；或自己把人物走到街上再出發。
+stay_refuse_do	請自己把人物走到街上再出發。
+stay_out_line	人物現在在{name}旁邊（上次走到這裡停下來）：出發後會先照原路走出來（大約 {secs} 秒），再接著走。
+stay_out_line_joined	人物還在{name}的店裡：出發後會先沿原路走出來（大約 {secs} 秒），再接著走。
+stay_out_start	先照原路從{name}旁邊走出來（大約 {secs} 秒）……
+stay_out_start_joined	先沿原路從店裡走出來（大約 {secs} 秒）……
+stay_out_done	已經走出來了。
+stay_out_head	沒有走出來，這一次沒有接著出發
+stay_out_noread	讀不到人物現在的位置，所以沒有走。
+stay_out_notclear	人物現在不能走（死了、在水裡、在戰鬥、騎著坐騎、聊天框或別的視窗開著），所以沒有走。
+stay_out_moved	人物已經不在剛才停下來的地方，所以沒有照原路走。
+stay_out_stopfile	有停止檔，所以沒有走。
+stay_out_blind	畫面中斷的旗標還在，所以沒有走。
+stay_out_nofile	沒辦法寫出走出來的路線，所以沒有走。
+stay_out_stopped	走出來的途中停下來了（你按了停止，或程式為了安全停下）。
+stay_out_failed	走出來的途中卡住了，沒有走到路線起點。
+stay_out_notthere	走完了，但人物不在路線起點附近。
+stay_out_alive	走出來的程式還沒結束，這一次先不接著出發；等它結束再出發。
+stay_out_do_m	看一下遊戲畫面裡人物在哪裡；按 m 用立體地圖從人物現在的位置走過去，或自己把人物走到街上再出發。
+stay_out_do	看一下遊戲畫面裡人物在哪裡；請自己把人物走到街上再出發。
+stay_out_bw	背景的快捷列監控（barwatch）一直沒有停下來，所以沒有走。
+stay_out_bw_do	人物還在原地，什麼都沒有動。等一下再按一次「出發」；還是一樣的話，請告訴維護者。
+stay_refuse_hand_what	人物還停在{name}旁邊（上次照錄好的路線走到這裡就停下來）。可是照原路走回去的路線找不到了，或人物在那裡被移動過，選單不能照原路帶它出來。
+stay_reconfirm_lead	剛才按確認時，選單還不知道人物停在 NPC 旁邊；現在多了「先照原路走出來」這一步。請再看一次，要出發請再確認一次。
+wayout_gate_head	人物已經走出來了，但接著出發前發現下面的情況，所以沒有接著走。
+wayout_gate_noread	讀不到人物現在的狀態，不能確定可以接著走。
+wayout_gate_stopflag	上次中止留下的旗標還在，走路會馬上停。
+wayout_gate_do	人物現在在路線起點附近。看一下遊戲畫面；沒問題的話再按一次「出發」，選單會從頭檢查一次再問你。
+wayout_gate_nothing	選的出發沒有啟動。
+place_warn_field	人物站在程式自己記下的障礙區裡；走路程式通常走得出去，走不出去時結果畫面會讓你按 m。
+leg_skipped	人物已經在路線起點，直接照錄好的路線走進去。
+menustop_what	上一次選單停下走路時放的停止檔還在（那個選單已經關掉了），它在的時候走路會馬上停。
+menustop_do	看一下遊戲畫面，人物沒事就按 y，選單會移走停止檔並接著出發。
+menustop_question	人物沒事嗎？按 y 移走停止檔並出發；按 n 先不出發。
+menustop_prompt_line	人物沒事就打 y 再按 Enter，移走停止檔並出發；直接按 Enter 先不出發：
+menustop_enter_ignored	Enter 不會移走停止檔。人物沒事請按 y，先不出發請按 n 或 Esc。
+menustop_right_ignored	→ 不會移走停止檔。人物沒事請按 y，先不出發請按 n 或 Esc。
+menustop_kept	停止檔先留著；它還在的時候，出發都會被擋下。
+menustop_moved	停止檔已移走（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+menustop_move_failed	停止檔沒有移走（{err}），這次沒有出發；請告訴維護者。
+mesh_far_what	他離人物直線大約 {yd} 碼，比立體地圖從這裡出發的上限 {max} 碼遠。
+mesh_far_do	請先自己把人物走到街上，再用「出發」；或選近一點的 NPC。
+mesh_here_yd	人物到他直線大約 {yd} 碼；實際要走的路出發後才排，會比較長，排好後會顯示要走多遠。
+confirm_way_ok_nts	走到了
+confirm_way_state_nts	這個走法上次：{t} {result}；用這個走法走到（開到視窗或選中） {k} 次。
+rep_summary2	{city}：開放的 NPC {n} 個：{parts}
+rep_part	{word} {n} 個
+rep_none	沒有
+rep_group_head	{word}（{n} 位）
+rep_word_unknown	狀態不明
+phase_wayout	照原路走出來中
+phase_blindgap	畫面中斷，程式已放開所有按鍵；人物停下來了
+phase_leg_check	人物停下來了，程式正在檢查剛才那一段（已等 {wait} 秒）
+phase_stalled	卡住了（撞到東西），程式正在重新排路線（已等 {wait} 秒）
+phase_next_leg	這一段走到了，程式正在決定下一步（已等 {wait} 秒）
+phase_leg_retry	這一段沒有走完，程式正在重新排路線（已等 {wait} 秒）
+phase_detour	繞路中：約 {yd} 碼
+phase_quiet	走路程式已經 {n} 秒沒有新的訊息（上一個狀態：{what}）
+sphase_plan_mesh	正在排去{name}的路線
+sphase_walk_mesh	往{name}走：約 {yd} 碼
+sphase_back_mesh	走回原來的位置
+sphase_talked	這一位處理完了，接著收尾
+blind_do_both	請在遊戲畫面看一下人物在哪裡、有沒有在水邊或掉下去；沒事就按 y，選單會把旗標和這次留下的停機記錄一起清掉。
+blind_question_both	人物沒事嗎？按 y 清掉旗標和停機記錄；按 o 看程式的原話；按 n 先留著。
+blind_prompt_line_both	人物沒事就打 y 再按 Enter，清掉旗標和停機記錄；打 o 看程式的原話；直接按 Enter 先留著：
+blind_kept_both	旗標和停機記錄先留著；它們還在的時候，出發都會先問你。
+blind_both_moved	旗標和停機記錄都清掉了（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+why_blindgap_gone_what	上一次走路時畫面中斷過，程式放開了所有按鍵；那時留下的旗標檔現在已經不在了。
+why_blindgap_gone_do	請在遊戲畫面看一下人物在哪裡、有沒有在水邊或掉下去，沒事再出發。
+raw_more_mark	…
+raw_pos	位置 {pos}
+raw_log	紀錄檔：{log}
+why_raw_label_full	程式的完整原話：
+prompt_back_npc_o	按 o 看程式的完整原話；按 Enter 回到這位 NPC 的頁面。
+place_short_npc	{name}旁邊
+place_now	人物現在在：{where}
+place_unknown	人物現在在哪裡說不出來（位置寫在下面程式的原話裡）。
+end_back_mesh	對話完會關掉視窗，人物走回出發的位置。
+short_busy	有別的程式在控制人物
+short_barwatch	barwatch 沒有停下來
+short_edge	前面是落差
+short_keylost	按鍵沒有作用
+short_mmzoom	小地圖縮放不對
+short_otherfloor	他在另一層樓
+short_portal	傳送門沒傳過去
+short_stopnote	停機記錄還在
+short_usage	路線檔有問題
+short_waitgaveup	等不到人物站好
+short_near	到了附近
+short_leftover	還開著上一個視窗
+short_fallinconsistent	掉下去後位置不明
+short_steps	追了很久沒追到
+short_stepsout	再靠近會走出範圍
+short_clickpick	點他身體時停下
+short_cleartarget	清不掉舊目標
+short_noscale	讀不到地圖比例
+short_rezlook	等你看畫面再復活
+blind_note_what	上一次走路時畫面中斷過，程式放開了所有按鍵；那時留下的旗標檔現在已經不在了（選單只知道檔案不在，不知道有沒有人看過人物），同一次留下的停機記錄還在。
+blind_note_do	請先在遊戲畫面看一下人物在哪裡、有沒有在水邊或掉下去；沒事就按 y，選單會清掉這個停機記錄。
+blind_note_question	人物沒事嗎？按 y 清掉停機記錄；按 o 看程式的原話；按 n 先留著。
+blind_note_prompt_line	人物沒事就打 y 再按 Enter，清掉停機記錄；打 o 看程式的原話；直接按 Enter 先留著：
+blind_note_enter_ignored	Enter 不會清掉停機記錄。人物沒事請按 y，先留著請按 n 或 Esc。
+blind_note_right_ignored	→ 不會清掉停機記錄。人物沒事請按 y，先留著請按 n 或 Esc。
+blind_note_moved	停機記錄清掉了（原檔搬到走路紀錄的資料夾，內容核對過相同）。
+res_owner_stopped_unknown	你中途停下了這一趟。
+leave_forced_bw	那一趟的走路程式結束後，如果沒有別的走路程式在跑，選單留下的收尾小程式會把 barwatch 的停止檔拿掉；不然停止檔會留到下次開選單。
+leave_forced_bw_failed	選單沒辦法留下收尾的小程式（{err}）；barwatch 的停止檔會留到下次開選單才拿掉。
+why_capturelow_what	遊戲畫面現在每秒只有 {rate} 張（平常約 30 張），多半是顯示卡暫時變慢，通常幾分鐘內自己恢復。
+why_capturelow_do	多半不用動遊戲視窗；等幾分鐘再出發就可以。
+why_capturelow_norate_what	量不到遊戲畫面現在每秒有幾張（平常約 30 張）。可能是畫面暫時太慢（顯示卡變慢，或遊戲視窗縮小、螢幕關掉或睡眠），也可能是量畫面的程式本身出了問題。
+why_capturelow_norate_do	看一眼遊戲視窗有沒有縮小、螢幕是不是醒著；都正常的話，等幾分鐘再出發。
+capwait_offer	按 Enter 等畫面恢復後自動出發（每 15 秒試一次，最多 6 分鐘）；Esc 或 ← 回到這位 NPC 的頁面。
+capwait_offer_o	按 Enter 等畫面恢復後自動出發（每 15 秒試一次，最多 6 分鐘）；按 o 看程式的完整原話；Esc 或 ← 回到這位 NPC 的頁面。
+capwait_offer_lines	直接按 Enter（或打 y 再按 Enter）等畫面恢復後自動出發（每 15 秒試一次，最多 6 分鐘）；打 n 再按 Enter 回到這位 NPC 的頁面：
+capwait_offer_lines_o	直接按 Enter（或打 y 再按 Enter）等畫面恢復後自動出發（每 15 秒試一次，最多 6 分鐘）；打 o 看程式的完整原話；打 n 再按 Enter 回到這位 NPC 的頁面：
+capwait_line	等畫面恢復：已等 {secs} 秒，剛量到每秒 {rate} 張；Esc 取消
+capwait_line_lines	等畫面恢復：已等 {secs} 秒，剛量到每秒 {rate} 張；按 Ctrl+C 取消
+capwait_busy	等畫面恢復：已等 {secs} 秒；有別的程式在控制人物，等它結束才再試；Esc 取消
+capwait_busy_lines	等畫面恢復：已等 {secs} 秒；有別的程式在控制人物，等它結束才再試；按 Ctrl+C 取消
+capwait_cancelled	不等了，沒有再出發。
+capwait_gaveup	等了 {secs} 秒畫面還是太慢（剛量到每秒 {rate} 張），沒有再出發。請看一下遊戲和電腦，晚一點再從選單出發。
+capwait_go	畫面恢復了，已出發。
+capwait_lead	等畫面恢復後自動再出發（你剛才按了 Enter 要等畫面恢復，不用再確認）。
+why_capturelow_vlow_what	遊戲畫面現在每秒只有 {rate} 張（平常約 30 張）。可能是顯示卡暫時變慢（通常幾分鐘內自己恢復），也可能是遊戲視窗縮小了、或螢幕關掉或睡眠。
+why_capturelow_vlow_do	先看一眼遊戲視窗有沒有縮小、螢幕是不是醒著；都正常的話，等幾分鐘再出發就可以。
+capwait_cancelled_try	不等了，沒有再出發（這一次還沒啟動就取消了）。
+capwait_cancel_late	你按了取消，但這一次已經過了起步檢查、走路程式已經開始；選單已叫它停下，下面是這一趟的結果。
+capwait_cancelled_try_ran	不等了，沒有再出發（走路程式還沒開始走，沒有留下紀錄）。
+why_wrongfloor_what	他可能在別的樓層，走路程式的站位到不了。
+why_wrongfloor_do	按 m 用立體地圖走（最下面一行，會先給你看確認畫面）。
+why_wrongfloor_nom_what	他可能在別的樓層，走路程式的站位到不了。
+why_wrongfloor_nom_do	從人物現在的位置不能用立體地圖走過去；請告訴維護者是哪一位 NPC（要從他那一層的路線走）。
+short_wrongfloor	他在別的樓層
+why_probe_neighbour_what	走到他附近，但他旁邊有別的 NPC 的名字，程式分不出哪一個是他，所以沒有點。
+why_probe_neighbour_do	再出發一次；一直這樣就告訴維護者是哪一位 NPC（站的位置可能要調整）。
+short_probe_neighbour	旁邊有別人分不出
+why_probe_unsure_what	走到他附近，但認不出他有沒有在那裡（程式沒有說他離開了）。
+why_probe_unsure_do	等一下再出發一次；一直這樣就告訴維護者是哪一位 NPC。
+short_probe_unsure	認不出他
+why_probe_stand_what	站的位置或面對的方向不對，程式不敢點他的名字。
+why_probe_stand_do	這是路線的站位要調整，請告訴維護者是哪一位 NPC；人物不用特別處理。
+short_probe_stand	站位或方向不對
+why_probe_other_what	走到他附近，程式在點他的名字之前停下來了，沒有點。
+why_probe_other_do	再出發一次；一直這樣就把下面程式的原話告訴維護者。
+short_probe_other	沒有點他的名字
+why_touchwater_what	人物碰到水了，程式為了安全停下來。
+why_touchwater_do	請先看遊戲畫面：在水裡就先上岸，把人物帶回街上站好，再出發。
+short_touchwater	碰到水
+why_fell_what	人物從高的地方掉下去了，程式停下來。
+why_fell_do	請先看遊戲畫面，看人物在哪裡；把它帶回街上站好，再出發。
+short_fell	人物掉下去了
+why_execrefused_what	執行程式沒有照要求做，走路程式停下來了。
+why_execrefused_do	請先看一下遊戲畫面上人物在哪裡，把它帶回街上站好再出發一次；一直這樣就把下面程式的原話告訴維護者。
+short_execrefused	執行程式沒照做
+why_needsdemo_what	走路程式自己還走不到他，要先有人帶著走一次（錄成路線）。
+why_needsdemo_do	請告訴維護者這位 NPC 要先錄路線；也可以先試「其他」裡的立體地圖走法。
+short_needsdemo	要先錄路線
+why_levelsgoal_what	他在有好幾層的地方（例如法師塔）裡，走路程式不知道怎麼走到他那一層。
+why_levelsgoal_do	有錄製路線就用錄製路線走（在「其他」裡）；沒有的話告訴維護者。
+short_levelsgoal	他在好幾層的地方
+why_skipped_what	這位 NPC 被設成略過，或在避開區裡，程式沒有走。
+why_skipped_do	人物沒有動。要走他的話請告訴維護者。
+short_skipped	設成略過
+why_refusedother_what	走路程式的起步檢查沒有過，人物沒有動。
+why_refusedother_do	把下面程式的原話告訴維護者；人物不用特別處理。
+short_refusedother	起步檢查沒過
+why_noreport_what	走了很久都沒有收到回報，程式停下來了。
+why_noreport_do	請看一下人物在哪裡，把它帶到開闊的街上站好，再出發；一直這樣就告訴維護者。
+short_noreport	走太久沒有回報
+why_meshgate_what	立體地圖排不出安全的路（會經過水邊，或樓層不明），沒有照立體地圖走。
+why_meshgate_do	請告訴維護者是哪一位 NPC；人物不用特別處理。
+short_meshgate	排不出安全的路
+why_offmesh_what	走的時候離立體地圖的路線太遠，程式停下來了。
+why_offmesh_do	請看一下人物在哪裡（可能被東西擋開），把它帶到開闊的街上，再出發；一直這樣就告訴維護者。
+short_offmesh	離開了立體地圖的路線
+stopflag_what	上次中止走路時留下的旗標還在；它還在的時候，走路一開始就會停下來。
+stopflag_do	看過人物、確定它站好之後按 y：選單把旗標移到走路紀錄的資料夾，接著出發；按 n 或 Esc 先不出發。
+detail_last_reached_way	最後走到：{t}（{way}）
+lastway_visit	走路程式
+lastway_hand	手動走的
+lastway_hand_route	錄製路線
+lastway_mesh_route	立體地圖
+lastway_seek	主動去找
+place_short_yd	離{name}約 {d} 碼（{district}）
+place_short_yd_nodist	離{name}約 {d} 碼
+confirm_reminder_nocc	提醒：會先停掉 barwatch 和錄製；人物要站著不動、聊天框要關著。這個視窗沒辦法中止走路。
+targets_bad	注意：走路紀錄檔 {file} 讀不到（可能壞掉了），清單上的 NPC 先算不開放；請告訴維護者。
+notrun_short_unreadable	註記檔讀不到，先不出發
+note_state_unreadable	註記檔讀不到
+mark_unreadable	[讀不到]
+class_unreadable	走路紀錄檔讀不到（targets.tsv）
+err_data_unreadable	選單的資料檔 {file} 讀不到（可能壞掉了），選單沒有打開。請告訴維護者。
+report_runs_unreadable	走路結果檔 {file} 讀不到（可能壞掉了），沒辦法列出報告。請告訴維護者。
+report_tally_ever	至少走到過一次的開放 NPC：{ever} 個（程式自己走到 {prog} 個＋重播路線驗證過 {ver} 個）；另外 {unv} 個有錄製路線但還沒驗證。
+report_qo_noproof	（沒有選中他的證據：{ids}）
+report_qo_shut	（沒走到、也不開放：{ids}）
+rep_walker_mark	（會走動）
+help_stay_on	・出發走到、開到 NPC 的視窗之後，人物會停在 NPC 旁邊，視窗開著；下次出發時選單會先關掉那個視窗，用錄好的路線走到的會先照原路走出來再接著走；用立體地圖走到的，有記下走進去的路就也先照原路走出來，沒有記下時才會請你從那裡按 m，或先自己把人物走到街上。不想這樣的話，把 menu_config.json 的 interactive_stay_at_npc 改成 false。
+help_stay_off	・用錄好的路線走到、對話完之後，選單會關掉視窗，人物沿原路走回路線的起點；用立體地圖走到的，會走回出發的位置。
+mesh_far_fallback	上次是立體地圖走到他的，但他離這裡直線約 {yd} 碼，超過從這裡出發的上限 {max} 碼，這次改用上面的走法。
+mesh_unknown_fallback	上次是立體地圖走到他的，但現在讀不到人物的位置，不知道他離這裡多遠（從這裡出發的上限是 {max} 碼），這次改用上面的走法。
+notes_bad	注意：註記檔 {file} 讀不到或是空的。讀到它之前，選單不會讓任何一位出發；請告訴維護者。
+why_standpocket_what	走路程式記得的站位在一個走進去就走不回來的地方，所以這次沒有走過去，人物還在原來的地方。
+why_standpocket_do	按 m 用立體地圖從這裡走過去（最下面一行，會先給你看確認畫面）。
+why_standpocket_far_what	走路程式記得的站位在一個走進去就走不回來的地方，所以這次沒有走過去，人物還在原來的地方。
+why_standpocket_far_do	他離這裡直線約 {d} 碼，超過立體地圖從現場出發的上限 {max} 碼，所以這裡不能按 m。請先在清單上找{near}，按那一位的「出發」走過去，再回來按這位的「出發」：走路程式一樣不會走進那個站位，但那時人物離他在 {max} 碼內，結果畫面就會給 m，用立體地圖走過去。不要用這位的「只帶人物到他旁邊」，那會走進同一個站位。
+why_standpocket_nom_what	走路程式記得的站位在一個走進去就走不回來的地方，所以這次沒有走過去，人物還在原來的地方。
+why_standpocket_nom_do	從人物現在的位置不能用立體地圖走過去；請告訴維護者是哪一位 NPC（走路程式的站位要重畫）。人物不用特別處理。
+short_standpocket	站位走進去出不來
+pocket_near_named	他附近的另一位 NPC {other}（離他約 {d2} 碼）
+pocket_near_any	他附近的另一位 NPC
+why_probe_unlearned_what	走到他附近了，但程式還沒學會哪一個名字是他，所以沒有點他的名字。人物沒有問題。
+why_probe_unlearned_do	請告訴維護者是哪一位 NPC（要先讓程式認得他的名字）；人物不用特別處理。
+short_probe_unlearned	還不認得他的名字
+status_named	避開區・點名才走
+reason_named	他站在避開區裡；整輪和批次都不會去，只有你在這裡點他出發才會走進去
+refuse_named_notready	他在避開區裡；「點名走進去」要用的新版走路程式還沒裝上，所以不能出發。請告訴維護者。
+refuse_named_notready_mesh	他在避開區裡；「點名走進去」要用的新版立體地圖工具還沒裝上，所以不能用立體地圖走。請告訴維護者。
+named_lead	{name}站在避開區裡面（{area}）。
+named_why	為什麼要避開：{why}
+named_enters	平常程式會繞過這個地方；這一趟是你點名，會走進去。走完之後人物可能還在區域裡，下一次出發時程式會先用最短的路走出來。
+named_far	他離這裡直線約 {yd} 碼，超過立體地圖從現場出發的上限 {max} 碼，這一趟改用走路程式（一樣只開放他這一區）。
+named_confirm_keys	要走進去請打 y；只按 Enter 或 → 不會出發。←、Esc 或 n＝回上一頁，q＝離開
+named_prompt_lines	要走進去請打 y 再按 Enter（只按 Enter 不會出發；打 b 再按 Enter 回上一頁）：
+named_enter_ignored	只按 Enter 或 → 不會出發。要走進避開區請打 y，回上一頁請按 ← 或 Esc。
+named_line_back	打的是「{text}」，沒有出發。要走進避開區請打 y 再按 Enter。
+named_after_inside	人物現在站在避開區裡（{area}）。下一次出發時，程式會先用最短的路走出這個區域，再走去目的地。
+named_after_outside	人物現在已經在避開區外面（{area}）。
+named_after_unknown	不知道人物現在是不是還在避開區裡（{area}）；如果還在，下一次出發時程式會先用最短的路走出來。
+named_noreach_far	他在避開區裡，只能從離他 {max} 碼以內用立體地圖走過去；人物現在離他直線約 {yd} 碼，太遠了，所以沒有出發。請先對{near}按「出發」走近一點（那一位在避開區外面），再回來對他按「出發」。
+named_noreach_unknown	他在避開區裡，只能從離他 {max} 碼以內用立體地圖走過去；這次讀不到人物的位置，不知道離他多遠，所以沒有出發。請先對{near}按「出發」走近一點（那一位在避開區外面），再回來對他按「出發」。
+named_noreach_mesh	他在避開區裡；走路程式沒有在他旁邊開過視窗的站位，走不到他，所以不用走路程式。他只能從離他 {max} 碼以內用立體地圖走過去：請回到他的頁面按「出發」。人物離他超過 {max} 碼時，先對{near}按「出發」走近一點（那一位在避開區外面），再回來對他按「出發」。
+named_near_named	他附近的 {other}（離他約 {d2} 碼）
+named_near_any	同一區（{district}）裡、避開區外面的另一位 NPC
+named_far_unknown	這次讀不到人物的位置，不知道離他多遠，所以不用立體地圖，這一趟改用走路程式（它在他旁邊開過視窗；一樣只開放他這一區；上限是 {max} 碼）。
+avoidarea_default_name	{name}身邊 {r} 碼內
+avoidarea_default_why	這個地方曾經出過事，維護者同意平常繞開。
+avoidarea_1453_74.26_59.17_name	舊城區，達舍爾·石拳身邊 {r} 碼內
+avoidarea_1453_74.26_59.17_why	別的玩家在這裡接任務時，他身邊會冒出 25 到 26 級的敵對打手。2026-11-15 當時 20 級的人物從他旁邊 16.5 碼經過時被打死，維護者當天同意把這裡設成避開區，11-26 從 27 碼縮成 20 碼。
+end_keep	開到他的視窗之後就停在那裡：視窗開著，人物留在他旁邊，不會走回去（沒開到才照原本的做法走回來）。
+end_keep_mesh	用立體地圖走到、開到他的視窗之後就停在那裡：視窗開著，人物留在他旁邊，不會走回去（沒開到才照原本的做法走回出發的地方）。
+res_keep_window	{name}的視窗開著，人物留在他旁邊；開到視窗之後程式沒有再按任何鍵。
+res_keep_selected	已經選中{name}，人物留在他旁邊；之後程式沒有再按任何鍵。
+res_keep_lookclosed	{name}的視窗是在掃視的那一步打開的，掃視自己把視窗關了；人物留在他旁邊。要跟他說話，請在遊戲裡對他按互動鍵。
+stay_refuse_named_what	人物還站在避開區裡（上次點名用立體地圖走到{name}旁邊就停下來），可是選單沒有那一趟走進去的路線紀錄，不能照原路帶它出來，所以沒有出發。
+stay_refuse_named_moved_what	人物已經不在上次停下來的地方（{name}旁邊），可是還在避開區裡；選單不能照原路帶它出來，所以沒有出發。
+named_after_inside_out	人物現在站在避開區裡（{area}）。下一次出發時，程式會先照走進來的原路走出這個區域，再走去目的地。
+winclose_start	先關掉上次留著的{name}的視窗……
+winclose_done	{name}的視窗關好了，接著出發。
+winclose_alive	關視窗的程式還在跑；等它結束再出發。
+winclose_head	沒有出發：上次留著的{name}的視窗沒有關掉
+winclose_stopfile_what	有停止檔，所以沒有去關{name}的視窗。
+winclose_blind_what	畫面中斷的旗標還在，所以沒有去關{name}的視窗。
+winclose_bw_what	barwatch 沒有停下來，所以沒有去關{name}的視窗。
+winclose_nostart_what	關視窗的程式啟動不了。
+winclose_refused_what	關窗程式核對角色失敗，沒有送鍵。
+winclose_refused_do	請確認已登入正確角色，且遊戲畫面上的狀態列清楚可見，再出發。
+winclose_unconfirmed_what	無法確認關窗程式的執行結果，這趟沒有出發。
+winclose_noread_what	關完之後讀不到遊戲的狀態列，不知道{name}的視窗關了沒有。
+winclose_still_what	關過一次之後，遊戲裡還是有視窗開著。
+winclose_do	請在遊戲裡關掉視窗，再出發一次。
+winclose_gone	再看一次畫面，{name}的視窗已經關了，什麼都沒有按，接著出發。
+winclose_prenoread_what	要關{name}的視窗之前再讀一次遊戲的狀態列，讀不到，不知道現在畫面上開著什麼，所以什麼都沒有按。
+winclose_other_what	要關之前再看一次，遊戲裡開著的已經不是{name}的視窗，所以什麼都沒有按。
+offer_way_what	{name}以前用{way}在 {date} 開過他的視窗。
+offer_way_name_hand	錄好的路線
+offer_way_name_mesh	立體地圖從人物現在的位置走
+offer_way_line_hand	按 c 改用錄好的路線走（會先給你看確認畫面）；按其他鍵回到這位 NPC 的頁面。
+offer_way_line_hand_m	按 c 改用錄好的路線走（會先給你看確認畫面）；按 m 用立體地圖從人物現在的位置走過去；按其他鍵回到這位 NPC 的頁面。
+offer_way_line_mesh	按 m 用立體地圖從人物現在的位置走過去（會先給你看確認畫面）；按其他鍵回到這位 NPC 的頁面。
+offer_way_lines_hand	打 c 再按 Enter，改用錄好的路線走；直接按 Enter 回到這位 NPC 的頁面：
+offer_way_lines_hand_m	打 c 再按 Enter 改用錄好的路線走；打 m 再按 Enter 用立體地圖從人物現在的位置走過去；直接按 Enter 回到這位 NPC 的頁面：
+offer_way_lines_mesh	打 m 再按 Enter，用立體地圖從人物現在的位置走過去；直接按 Enter 回到這位 NPC 的頁面：
+pre_human_needed_offgraph_do	下一步：請先把人物帶回走過的街道，再回到選單直接按「出發」。
+pre_human_needed_other_do	下一步：請先確認遊戲裡的人物安全並依上面指示處理，再回到選單直接按「出發」。
+travel_group	出城
+travel_count	{n} 條路線（不是 NPC）
+travel_here_mark	　〔人物在城外：從這裡回城〕
+travel_here_note	人物在{map}（{city}城外）：要回{city}，請選「{city} › 依分區找 › {group}」裡的「{route}」。
+travel_here_line	人物在{map}（城外）：請選「{route}」回{city}。
+travel_go	出發
+travel_item_tram	搭地鐵到鐵爐堡
+travel_item_tramstormwind	搭地鐵到暴風城
+why_trifstart_what	目前的位置或開著的視窗無法對到可走回鐵爐堡地鐵的路線。
+why_trifstart_do	請到已建回程的 NPC 站位，或鐵爐堡地鐵抵達點（76.41，51.23）再出發。
+why_trifnocar_what	在鐵爐堡月台等了 5 分半鐘，沒有看到可搭的車廂進站。人物仍在月台邊。
+why_trifnocar_do	可自行搭車，或走回鐵爐堡的地鐵抵達點（76.41，51.23）後再用選單出發。
+why_trswexit_what	未確認人物到達暴風城矮人區的地鐵出口，選單停在鐵爐堡頁面。
+why_trswexit_do	請查看人物是否仍在地鐵內。進到暴風城後可從主選單重新讀取位置。
+travel_line_tramstormwind	可從已建回程的 NPC 站位、地鐵門前或地鐵抵達點出發。若開著該站 NPC 的視窗，確認出發後會先關窗。抵達暴風城矮人區的地鐵出口後，選單會切到暴風城。
+travel_need_do_tramstormwind	請先到鐵爐堡已建回程的 NPC 站位，或地鐵抵達點（76.41，51.23），再選「搭地鐵到暴風城」。
+travel_item_goldshire	到閃金鎮
+travel_item_fromgoldshire	從閃金鎮回暴風城
+travel_item_darkshore	從暴風港搭船到黑海岸
+travel_line_darkshore	走到暴風港碼頭後，看到船停妥、舷梯接岸時點「舷梯已接好」，人物會自動上船。抵達黑海岸奧伯丁後，請自行下船，在木碼頭約（31.23，41.18）站定，再點「已通過舷梯」。
+travel_need_do_darkshore	請先回到暴風城，在能走到暴風港的街道上出發。
+tphase_boat_approach	前往暴風港碼頭
+tphase_boat_wait	在暴風港候船，船停妥且舷梯接岸後請點「舷梯已接好」
+tphase_boat_board	在暴風港上船
+tphase_boat_ride	乘船前往黑海岸，等待停靠奧伯丁
+tphase_boat_disembark	請沿舷梯下船，到奧伯丁木碼頭站定後點「已通過舷梯」
+tphase_boat_ashore	已到奧伯丁碼頭，確認下船位置
+why_boat_start_what	無法從目前位置開始黑海岸航線。
+why_boat_start_do	請確認人物在暴風城，再查看下方的出發位置與原因。
+why_boat_wait_what	在暴風港的候船階段未能確認登船條件。
+why_boat_wait_do	請確認自己在往黑海岸的碼頭，並留意船與舷梯的位置。
+why_boat_board_what	未能確認人物已登上往黑海岸的船。
+why_boat_board_do	請先看人物在碼頭還是船上，再決定下一步。
+why_boat_ride_what	航行途中未能確認船已停靠奧伯丁。
+why_boat_ride_do	請查看人物所在的地圖，以及船是否已停靠碼頭。
+why_boat_exit_what	未能確認人物已在奧伯丁碼頭下船。
+why_boat_exit_do	請查看人物是否仍在甲板上；船靠岸後可沿舷梯下船。
+why_boat_unsafe_what	航線檢查到目前的狀態不適合繼續。
+why_boat_unsafe_do	請查看下方紀錄，確認角色狀態與所在位置。
+travel_line_tram	從人物現在的位置走到暴風城的地鐵入口，坐礦道地鐵到鐵爐堡，停在鐵爐堡那一頭的地鐵出口。大約 3～6 分鐘（要等車廂進站）。
+travel_line_goldshire	從人物現在的位置走到暴風城城門的橋上，出城沿大路走到閃金鎮，停在閃金鎮的杜漢元帥附近。大約 3 分鐘。
+travel_line_fromgoldshire	從閃金鎮附近的大路走回暴風城城門，過橋進城，停在城門內的橋上。大約 2～3 分鐘。出發時人物要站在閃金鎮往城門的大路上。
+travel_abort_tram	坐地鐵那一段（等車、上車、坐車）按 Ctrl+C 不會馬上停，要等那一步做完。
+travel_refuse_badscript	這條路線的程式檔設定不對（{file}），請告訴維護者
+travel_refuse_noscript	這條路線的程式檔不在（{file}），可能還沒安裝
+travel_name_start	「{name}」的出發點
+travel_need_do_fromgoldshire	請先把人物帶到{need}：閃金鎮往暴風城城門的大路上（站在路上，不要離路太遠），再出發。
+travel_res_arrived	結果：{name}——到了{where}（共 {secs} 秒）。
+travel_res_refused	結果：{name}——沒有出發，人物沒有移動。
+travel_res_stopped	結果：{name}——在半路停下來了（共 {secs} 秒）。
+travel_owner_stopped	你中途停下了這一趟。
+travel_place_tram	人物現在在：礦道地鐵站裡（暴風城和鐵爐堡之間）
+prompt_back_travel	按 Enter 回到這條路線的頁面。
+prompt_back_travel_o	按 o 看程式的完整原話；按 Enter 回到這條路線的頁面。
+retry_line_rez_travel	按 Enter 繼續「{name}」（原本要做的事）；Esc 或 ← 回上一頁。
+tphase_run	{name}：進行中（腳本自己一步一步檢查；請不要動鍵盤和滑鼠）
+tphase_end	{name}：結束了，整理結果中
+why_trneed_what	「{name}」要從{need}出發，人物現在不在{need}。
+why_trneed_do	請先把人物帶到{need}，再出發。
+why_trround_what	維護者的一輪走路正在進行，這條路線不能同時跑；人物沒有移動。
+why_trround_do	等那一輪結束，再出發。
+why_trlock_what	另一個選單正在讓人物走路，這條路線不能同時跑；人物沒有移動。
+why_trlock_do	等那邊走完（或把那個選單關掉），再出發。
+why_trrule_what	坐地鐵要用哪一版程式的設定（TRAM_RULE）不是 old 也不是 new；人物沒有移動。
+why_trrule_do	請維護者把這個設定改成 old 或 new（或刪掉它，預設是 new），再出發。
+why_trnoscript_what	這條路線要用的程式檔不在（可能還沒安裝）；人物沒有移動。
+why_trnoscript_do	請告訴維護者：這條路線的程式還沒裝好。
+why_trgo_what	走到出發點的那一段（走路程式）沒有走到：可能還沒起步，也可能走到一半。
+why_trgo_do	請看一下人物停在哪裡，把它帶回暴風城的街上，再出發；一直這樣就告訴維護者。
+why_trfar_what	走到地鐵入口時停在離入口太遠的地方（要在 2.5 碼以內），所以沒有進地鐵。
+why_trfar_do	再出發一次通常就可以；一直這樣就告訴維護者。
+why_tredgeout_what	出城門的時候沒有走到艾爾文森林（地圖沒有換過去），腳本停下來了。
+why_tredgeout_do	請看一下人物在城門的哪裡；站在橋上的話可以再出發一次，不確定就告訴維護者。
+why_tredgein_what	過橋進城的時候沒有回到暴風城（地圖沒有換過去），腳本停下來了。
+why_tredgein_do	請看一下人物在橋的哪裡；還在艾爾文森林的大路上就可以再出發一次，不確定就告訴維護者。
+why_troffroad_what	人物離錄好的路太遠，這條路線沒辦法從這裡出發；人物沒有走。
+why_troffroad_do	請先把人物帶到閃金鎮往暴風城城門的大路上（站在路上），再出發。
+why_trroute_what	腳本算不出這一段的路線（或算出來的路不合理），這一段沒有開始走。
+why_trroute_do	請把人物帶到大路上再出發一次；一直這樣就告訴維護者。
+why_trbridge_what	人物不在城門橋上該在的位置，腳本為了安全停下來了。
+why_trbridge_do	請看一下人物在哪裡，把它帶到城門的橋上或附近的大路，再出發。
+why_trzoom_what	小地圖的縮放沒有調到腳本要的那一格（城外的小地圖、縮放第 5 格），腳本為了安全停下來了。
+why_trzoom_do	請在遊戲裡把小地圖縮放調到最近的第 5 格（數字鍵盤 + 放大，一次一格），再出發。
+why_trsize_what	地鐵畫面尺寸不支援，無法辨識車廂。已在月台停止，沒有上車。
+why_trsize_do	請記下下方的畫面尺寸，將遊戲視窗調回 2364×1330 或 2370×1333。人物在月台邊，請先確認位置再移動。
+why_trimage_what	地鐵截圖或車廂辨識失敗。無法確認車廂是否進站，已停止上車。
+why_trimage_do	請確認遊戲畫面可見，並保留本次紀錄及截圖。人物在月台邊，請先確認位置再移動。
+why_trnocar_what	在月台等了 5 分半鐘，沒有確認到可安全上車的新車廂。人物仍在月台邊。
+why_trnocar_do	請先把人物走回暴風城（出地鐵站），再出發；一直這樣就告訴維護者。
+why_trnoif_what	坐到鐵爐堡那一頭之後，沒有走進鐵爐堡（地圖沒有換過去），腳本停下來了。
+why_trnoif_do	請看一下人物在地鐵站的哪裡；自己走進鐵爐堡就可以，不確定就告訴維護者。
+why_trtram_what	坐地鐵的那一段在半路停下來了（腳本為了安全停止，後面的按鍵都沒有送）。
+why_trtram_do	請先看遊戲畫面，看人物在地鐵站的哪裡（月台、車廂上或大廳），再決定自己走還是告訴維護者。
+why_trwalk_what	走大路的那一段沒有走到（走路的執行程式沒有回報到達），腳本停下來了。
+why_trwalk_do	請看一下人物停在哪裡，把它帶回大路上，再出發；一直卡在同一個地方就告訴維護者。
+why_trhash_what	遊戲裡的角色不是這個腳本要的那個角色，腳本沒有開始走。
+why_trhash_do	請確認遊戲裡登入的是平常用的獵人角色，再出發。
+why_trnoend_what	腳本結束了，但沒有留下結果的那一行（可能中途出錯）；人物停在哪裡不確定。
+why_trnoend_do	請先看遊戲畫面，看人物在哪裡；把下面程式的原話告訴維護者。
+why_mapmemory_what	地圖重算時，可用記憶體不足或無法確認剩餘容量。走路程式已安全停止，原有地圖快取已保留。
+why_mapmemory_do	請等地圖更新完成或可用記憶體恢復後再出發。
+short_mapmemory	建圖記憶體保護
+why_newposition_what	人物位置或移動狀態和規劃時不同，已停止使用這條路線。
+why_newposition_do	請等人物站穩，確認所在地圖和位置後再出發。
+short_newposition	人物位置已變動
+why_agedposition_what	定位讀取花了至少 10 秒，無法確認目前位置，已停止這趟行程。
+why_agedposition_do	請確認遊戲畫面和定位條正常，等人物站穩後再出發。
+short_agedposition	定位已過期
+abort_cleanup_failed	啟動程式已結束，仍無法清除停止檔 {file}。下次出發前請先確認檔案狀態。
+why_mmcovered_what	提示框遮住了小地圖，程式暫時無法確認前方地形，已安全停下。
+why_mmcovered_do	請讓小地圖完整顯示，確認人物在安全的位置後再出發。
+short_mmcovered	提示框遮住小地圖

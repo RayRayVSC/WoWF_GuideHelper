@@ -1,0 +1,50 @@
+t	x	y	heading	kind	src	note
+0	55.5660	55.3888	190.2	manual		
+0	69.0220	62.6560	331.8	manual		
+0	66.8356	64.3648	327.1	stall ground=SEED contact=block	exec:r0009:5	
+0	67.1220	64.3356	240.6	stall ground=DETOUR contact=block	exec:r0009:6	
+0	61.0804	44.1468	85.3	stall ground=SEED contact=slide	exec:r0011:8	
+0	55.4964	55.6644	257.1	stall ground=APPROACH near_class=SEED contact=slide	exec:r0136:1	
+0	55.5208	55.6320	236.4	stall ground=SEED contact=block	exec:r0137:1	
+0	55.4364	55.7384	236.2	stall ground=DETOUR contact=block	exec:r0137:2	
+0	70.8752	58.3184	207.8	stall ground=VERIFIED contact=block	exec:r0015:2	
+0	63.4484	79.8516	240.3	stall ground=SEED contact=block	exec:r0017:4	
+0	63.5000	79.9880	60.3	stall ground=DETOUR contact=block	exec:r0017:5	
+0	63.3824	79.9060	242.2	stall ground=SEED contact=block	exec:r0017:6	
+0	63.6196	80.2880	287.8	stall ground=APPROACH near_class=SEED contact=slide	exec:r0017:9	
+0	63.6868	79.6548	240.2	stall ground=SEED contact=block	exec:r0017:10	
+0	63.7684	79.8844	159.0	stall ground=DETOUR contact=block	exec:r0017:11	
+0	63.2188	73.4876	117.3	repeat_offroute	exec:r0138:2	
+0	63.3684	75.1876	270.3	stall ground=UNKNOWN contact=slide	exec:r0019:5	
+0	71.8316	60.7120	133.5	stall ground=UNKNOWN contact=block	exec:r0139:2	
+0	77.5532	65.8908	44.4	stall ground=VERIFIED contact=block	exec:r0021:8	
+0	60.3160	66.2084	301.4	stall ground=UNKNOWN contact=block	exec:r0140:1	
+0	70.2288	52.8648	307.2	stall ground=VERIFIED contact=slide	exec:r0029:3	
+0	68.4316	50.2120	307.4	stall ground=SEED contact=slide	exec:r0141:3	
+0	68.4292	50.2824	71.8	stall ground=SEED contact=block	exec:r0141:5	
+0	48.9164	49.3208	1.5	stall ground=SEED contact=block	exec:r0142:1	
+0	57.6276	47.9688	236.6	stall ground=APPROACH near_class=VERIFIED contact=block	exec:r0058:81	
+0	57.5780	48.0004	212.7	stall ground=CONNECTOR contact=slide	exec:r0058:82	
+0	55.6100	75.5364	303.8	stall ground=APPROACH near_class=VERIFIED contact=block	exec:r0143:1	
+0	57.6368	47.9572	245.7	stall ground=CONNECTOR contact=slide	exec:r0069:11	
+0	57.6296	47.9660	242.6	stall ground=CONNECTOR contact=slide	exec:r0078:66	
+0	57.6000	47.9984	203.3	stall ground=CONNECTOR contact=slide	exec:r0084:16	
+0	61.0900	70.0696	90.5	repeat_offroute	exec:r0145:3	
+0	32.6680	63.4812	24.8	repeat_offroute	exec:r0090:7	deadend=1
+0	32.5360	63.3896	85.6	stall ground=DETOUR contact=slide	exec:r0090:8	
+0	63.2140	73.4904	198.9	repeat_offroute	exec:r0146:7	
+0	63.2408	73.4736	21.7	stall ground=DETOUR contact=slide	exec:r0146:8	
+0	63.4004	80.4668	220.3	stall ground=APPROACH near_class=SEED contact=slide	exec:r0093:9	
+0	51.6764	85.0224	217.5	stall ground=VERIFIED contact=slide	exec:r0097:4	
+0	76.8992	65.9812	37.8	stall ground=UNKNOWN contact=block	exec:r0098:11	
+0	39.9688	49.7496	89.9	stall ground=CONNECTOR contact=slide	exec:r0107:2	
+0	63.2396	73.4744	157.4	repeat_offroute	exec:r0109:2	deadend=1
+0	63.2244	73.4840	62.8	stall ground=SEED	exec:r0109:6	
+0	63.2988	73.4376	65.9	stall ground=SEED	exec:r0109:8	
+0	61.1176	70.1896	306.1	stall ground=SEED contact=slide	exec:r0112:1	
+0	61.6736	69.6604	215.3	stall ground=APPROACH near_class=SEED contact=slide	exec:r0112:3	
+0	51.5016	85.2004	92.1	stall ground=SEED contact=block	exec:r0148:9	
+0	67.9980	73.7780	225.0	manual		
+0	68.1099	73.6102	225.0	manual		
+0	68.2217	73.4424	225.0	manual		
+0	67.8861	73.9458	225.0	manual		

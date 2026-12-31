@@ -1,0 +1,6 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.7707 74.8978 run
+p 51.7938 74.4489 run stop

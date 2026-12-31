@@ -1,0 +1,117 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 44.8096 53.5324 run
+p 44.5772 53.1768 run
+p 44.3192 52.8656 run
+p 44.0628 52.5520 run
+p 43.8836 52.1344 run
+p 43.6868 51.7332 run
+p 43.5080 51.3148 run
+p 43.3372 50.8876 run
+p 43.1880 50.4476 run
+p 43.1080 49.9652 run
+p 43.0676 49.5808 run
+p 43.0872 49.2416 run narrow noedge
+p 43.1752 48.7636 run
+p 43.3068 48.3072 run
+p 43.4428 47.8532 run
+p 43.5568 47.3860 run narrow noedge
+p 43.6648 46.9436 run
+p 43.7788 46.4768 run
+p 43.8888 46.0072 run
+p 43.9384 45.5156 run
+p 44.0000 45.0284 run
+p 44.0628 44.5392 run
+p 44.0952 44.0728 run
+p 44.0144 43.5912 run
+p 43.9612 43.3468 run
+p 43.6908 43.0644 run
+p 43.5120 42.6456 run
+p 43.2944 42.3088 run narrow noedge
+p 43.0556 41.9628 run narrow noedge
+p 42.8332 41.5940 run narrow noedge
+p 42.6244 41.2420 run narrow noedge
+p 42.4524 41.0680 run
+p 42.3876 41.0552 run
+p 42.2184 41.3476 run
+p 42.1828 41.6028 run narrow noedge
+p 42.1680 42.0984 run narrow noedge
+p 42.1636 42.5960 run narrow noedge
+p 42.1560 42.9100 run narrow noedge
+p 41.9460 43.2944 run narrow noedge
+p 41.7244 43.6640 run narrow noedge
+p 41.5176 44.0532 run
+p 41.3108 44.4424 run
+p 41.0884 44.8092 run
+p 40.8512 45.1564 run
+p 40.6376 45.5020 run
+p 40.4160 45.8720 run
+p 40.2924 46.3304 run
+p 40.1780 46.7972 run
+p 40.0972 47.2784 run
+p 39.9912 47.7476 run
+p 39.8832 47.8753 run
+p 39.7212 48.0668 run
+p 39.4876 48.4192 run narrow noedge
+p 39.2844 48.7788 run narrow noedge
+p 39.0932 49.0420 run narrow noedge
+p 38.8088 49.2968 run narrow noedge
+p 38.5272 49.5612 run narrow noedge
+p 38.2804 49.7568 run narrow noedge
+p 37.9640 49.9092 run narrow noedge
+p 37.6476 50.1016 run narrow noedge
+p 37.3320 50.3236 run narrow noedge
+p 36.8912 50.6230 run narrow noedge
+p 36.4384 50.7971 run narrow noedge
+p 36.1464 50.8548 run narrow noedge
+p 35.8908 50.8788 run narrow noedge
+p 35.5596 50.8268 run narrow noedge
+p 35.2288 50.7428 run narrow noedge
+p 34.8984 50.6248 run narrow noedge
+p 34.5692 50.5620 run
+p 34.2404 50.4980 run
+p 33.9100 50.4624 run
+p 33.5964 50.4292 run
+p 33.2664 50.3744 run
+p 32.9388 50.3008 run
+p 32.6080 50.2644 run
+p 32.2940 50.2308 run
+p 31.9632 50.1956 run
+p 31.6332 50.1524 run
+p 31.3200 50.1416 run narrow noedge
+p 30.6875 50.2793 run narrow noedge
+p 30.3644 50.3756 run
+p 30.0536 50.5484 run
+p 29.7424 50.7216 run
+p 29.4316 50.8948 run
+p 29.1440 51.0840 run
+p 28.9370 51.1300 run
+p 28.6830 51.0100 run
+p 28.4970 50.7200 run
+p 28.4025 50.4419 run
+p 28.3000 50.1000 run
+p 28.1783 49.7125 run
+p 28.0500 49.3000 run
+p 27.9231 48.8950 run
+p 27.8000 48.4800 run
+p 27.6794 48.0244 run
+p 27.5800 47.6000 run
+p 27.5000 47.0300 run
+p 27.4611 46.8737 run narrow noedge
+p 27.4167 46.7352 run narrow noedge
+p 27.3700 46.6200 run narrow noedge
+p 27.2944 46.4983 run narrow noedge
+p 27.2200 46.4200 run narrow noedge
+p 27.1000 46.3580 run narrow noedge
+p 27.0000 46.3500 run narrow noedge
+p 26.8700 46.3580 run narrow noedge
+p 26.7500 46.3710 run narrow noedge
+p 26.6400 46.3920 run narrow noedge
+p 26.5500 46.4220 run narrow noedge
+p 26.4600 46.4700 run narrow noedge
+p 26.3900 46.5350 run narrow noedge
+p 26.3400 46.6400 run narrow noedge
+p 26.3100 46.7900 run narrow noedge
+p 26.2950 46.9500 run narrow noedge stop

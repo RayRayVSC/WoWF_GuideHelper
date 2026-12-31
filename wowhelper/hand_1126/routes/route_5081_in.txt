@@ -1,0 +1,78 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.3460 86.8128 run
+p 51.3366 86.9391 run
+p 51.3348 86.9588 run
+p 51.3179 87.1130 run
+p 51.3010 87.2672 run
+p 51.2805 87.4337 run
+p 51.2609 87.5925 run
+p 51.2590 87.6068 run
+p 51.2230 87.8466 run
+p 51.1870 88.0863 run
+p 51.1510 88.3261 run
+p 51.1151 88.5658 run
+p 51.0791 88.8056 run curve
+p 51.0691 88.8557 run curve
+p 51.0547 88.9033 run narrow noedge curve
+p 51.0360 88.9475 run narrow noedge curve
+p 51.0135 88.9874 run narrow noedge curve
+p 50.9650 89.0624 run narrow
+p 50.9166 89.1373 run curve
+p 50.9002 89.1604 run curve
+p 50.7933 89.2989 run
+p 50.6863 89.4373 run
+p 50.5794 89.5757 run curve
+p 50.5498 89.6210 run curve
+p 50.5256 89.6731 run curve
+p 50.5075 89.7305 run curve
+p 50.4959 89.7916 run noedge curve
+p 50.4913 89.8547 run narrow noedge curve
+p 50.4903 89.9182 run narrow
+p 50.4893 90.1061 run narrow noedge
+p 50.4884 90.2870 run narrow curve
+p 50.4915 90.3488 run curve
+p 50.5012 90.4090 run curve
+p 50.5172 90.4661 run narrow noedge curve
+p 50.5392 90.5185 run narrow noedge curve
+p 50.5666 90.5649 run narrow noedge curve
+p 50.5986 90.6040 run narrow noedge curve
+p 50.6344 90.6348 run narrow noedge curve
+p 50.6731 90.6566 run narrow noedge curve
+p 50.7136 90.6686 run narrow noedge curve
+p 50.7549 90.6707 run narrow noedge curve
+p 50.8819 90.6615 run narrow noedge
+p 51.0088 90.6523 run narrow noedge
+p 51.0939 90.8722 run narrow noedge curve
+p 51.1116 90.9281 run narrow noedge curve
+p 51.1231 90.9874 run narrow noedge curve
+p 51.1529 91.2063 run narrow noedge
+p 51.1826 91.4252 run narrow noedge curve
+p 51.1872 91.4750 run narrow noedge curve
+p 51.1873 91.5252 run narrow noedge curve
+p 51.1793 91.7155 run narrow noedge
+p 51.1714 91.9059 run narrow noedge
+p 51.0980 91.9694 run narrow noedge
+p 51.0980 92.1601 run narrow noedge
+p 51.0980 92.3507 run narrow noedge
+p 51.0980 92.5414 run narrow noedge curve
+p 51.0995 92.5828 run narrow noedge curve
+p 51.1148 92.7928 run narrow noedge
+p 51.1301 93.0027 run narrow noedge
+p 51.1454 93.2126 run narrow noedge curve
+p 51.1465 93.2744 run narrow noedge curve
+p 51.1410 93.3357 run narrow noedge curve
+p 51.1125 93.5304 run narrow noedge
+p 51.0840 93.7252 run narrow noedge
+p 51.0555 93.9199 run narrow noedge
+p 51.0529 93.9406 run narrow noedge
+p 51.0296 94.1567 run narrow noedge
+p 51.0062 94.3728 run narrow noedge
+p 50.9829 94.5889 run narrow noedge curve
+p 50.9799 94.6318 run narrow noedge curve
+p 50.9801 94.6749 run narrow noedge curve
+p 50.9903 94.9084 run narrow noedge
+p 51.0006 95.1420 run narrow noedge
+p 51.0110 95.3755 run narrow noedge stop

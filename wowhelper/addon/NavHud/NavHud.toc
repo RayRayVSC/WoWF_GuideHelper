@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: NavHud
+## Notes: Display only. Draws the player's state as Row 1 (v1) + Row 2 (v2 mouseover/nameplates) colour cells at the top left (format: wowhelper/NAV2_SPEC.md section 3).
+## Version: 2.0.0
+## Author: WoWF_GuideAgent
+
+NavHud.lua

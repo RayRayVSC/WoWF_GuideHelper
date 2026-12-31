@@ -1,0 +1,28 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 75.0532 44.4332 run narrow noedge
+p 75.1721 44.3169 run narrow noedge
+p 75.2981 44.2022 run narrow noedge
+p 75.4200 44.1300 run narrow noedge
+p 75.5929 44.1317 run narrow noedge
+p 75.7500 44.2100 run narrow noedge
+p 75.8775 44.3494 run narrow noedge
+p 75.9900 44.5200 run narrow noedge
+p 76.0969 44.6794 run narrow noedge
+p 76.2000 44.8500 run narrow noedge
+p 76.3056 45.0437 run narrow noedge
+p 76.4100 45.2500 run narrow noedge
+p 76.5131 45.4662 run narrow noedge
+p 76.6100 45.6800 run narrow noedge
+p 76.6900 45.8763 run narrow noedge
+p 76.7700 46.0600 run narrow noedge
+p 76.8656 46.2275 run narrow noedge
+p 76.9700 46.3900 run narrow noedge
+p 77.0956 46.5544 run narrow noedge
+p 77.2000 46.7300 run narrow noedge
+p 77.2412 46.9325 run narrow noedge
+p 77.2300 47.1500 run narrow noedge
+p 77.1487 47.3775 run narrow noedge
+p 77.0400 47.6100 run narrow noedge stop

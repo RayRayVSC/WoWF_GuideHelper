@@ -1,0 +1,112 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 80.3175 61.1885 run
+p 80.3609 60.9774 run noedge
+p 80.4044 60.7663 run noedge
+p 80.4478 60.5551 run noedge
+p 80.4913 60.3440 run noedge
+p 80.5347 60.1329 run noedge
+p 80.5781 59.9218 run noedge
+p 80.6216 59.7107 run noedge curve
+p 80.6287 59.6806 run noedge curve
+p 80.6492 59.6043 run noedge
+p 80.6697 59.5280 run noedge curve
+p 80.6866 59.4766 run noedge curve
+p 80.7085 59.4295 run noedge curve
+p 80.7348 59.3880 run noedge curve
+p 80.7650 59.3528 run noedge curve
+p 80.7983 59.3248 run noedge curve
+p 80.8341 59.3046 run noedge curve
+p 80.8715 59.2926 run noedge curve
+p 80.9096 59.2892 run noedge curve
+p 80.9477 59.2945 run noedge curve
+p 80.9892 59.3068 run noedge curve
+p 81.0303 59.3225 run noedge curve
+p 81.1797 59.3864 run noedge
+p 81.3291 59.4503 run noedge
+p 81.4785 59.5142 run noedge curve
+p 81.5181 59.5366 run noedge curve
+p 81.5547 59.5686 run noedge curve
+p 81.5872 59.6092 run noedge curve
+p 81.6148 59.6574 run noedge curve
+p 81.6367 59.7118 run noedge curve
+p 81.6743 59.8257 run noedge
+p 81.5625 59.9165 run narrow noedge curve
+p 81.5303 59.9385 run noedge curve
+p 81.4451 59.9862 run noedge
+p 81.3599 60.0340 run noedge
+p 81.3514 60.0385 run noedge
+p 81.2067 60.1109 run noedge
+p 81.0620 60.1833 run noedge
+p 80.9173 60.2557 run noedge
+p 80.7726 60.3281 run noedge
+p 80.6279 60.4005 run noedge curve
+p 80.5918 60.4233 run noedge curve
+p 80.5584 60.4542 run noedge curve
+p 80.5286 60.4924 run noedge curve
+p 80.4299 60.6403 run noedge
+p 80.3312 60.7882 run noedge
+p 80.2324 60.9362 run noedge curve
+p 80.2136 60.9678 run noedge curve
+p 80.1971 61.0023 run noedge curve
+p 80.1834 61.0394 run noedge curve
+p 80.1669 61.0979 run noedge curve
+p 80.1187 61.2971 run noedge
+p 80.0706 61.4963 run
+p 80.0224 61.6954 run curve
+p 80.0047 61.7531 run curve
+p 79.9809 61.8056 run curve
+p 79.9516 61.8514 run curve
+p 79.8404 61.9986 run
+p 79.7292 62.1457 run
+p 79.6180 62.2929 run
+p 79.5068 62.4401 run curve
+p 79.4775 62.4859 run curve
+p 79.3841 62.6587 run
+p 79.2907 62.8315 run
+p 79.1973 63.0043 run
+p 79.1039 63.1771 run curve
+p 79.0746 63.2229 run curve
+p 79.0406 63.2608 run curve
+p 79.0030 63.2897 run curve
+p 78.9626 63.3089 run curve
+p 78.9210 63.3212 run
+p 78.7818 63.3565 run
+p 78.6425 63.3918 run
+p 78.5032 63.4271 run curve
+p 78.4759 63.4364 run curve
+p 78.4493 63.4501 run curve
+p 78.4174 63.4697 run
+p 78.3855 63.4893 run curve
+p 78.3507 63.5155 run curve
+p 78.3189 63.5494 run curve
+p 78.2910 63.5902 run curve
+p 78.2675 63.6369 run curve
+p 78.2491 63.6884 run noedge curve
+p 78.2362 63.7436 run noedge curve
+p 78.2290 63.8011 run narrow noedge curve
+p 78.2278 63.8595 run narrow noedge curve
+p 78.2326 63.9176 run narrow noedge curve
+p 78.2432 63.9738 run narrow noedge curve
+p 78.2870 64.1528 run narrow noedge
+p 78.1586 64.3187 run noedge curve
+p 78.1244 64.3560 run noedge curve
+p 78.0865 64.3843 run noedge curve
+p 77.9683 64.4546 run noedge
+p 77.8660 64.3414 run narrow noedge
+p 77.7637 64.2282 run narrow noedge
+p 77.6579 64.3339 run noedge curve
+p 77.6353 64.3593 run noedge curve
+p 77.6147 64.3883 run noedge curve
+p 77.5437 64.5000 run noedge
+p 77.4727 64.6118 run noedge
+p 77.4687 64.6183 run noedge
+p 77.3927 64.7436 run noedge
+p 77.3167 64.8690 run noedge
+p 77.2027 65.0572 run noedge curve
+p 77.1845 65.0908 run noedge curve
+p 77.1690 65.1273 run noedge curve
+p 77.1563 65.1663 run noedge curve
+p 77.0916 65.3984 run stop

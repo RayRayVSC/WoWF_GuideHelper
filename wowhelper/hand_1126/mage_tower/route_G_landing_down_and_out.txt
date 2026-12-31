@@ -1,0 +1,50 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 48.9104 87.9608 run narrow
+p 48.9836 87.8508 run narrow
+p 49.0616 87.7340 run narrow
+p 49.1320 87.6284 run narrow
+p 49.2060 87.5176 run narrow
+p 49.3056 87.4992 run narrow
+p 49.3780 87.4872 run narrow
+p 49.3360 87.3740 run narrow
+p 49.2740 87.2472 run narrow
+p 49.1988 87.1380 run narrow
+p 49.1128 87.0376 run narrow
+p 49.0248 86.9420 run narrow
+p 48.9380 86.8524 run narrow
+p 48.8356 86.8388 run narrow
+p 48.7364 86.8860 run narrow
+p 48.6868 86.9852 run narrow
+p 48.6764 87.1408 run narrow
+p 48.6824 87.2976 run narrow
+p 48.7188 87.4432 run narrow
+p 48.7392 87.5956 run narrow
+p 48.7888 87.7324 run narrow
+p 48.8812 87.8036 run narrow
+p 48.9592 87.7216 run narrow
+p 49.0208 87.5956 run narrow
+p 49.0824 87.4688 run narrow
+p 49.1440 87.3420 run narrow
+p 49.2060 87.2152 run narrow
+p 49.2676 87.0884 run narrow
+p 49.3300 86.9612 run narrow
+p 49.3968 86.8400 run
+p 49.4732 86.7324 run
+p 49.5520 86.6212 run
+p 49.5648 86.6032 run
+p 49.5648 86.6024 run
+p 49.6044 86.4580 run
+p 49.5672 86.1632 run
+p 49.5300 86.0320 run
+p 49.5300 86.0316 run
+p 49.5448 85.8772 run
+p 49.5628 85.7224 run
+p 49.6560 85.7540 run
+p 49.7668 85.7916 run
+p 49.8692 85.8264 run
+p 49.9712 85.8612 run
+p 50.0744 85.8960 run
+p 50.1756 85.9304 run narrow stop

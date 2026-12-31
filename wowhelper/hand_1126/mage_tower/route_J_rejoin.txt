@@ -1,0 +1,8 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 48.7568 86.6880 run narrow
+p 48.8516 86.6808 run narrow
+p 48.9284 86.6212 run narrow
+p 48.9832 86.4920 run narrow stop

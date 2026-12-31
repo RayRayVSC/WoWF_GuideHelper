@@ -1,0 +1,62 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.6787 93.5108 run
+p 51.5462 93.3522 run narrow noedge
+p 51.3148 93.0882 run narrow noedge curve
+p 51.2855 93.0506 run narrow noedge curve
+p 51.2592 93.0082 run narrow noedge curve
+p 51.2363 92.9616 run narrow noedge curve
+p 51.2171 92.9115 run narrow noedge curve
+p 51.2018 92.8583 run narrow noedge curve
+p 51.1906 92.8029 run narrow noedge curve
+p 51.0870 92.1600 run narrow noedge
+p 51.0857 91.9942 run narrow noedge
+p 51.1591 91.9307 run narrow noedge
+p 51.1670 91.7403 run narrow noedge
+p 51.1748 91.5500 run narrow noedge
+p 51.1753 91.5274 run narrow noedge
+p 51.1756 91.3445 run narrow noedge curve
+p 51.1740 91.3005 run narrow noedge curve
+p 51.1690 91.2571 run narrow noedge curve
+p 51.1607 91.2148 run narrow noedge curve
+p 51.1238 91.0601 run narrow noedge
+p 51.0868 90.9054 run narrow noedge curve
+p 51.0786 90.8752 run narrow noedge curve
+p 51.0687 90.8462 run narrow noedge curve
+p 50.9852 90.6250 run narrow noedge
+p 50.8581 90.6250 run narrow noedge
+p 50.7310 90.6250 run narrow noedge
+p 50.6039 90.6250 run narrow noedge
+p 50.5403 90.4598 run narrow noedge curve
+p 50.5250 90.4128 run narrow curve
+p 50.5141 90.3631 run curve
+p 50.5078 90.3116 run curve
+p 50.4928 90.1106 run narrow noedge
+p 50.4778 89.9096 run narrow noedge curve
+p 50.4766 89.8468 run narrow curve
+p 50.4822 89.7846 run curve
+p 50.4946 89.7246 run curve
+p 50.5135 89.6684 run curve
+p 50.5382 89.6177 run curve
+p 50.5681 89.5737 run curve
+p 50.6792 89.4354 run
+p 50.7903 89.2971 run
+p 50.9014 89.1589 run
+p 50.9693 89.0711 run narrow noedge curve
+p 50.9937 89.0348 run narrow noedge curve
+p 51.0147 88.9938 run narrow noedge curve
+p 51.0318 88.9490 run narrow noedge curve
+p 51.0448 88.9012 run narrow curve
+p 51.0747 88.7643 run
+p 51.1046 88.6275 run curve
+p 51.1111 88.5924 run curve
+p 51.1443 88.3711 run
+p 51.1775 88.1499 run
+p 51.2107 87.9286 run
+p 51.2439 87.7074 run
+p 51.2771 87.4861 run
+p 51.3103 87.2648 run
+p 51.3435 87.0436 run
+p 51.3460 86.8128 run stop

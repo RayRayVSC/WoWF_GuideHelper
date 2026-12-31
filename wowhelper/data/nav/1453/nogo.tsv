@@ -1,0 +1,14 @@
+kind	coords	reason
+noexplore	51.2 68.8 35	Stockade hall, instance portal inside; only walked ground here
+wcircle	56.9 73.7 1.5	canal water
+wcircle	55.4 69.3 3	canal water
+nostep	80.3000 70.5000 14	SI:7 house: two floors
+nostep	80.3592 70.0776 8	SI:7 house: a fall to the floor below
+circle	63.58 79.96 5	bank hall: a maze of queue ropes
+avoid	74.26 59.17 20	Dashel Stonefist (npc 4961): hostile thugs stand near him
+noexplore	71.7212 60.7872 6	wall base of the Old Town arch beside the street
+circle	55.35 69.45 9	fishing dock: its stairs run down into the water
+field	60.2460 66.0782 5.0	touches stall at 60.3160,66.2084 and stall at 60.1760,65.9480
+levels	48.80 86.70 38	mage tower: outer ramp, inner spiral and the sanctum room lie above each other
+field	63.2888 80.3576 5.4	touches jump_failed at 63.4004,80.4668 and jump_ok at 63.1772,80.2484
+field	63.3526 73.4050 4.0	touches stall at 63.2988,73.4376 and stall at 63.4064,73.3724

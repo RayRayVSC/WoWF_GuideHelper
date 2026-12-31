@@ -1,0 +1,34 @@
+# The installation and the environment test on a clean Windows computer. No game there: nothing walks, no key is pressed.
+name: environment test
+on:
+  push:
+    branches: [main]      # a tag alone does not start it a second time
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          architecture: x64
+      # Exit code 1 is right here: everything that needs the game is still missing.
+      - name: setup.bat as a new user starts it
+        shell: cmd
+        run: |
+          call .\setup.bat < nul
+          if %errorlevel% neq 1 exit /b 1
+          exit /b 0
+      - name: the environment test has everything
+        run: .venv\Scripts\python.exe -B wowhelper\check_env.py
+      - name: the executor and the programs belong together
+        run: .venv\Scripts\python.exe -B wowhelper\build_nav.py --check
+      - name: menu self test
+        run: .venv\Scripts\python.exe -B -X utf8 wowhelper\navmenu.py --selftest
+      - name: tests
+        run: .venv\Scripts\python.exe -B -X utf8 -m pytest -q wowhelper\tests

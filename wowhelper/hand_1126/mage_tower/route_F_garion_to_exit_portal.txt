@@ -1,0 +1,22 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+# portalend 48.95 87.90
+p 48.9792 86.4952 run narrow
+p 49.0080 86.7772 run narrow
+p 48.9432 86.9012 run narrow
+p 48.8636 87.0028 run narrow
+p 48.7832 87.1028 run narrow
+p 48.7040 87.2056 run narrow
+p 48.6328 87.3208 run narrow
+p 48.5616 87.4368 run narrow
+p 48.4896 87.5504 run narrow
+p 48.4176 87.6640 run narrow
+p 48.3452 87.7780 run narrow
+p 48.2728 87.8924 run narrow
+p 48.2004 88.0060 run narrow
+p 48.1288 88.1192 run narrow
+p 48.0564 88.2332 run narrow
+p 47.9836 88.3480 run narrow
+p 47.8860 88.5010 run narrow

@@ -1,0 +1,37 @@
+# programs built on your computer
+*.exe
+wowhelper/nav_build.json
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+# what the programs write while they run: your own walks, logs and pictures stay on your computer
+logs/
+wowhelper/shots/
+wowhelper/*.route
+wowhelper/*.flag
+wowhelper/nav_mode.txt
+wowhelper/nav_cam.txt
+wowhelper/nav_status.txt
+wowhelper/HUMAN_NEEDED.txt
+wowhelper/data/nav/STOP
+wowhelper/data/nav/*.json
+!wowhelper/data/nav/config.json
+wowhelper/data/nav/*/cache/
+wowhelper/data/nav/trace/
+wowhelper/data/npcmenu/menu_runs*.tsv
+wowhelper/data/npcmenu/menu_*.json
+!wowhelper/data/npcmenu/menu_config.json
+wowhelper/data/npcmenu/*_batches.tsv
+wowhelper/data/npcmenu/npcs_prev.tsv
+wowhelper/data/npcmenu/change_report.txt
+wowhelper/data/npcmenu/build_info.txt
+# files taken from your own game folder
+wowhelper_dev/mesh3d*/raw/
+wowhelper_dev/mesh3d*/out/*
+!wowhelper_dev/mesh3d/out/dd/
+wowhelper_dev/mesh3d/out/dd/*
+!wowhelper_dev/mesh3d/out/dd/exclude.tsv
+!wowhelper_dev/mesh3d/out/dd/walktop.tsv
+wowhelper_dev/mesh3d*/cache/

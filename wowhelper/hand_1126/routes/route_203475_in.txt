@@ -1,0 +1,76 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 36.2772 67.5425 run
+p 36.4080 67.4420 run
+p 36.5387 67.3415 run
+p 36.6695 67.2411 run
+p 36.8002 67.1406 run
+p 36.9310 67.0402 run
+p 37.0617 66.9397 run
+p 37.1149 66.8989 run narrow noedge
+p 37.1680 66.8581 run
+p 37.2211 66.8173 run narrow noedge
+p 37.2799 66.8173 run narrow noedge
+p 37.3387 66.8173 run
+p 37.3975 66.8173 run narrow noedge
+p 37.4563 66.8173 run narrow noedge
+p 37.4743 66.8173 run narrow noedge
+p 37.4974 66.8518 run
+p 37.4887 66.9405 run narrow noedge
+p 37.4800 67.0293 run
+p 37.4585 67.2477 run
+p 37.4371 67.4662 run
+p 37.4157 67.6846 run
+p 37.3943 67.9030 run
+p 37.3823 68.0259 run
+p 37.3142 68.2212 run
+p 37.2462 68.4164 run
+p 37.1781 68.6117 run
+p 37.1101 68.8070 run
+p 37.0420 69.0022 run
+p 36.9740 69.1975 run
+p 36.9059 69.3928 run
+p 36.8591 69.5270 run
+p 36.8230 69.5977 run narrow noedge
+p 36.7843 69.6658 run narrow noedge
+p 36.7457 69.7339 run narrow noedge
+p 36.7070 69.8020 run narrow noedge
+p 36.6683 69.8701 run narrow noedge
+p 36.6297 69.9382 run narrow noedge
+p 36.5910 70.0063 run narrow noedge
+p 36.5523 70.0744 run narrow noedge
+p 36.4571 70.2420 run
+p 36.3917 70.3572 run
+p 36.3530 70.4253 run narrow noedge
+p 36.3233 70.4777 run
+p 36.3233 70.6987 run
+p 36.3233 70.7540 run narrow noedge
+p 36.3463 70.8230 run narrow noedge
+p 36.4384 70.9612 run narrow noedge
+p 36.5857 70.9612 run narrow noedge
+p 36.7330 70.9612 run narrow noedge
+p 36.7837 70.9612 run narrow noedge
+p 36.8067 70.9957 run narrow noedge
+p 36.8297 71.0993 run narrow noedge
+p 36.8654 71.3132 run narrow noedge
+p 36.8988 71.5137 run narrow noedge
+p 36.9386 71.7227 run narrow noedge
+p 36.9448 71.7554 run narrow noedge
+p 36.9317 71.9725 run narrow noedge
+p 36.9218 72.1353 run narrow noedge
+p 36.8278 72.2998 run narrow noedge
+p 36.7837 72.3770 run narrow noedge
+p 36.7837 72.5842 run narrow noedge
+p 36.8012 72.6694 run narrow noedge
+p 36.8186 72.7546 run narrow noedge
+p 36.8642 73.2763 run narrow noedge curve
+p 36.8731 73.3339 run narrow noedge curve
+p 36.8892 73.3878 run narrow noedge curve
+p 36.9120 73.4361 run narrow noedge curve
+p 36.9405 73.4769 run narrow noedge curve
+p 37.1619 73.7367 run narrow noedge curve
+p 37.1883 73.7808 run narrow noedge curve
+p 37.2029 73.8358 run narrow noedge curve
+p 37.2104 73.8900 run narrow noedge stop

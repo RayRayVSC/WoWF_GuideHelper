@@ -1,0 +1,141 @@
+{
+  "map_id": 1453,
+  "name": "Stormwind City",
+  "transform": {
+    "origin_x": -7995.8333,
+    "yd_per_pct_y": 11.583333,
+    "origin_y": 1722.9166,
+    "yd_per_pct_x": 17.374999
+  },
+  "walker": {
+    "scale": "17.7 11.8",
+    "mmscale": "21.3",
+    "mmscale_in": "23.7"
+  },
+  "grid": {
+    "bbox": [
+      -9160.0,
+      -7990.0,
+      -20.0,
+      1725.0
+    ],
+    "cell": 0.4
+  },
+  "extract": {
+    "wdt_fdid": 775971,
+    "wdt_name": "azeroth",
+    "tiles_x": [
+      28,
+      32
+    ],
+    "tiles_y": [
+      46,
+      49
+    ],
+    "placement_box": [
+      -9160.0,
+      -7990.0,
+      -20.0,
+      1730.0
+    ],
+    "core_box": [
+      -8900.0,
+      -8700.0,
+      500.0,
+      800.0
+    ],
+    "main_prefix": "stormwind"
+  },
+  "geom": {
+    "near_box": [
+      -9200.0,
+      -7950.0,
+      -60.0,
+      1770.0
+    ],
+    "near_pad": 50.0,
+    "terrain_winding_fix": false
+  },
+  "doodads": {
+    "terrain_pad": 20.0,
+    "small_h": 0.45,
+    "small_w": 3.0,
+    "exclude_seed": "{mesh3d}/out/dd/exclude.tsv",
+    "walktop_seed": "{mesh3d}/out/dd/walktop.tsv"
+  },
+  "grid_rules": {
+    "water_depth": 0.0,
+    "drop_unlinked_terrain": false,
+    "street_seed": [
+      43.75,
+      43.45,
+      96.0
+    ]
+  },
+  "dirs": {
+    "raw": "raw_1453",
+    "out": "out_1453",
+    "read_raw": "{mesh3d}/raw",
+    "read_out": "{mesh3d}/out"
+  },
+  "files": {
+    "collision": "stormwind_collision.npz",
+    "terrain": "terrain.npz",
+    "grid_plain": "walkgrid.npz",
+    "grid_dd": "walkgrid_dd.npz",
+    "doodad_npz": "doodad_collision.npz",
+    "doors": "doors.tsv",
+    "portals": "portals.tsv",
+    "doodads_tsv": "doodads.tsv",
+    "manifest": "extract_manifest.json",
+    "dd_dir": "dd"
+  },
+  "data": {
+    "creatures": "{wowhelper}/data/cmangos_classicdb/sw_creatures.tsv",
+    "patrol": "{wowhelper}/data/cmangos_classicdb/patrol_points.tsv",
+    "nogo": "{wowhelper}/data/nav/1453/nogo.tsv",
+    "learned": "{wowhelper}/data/mesh3d/learned_blocks.tsv",
+    "hand_routes": "{wowhelper}/data/npcmenu/hand_routes.tsv",
+    "menu_runs": "{wowhelper}/data/npcmenu/menu_runs.tsv",
+    "targets": "{wowhelper}/data/nav/1453/targets.tsv",
+    "npcs": "{wowhelper}/data/npcmenu/npcs.tsv",
+    "menu_map_id": 1453
+  },
+  "seek": {
+    "area_walkers": {
+      "11827": [
+        37.8,
+        64.8,
+        90.0,
+        30.0,
+        "Kimberly Grant, Park lawn"
+      ],
+      "11828": [
+        37.82,
+        64.85,
+        90.0,
+        30.0,
+        "Kelly Grant, Park lawn"
+      ]
+    }
+  },
+  "checks": {
+    "stall_points": [
+      [
+        37.3656,
+        74.0904,
+        27.0
+      ],
+      [
+        37.5248,
+        74.0176,
+        107.0
+      ],
+      [
+        37.484,
+        74.0364,
+        137.0
+      ]
+    ]
+  }
+}

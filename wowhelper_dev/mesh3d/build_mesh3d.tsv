@@ -1,0 +1,19 @@
+key	text
+there	已經有立體地圖，所以沒有重做。想重做，加上 --force。
+old	遊戲更新過了，現在的立體地圖是用舊的遊戲檔案做的。
+not_there	還沒有立體地圖。
+no_game	找不到遊戲資料夾。先開著遊戲再執行一次，或在專案根目錄執行 .\setup.bat --game <遊戲資料夾>
+no_packages	缺少這些套件：%s。在專案根目錄執行 .\setup.bat --only packages
+no_space	磁碟空間不夠：至少要 1.5 GB，現在剩 %s GB。
+no_python	立體地圖用的 Python 不能用。刪掉這個資料夾再執行一次：%s
+start	從自己的遊戲檔案產生立體地圖，約 2 分鐘。只讀遊戲檔案，不會更動遊戲。
+do_read	1/8 讀取地形和建築
+do_walls	2/8 計算牆和地板
+do_things_read	3/8 讀取擺設
+do_things	4/8 計算擺設
+do_floors	5/8 產生行走地圖
+do_harbour_ground	6/8 整理港口地形
+do_harbour	7/8 產生港口地圖
+do_route	8/8 試排一條路線
+failed	沒有完成，做到一半的地圖已經清掉。詳細紀錄在 %s，最後幾行是：
+done	立體地圖完成，用了 %s 秒。選單重新打開後，就能找會走動的人，也能用立體地圖排路線。

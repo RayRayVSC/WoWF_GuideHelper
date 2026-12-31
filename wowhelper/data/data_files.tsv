@@ -1,0 +1,14 @@
+file	bytes	needed	use
+wowhelper/data/nav/1453/seed.tsv	1000000	yes	走過的路（最早的紀錄）。少了這兩份紀錄就沒有路網，排不出任何路線
+wowhelper/data/nav/1453/walked.tsv	1000000	yes	走過的路（每次走路都會補上）
+wowhelper/data/nav/1453/targets.tsv	1000	yes	目標 NPC 的清單
+wowhelper/data/nav/1453/nogo.tsv	100	yes	不能進入的地方
+wowhelper/data/nav/1453/joins.tsv	100	no	兩段路之間的接點，用在少數室內 NPC
+wowhelper/data/nav/1453/portals.tsv	100	no	傳送門，用在法師塔裡的 NPC
+wowhelper/data/nav/1453/mmwater.tsv	100000	no	小地圖上看到的水面，讓路線離水遠一點
+wowhelper/data/nav/1453/water_known.tsv	100	no	確認過可以經過的水邊
+wowhelper/data/nav/1453/contacts.tsv	100	no	撞過東西的地方
+wowhelper/data/nav/1453/stalls.tsv	100	no	卡住過的地方
+wowhelper/data/nav/1453/stepdown.tsv	1000	no	有落差的地方
+wowhelper/data/nav/1453/falls.tsv	20	no	掉下去過的地方
+wowhelper_dev/mesh3d/out/walkgrid_dd.npz	1000000	no	立體地圖，讓路線離牆和落差遠一點

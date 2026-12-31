@@ -1,0 +1,157 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.3464 86.8108 run
+p 51.2496 86.8660 run
+p 51.1516 86.9216 run
+p 51.0536 86.9772 run
+p 50.9608 87.0296 run
+p 50.8628 87.0852 run
+p 50.7728 87.1364 run
+p 50.6664 87.1968 run
+p 50.5684 87.2524 run
+p 50.4708 87.3080 run
+p 50.3728 87.3640 run
+p 50.2748 87.4196 run
+p 50.1916 87.5032 run narrow
+p 50.1384 87.5720 run narrow
+p 50.0852 87.6400 run narrow
+p 50.0312 87.7040 run narrow
+p 49.9716 87.7580 run narrow
+p 49.9092 87.8056 run narrow
+p 49.8468 87.8536 run narrow
+p 49.7844 87.9016 run narrow
+p 49.7228 87.9488 run narrow
+p 49.6604 87.9968 run narrow
+p 49.5976 88.0436 run narrow
+p 49.5340 88.0836 run narrow
+p 49.4696 88.1240 run narrow
+p 49.4048 88.1644 run narrow
+p 49.3404 88.2048 run narrow
+p 49.2748 88.2404 run narrow
+p 49.2072 88.2648 run narrow
+p 49.1384 88.2772 run narrow
+p 49.0680 88.2776 run narrow
+p 48.9984 88.2776 run narrow
+p 48.9288 88.2780 run narrow
+p 48.8588 88.2784 run narrow
+p 48.7892 88.2732 run narrow
+p 48.7196 88.2600 run narrow
+p 48.6512 88.2384 run narrow
+p 48.5852 88.2064 run narrow
+p 48.5220 88.1628 run narrow
+p 48.4620 88.1064 run narrow
+p 48.4064 88.0444 run narrow
+p 48.3564 87.9708 run narrow
+p 48.3104 87.8912 run narrow
+p 48.2652 87.8128 run narrow
+p 48.2200 87.7332 run narrow
+p 48.1744 87.6532 run narrow
+p 48.1296 87.5732 run narrow
+p 48.0924 87.4844 run narrow
+p 48.0636 87.3904 run narrow
+p 48.0364 87.2932 run narrow
+p 48.0100 87.1972 run narrow
+p 47.9832 87.1008 run narrow
+p 47.9588 87.0016 run narrow
+p 47.9432 86.9008 run narrow
+p 47.9368 86.7960 run narrow
+p 47.9356 86.6904 run narrow
+p 47.9404 86.5872 run narrow
+p 47.9456 86.4820 run narrow
+p 47.9512 86.3756 run narrow
+p 47.9632 86.2484 run narrow
+p 47.9816 86.1480 run narrow
+p 48.0048 86.0496 run narrow
+p 48.0332 85.9536 run narrow
+p 48.0668 85.8616 run narrow
+p 48.1052 85.7748 run narrow
+p 48.1512 85.6956 run narrow
+p 48.2008 85.6224 run narrow
+p 48.2548 85.5544 run narrow
+p 48.3116 85.4964 run narrow
+p 48.3712 85.4412 run narrow
+p 48.4308 85.3868 run narrow
+p 48.4904 85.3320 run narrow
+p 48.5504 85.2768 run narrow
+p 48.6116 85.2268 run narrow
+p 48.6748 85.1840 run narrow
+p 48.7412 85.1484 run narrow
+p 48.8088 85.1236 run narrow
+p 48.8772 85.1064 run narrow
+p 48.9468 85.0972 run narrow
+p 49.0168 85.1012 run narrow
+p 49.0852 85.1180 run narrow
+p 49.1524 85.1464 run narrow
+p 49.2164 85.1876 run narrow
+p 49.2764 85.2416 run narrow
+p 49.3332 85.3024 run narrow
+p 49.3896 85.3636 run narrow
+p 49.4444 85.4292 run narrow
+p 49.4932 85.5036 run narrow
+p 49.5344 85.5876 run narrow
+p 49.5684 85.6792 run narrow
+p 49.5948 85.7752 run narrow
+p 49.6136 85.8760 run narrow
+p 49.6240 85.9800 run narrow
+p 49.6244 86.0848 run narrow
+p 49.6196 86.1888 run narrow
+p 49.6060 86.2920 run narrow
+p 49.5860 86.3928 run narrow
+p 49.5588 86.4880 run narrow
+p 49.5216 86.5772 run narrow
+p 49.4804 86.6616 run narrow
+p 49.4392 86.7464 run narrow
+p 49.3980 86.8312 run narrow
+p 49.3624 86.9212 run narrow
+p 49.3360 87.0196 run narrow
+p 49.3148 87.1176 run narrow
+p 49.2932 87.2168 run narrow
+p 49.2716 87.3164 run narrow
+p 49.2496 87.4160 run narrow
+p 49.2188 87.5088 run narrow
+p 49.1924 87.5868 run narrow
+p 49.1540 87.6736 run narrow
+p 49.1084 87.7536 run narrow
+p 49.0568 87.8236 run narrow
+p 49.0000 87.8840 run narrow
+p 48.9506 87.9080 run narrow
+p 48.9012 87.9320 run narrow stop
+p 48.8536 87.8716 run narrow
+p 48.8112 87.7888 run narrow
+p 48.7688 87.7052 run narrow
+p 48.7260 87.6224 run narrow
+p 48.6924 87.5312 run narrow
+p 48.6668 87.4344 run narrow
+p 48.6516 87.3316 run narrow
+p 48.6516 87.2272 run narrow
+p 48.6616 87.1240 run narrow
+p 48.6956 87.0048 run narrow stop
+p 48.7588 86.9768 run narrow
+p 48.8268 86.9584 run narrow
+p 48.8956 86.9452 run narrow
+p 48.9652 86.9432 run narrow
+p 49.0348 86.9516 run narrow
+p 49.1028 86.9708 run narrow
+p 49.1680 87.0060 run narrow
+p 49.2300 87.0560 run narrow
+p 49.2848 87.1200 run narrow
+p 49.3288 87.2012 run narrow
+p 49.3404 87.2952 run narrow
+p 49.3268 87.3468 run narrow stop
+p 49.3329 87.3565 run narrow stop
+p 49.3127 87.4163 run narrow
+p 49.2924 87.4760 run narrow
+p 49.2480 87.5764 run narrow
+p 49.1980 87.6712 run narrow
+p 49.1348 87.7456 run narrow
+p 49.0620 87.7916 run narrow
+p 49.0068 87.8084 run narrow
+p 48.9516 87.8252 run narrow
+p 48.8772 87.8936 run narrow
+p 48.8088 87.9580 run narrow
+p 48.7408 88.0224 run narrow
+p 48.6728 88.0868 run narrow
+p 48.5534 88.2000 run narrow
+# portalend 48.1784 88.1904

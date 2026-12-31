@@ -1,0 +1,78 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 53.6528 78.8302 run
+p 53.5372 78.7110 run narrow noedge
+p 53.4158 78.5875 run narrow noedge
+p 53.2945 78.4640 run narrow noedge
+p 53.2262 78.3946 run narrow noedge
+p 53.1770 78.3444 run narrow noedge
+p 53.1277 78.2942 run
+p 53.0784 78.2440 run
+p 53.0139 78.1784 run
+p 52.9542 78.1772 run
+p 52.8945 78.1760 run
+p 52.8348 78.1748 run narrow noedge
+p 52.7751 78.1736 run narrow noedge
+p 52.6282 78.1707 run narrow noedge
+p 52.4812 78.1678 run narrow noedge
+p 52.3343 78.1648 run narrow noedge
+p 52.2287 78.1627 run narrow noedge
+p 52.1690 78.1615 run narrow noedge
+p 52.1093 78.1603 run narrow noedge
+p 52.0496 78.1591 run narrow noedge
+p 51.9899 78.1579 run narrow noedge
+p 51.9302 78.1567 run narrow noedge
+p 51.8705 78.1556 run narrow noedge
+p 51.8108 78.1544 run narrow noedge
+p 51.7511 78.1532 run narrow noedge
+p 51.6914 78.1520 run narrow noedge
+p 51.6317 78.1508 run narrow noedge
+p 51.5720 78.1496 run narrow noedge
+p 51.5123 78.1484 run narrow noedge
+p 51.3654 78.1455 run narrow noedge
+p 51.2873 78.1439 run narrow noedge
+p 51.1507 78.2244 run narrow noedge
+p 51.0141 78.3049 run narrow noedge
+p 50.8775 78.3854 run narrow noedge
+p 50.7409 78.4659 run narrow noedge
+p 50.6427 78.5237 run narrow noedge
+p 50.5506 78.5237 run narrow noedge
+p 50.5276 78.4892 run narrow noedge
+p 50.5276 78.3971 run narrow noedge
+p 50.5276 78.3511 run narrow noedge
+p 50.5706 78.2866 run narrow noedge
+p 50.6125 78.2237 run narrow noedge
+p 50.6547 78.1604 run narrow noedge
+p 50.6968 78.0972 run narrow noedge
+p 50.8006 77.9416 run narrow noedge
+p 50.8427 77.8783 run narrow noedge
+p 50.8849 77.8151 run narrow noedge
+p 50.9887 77.6595 run narrow noedge
+p 51.0341 77.5914 run narrow noedge
+p 51.1573 77.4843 run narrow noedge
+p 51.2090 77.4394 run narrow noedge
+p 51.2607 77.3945 run narrow noedge
+p 51.3124 77.3496 run narrow noedge
+p 51.3641 77.3048 run narrow noedge
+p 51.4158 77.2599 run narrow noedge
+p 51.4675 77.2150 run narrow noedge
+p 51.5230 77.1834 run narrow noedge
+p 51.5788 77.1530 run narrow noedge
+p 51.7161 77.0781 run narrow noedge
+p 51.8602 77.0340 run narrow noedge
+p 52.0047 76.9921 run narrow noedge
+p 52.1493 76.9501 run narrow noedge
+p 52.2938 76.9082 run narrow noedge
+p 52.3977 76.8780 run narrow noedge
+p 52.4384 76.8662 run narrow noedge
+p 52.4796 76.8043 run narrow noedge
+p 52.5209 76.7424 run narrow noedge
+p 52.5544 76.6698 run narrow noedge
+p 52.5855 76.5940 run narrow noedge
+p 52.6166 76.5182 run narrow noedge
+p 52.6477 76.4424 run narrow noedge
+p 52.6787 76.3666 run narrow noedge
+p 52.7146 76.2791 run narrow noedge
+p 52.9450 75.1400 run narrow noedge stop

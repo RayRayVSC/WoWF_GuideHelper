@@ -1,0 +1,14 @@
+class	label	match
+flight	飛行管理員（獅鷲獸）	flightmaster
+auction	拍賣	auctioneer
+bank	銀行	banker
+inn	旅店	innkeeper
+supply	補給商人（箭和彈藥、食物飲料、雜貨）	vendor:Ammunition,Ammo,Arrow,Bullet,Bowyer,Bow Merchant,Gun Merchant,Gunsmith,Bow*,Gun*,Arrow*,Fletch*,Food,Drink,Baker,Bread,Butcher,Meat,Fruit,Cheese,Bartender,Barmaid,Waitress,Brewmaid,Wine,Vintner,Ale,Beverage,Pie Vendor,Mushroom,Fungus,Fish Merchant,Fish Vendor,General Goods,General Supplies,General Store,General Merchant,Trade Goods,Trade Supplier,Trade Supplies,Tradesman,Tradeswoman,弓,槍,彈藥,食物,飲料,雜貨
+repair	修理	repair
+hunter	獵人訓練師、寵物訓練師、獸欄管理員	trainer:Hunter,Pet Trainer,獵人,寵物; stablemaster
+profession	專業訓練師	trainer:Alchem*,Blacksmith,Armorsmith,Weaponsmith,Metalsmith,Armor Crafter,Weapon Crafter,Enchant*,Engineer,Herbalis*,Leatherwork*,Leathercraft*,Mining,Miner,Skinn*,Tailor,Cook*,First Aid,Medic,Physician,Trauma Surgeon,Fishing,Fisher*
+classtrainer	其他職業訓練師、武器大師	trainer
+vendor	其他商人	vendor
+service	公會、戰場和其他服務	petitioner; tabard; battlemaster; barber; transmogrifier; spirithealer; spiritguide
+quest	任務	quest; questgiver
+other	其他	*

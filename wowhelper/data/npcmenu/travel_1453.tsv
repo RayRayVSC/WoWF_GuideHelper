@@ -1,0 +1,4 @@
+key	need_map	end_map	script
+# 暴風城「依分區找」最上面的「出城」，一行一條路線，照這裡的順序列出。script 是相對於 wowhelper/ 的路徑。
+# 顯示的字在 ui_text.tsv：travel_item_<key>（名稱）、travel_line_<key>（一行說明）。刪掉這個檔案，「出城」就不再出現。
+tram	1453	1455	tram_hand/menu_tram_to_ironforge.sh

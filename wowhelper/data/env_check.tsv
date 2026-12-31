@@ -1,0 +1,59 @@
+id	name	fix
+level_dry	一、環境測試（不需要遊戲）
+level_walk	二、讓角色實際走路（需要遊戲）
+yes	可以
+no	缺少
+end_walk	結論：環境測試和實際走路需要的東西都有了。
+end_dry	結論：可以做環境測試。實際走路還缺上面標「缺少」的項目。
+end_none	結論：請先補齊第一部分標「缺少」的項目。
+windows	Windows 10 或 11	這個專案只能在 Windows 上執行。
+python	Python 3.10（64 位元）	從 python.org 安裝 Python 3.10 的 64 位元版，或執行 winget install --id Python.Python.3.10 -e，再執行 setup.bat。
+packages	Python 套件	在專案根目錄執行 .\setup.bat --only packages。套件會裝在專案自己的 .venv 資料夾裡。
+folder	專案資料夾的路徑	把專案移到沒有空白、沒有中文的路徑，例如 C:\WoWF_GuideHelper。
+bash	Git Bash	安裝 Git for Windows，使用預設的安裝位置。
+compiler	C# 編譯器	在 Windows 功能裡啟用 .NET Framework 4.8。
+executor	走路執行器	在專案根目錄執行 python -B wowhelper\build_nav.py。檔名由 wowhelper\data\nav\config.json 的 exe 決定。
+map_data	暴風城的地圖資料	暴風城的路網資料在 wowhelper\data\nav\1453。重新下載專案，補上缺少的檔案。
+planner	立體地圖	在專案根目錄執行 .\setup.bat --only map3d，約 2 分鐘，從自己的遊戲檔案產生。
+addon	遊戲插件 NavHud	在專案根目錄執行 .\setup.bat --only addon。第一次放進去後，把遊戲關掉重開；以後更新，在遊戲裡輸入 /reload 就好。
+game_settings	遊戲裡的按鍵和設定	在專案根目錄執行 .\setup.bat --only settings，會列出要改哪幾項、怎麼改。
+locale	遊戲文字是繁體中文	在遊戲的「選項 → 語言 → 文字」選繁體中文，再重開遊戲。程式要認得畫面上的中文名字。
+game	遊戲已開啟	開啟遊戲並登入角色。
+window	遊戲視窗大小 2370×1333	遊戲開著時，在專案根目錄執行 .\setup.bat --only window，會調成這個大小。其他大小沒有測過，畫面可能讀錯。
+character	角色編號	登入要用的角色，在專案根目錄執行 .\setup.bat --only character，會讀一次並記下來。
+is_missing	沒有找到：%s
+packages_bad	沒有安裝，或版本不同：%s
+packages_ok	%s 個套件，版本都相同
+lacks_extra	路網齊全；另外沒有這些檔案，仍然能走：%s
+addon_other	遊戲裡的插件和專案裡的版本不同：%s
+addon_none	這個遊戲資料夾裡沒有插件：%s
+addon_unknown	不知道遊戲資料夾在哪裡
+settings_none	遊戲還沒有寫下設定。登入一次角色，再登出
+settings_off	要改：%s
+key_F	F 鍵	與目標互動
+key_NUMPADDIVIDE	數字鍵盤的 / 鍵	切換跑/走
+key_W	W 鍵	前進
+key_S	S 鍵	後退
+key_SPACE	空白鍵	跳躍
+key_LEFT	方向鍵左	左轉
+key_RIGHT	方向鍵右	右轉
+key_NUMPADPLUS	數字鍵盤的 + 鍵	小地圖放大
+key_NUMPADMINUS	數字鍵盤的 - 鍵	小地圖縮小
+set_interact	啟用互動鍵	選項 → 遊戲 → 控制，勾選「啟用互動鍵」。或在聊天欄輸入 /console SoftTargetInteract 3
+set_windowed	視窗模式	選項 → 影像 → 顯示模式，選「視窗模式」。或在聊天欄輸入 /console GxMaximize 0，再輸入 /console GxRestart
+set_language	文字語言	選項 → 語言 → 文字，選繁體中文，再重開遊戲。或在聊天欄輸入 /console textLocale zhTW，再重開遊戲
+not_running	遊戲沒有開啟
+minimised	遊戲視窗縮到最小了
+is_set	已設定
+not_set	還沒有設定
+build_made	已編譯：%s
+build_copied	已複製成：%s
+build_there	已經有這些檔案，所以沒有編譯：%s。要重新編譯並蓋過它們，執行 python -B wowhelper\build_nav.py --force。
+build_fits	執行器是在這裡用目前的原始碼編譯的：%s
+build_none	執行器還沒有在這裡編譯。在專案根目錄執行 python -B wowhelper\build_nav.py。
+build_changed	上次編譯之後，這些檔案變了或不見了：%s。在專案根目錄執行 python -B wowhelper\build_nav.py，重新編譯執行器。
+build_name	沒有編譯：wowhelper/data/nav/config.json 的 exe 要是一個 .exe 檔名（%s）
+build_lacks	沒有編譯，缺少：%s
+build_failed	編譯失敗，原有的檔案沒有變動。編譯器的訊息：
+build_in_use	沒有蓋過任何檔案，因為這些檔案正在使用或不能寫入：%s
+build_not_started	只有編譯，沒有執行這個程式。

@@ -1,0 +1,13 @@
+# Synthetic baked Questie data. NPC 501 is Smith, a vendor at 50,60 in area 1519.
+# The two zhTW columns contain his name and title. The other entity lists are empty.
+## X-BUILD-COMMIT: fixture-v1
+## X-Quest-IDS: eJxrAAAAgQCB
+## X-l10n-zhTW-Quest: eJxrAAAAgQCB
+## X-Npc-IDS: eJxrlGT8CgADSgGR
+## X-Npc-501-S: pQFlU21pdGgOZlZlbmRvcg8YgAkZBe9hcBhA
+## X-Npc-501-7: oRkF74GCGDIYPA==
+## X-l10n-zhTW-Npc: eJxrakx7uqH/eV83kJ7a9mTXLgBdTgrN
+## X-Item-IDS: eJxrAAAAgQCB
+## X-l10n-zhTW-Item: eJxrAAAAgQCB
+## X-Object-IDS: eJxrAAAAgQCB
+## X-l10n-zhTW-Object: eJxrAAAAgQCB

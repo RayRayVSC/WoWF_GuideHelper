@@ -1,0 +1,55 @@
+map_id	zone_id	name_en	name_zh	n_npcs	kind	has_walk_data
+1411	14	Durotar	杜洛塔	94	zone	0
+1412	215	Mulgore	莫高雷	105	zone	0
+1413	17	The Barrens	貧瘠之地	157	zone	0
+1415	10074	Eastern Kingdoms	東部王國	1	continent	0
+1416	36	Alterac Mountains	奧特蘭克山脈	103	zone	0
+1417	45	Arathi Highlands	阿拉希高地	64	zone	0
+1418	3	Badlands	荒蕪之地	32	zone	0
+1419	4	Blasted Lands	詛咒之地	21	zone	0
+1420	85	Tirisfal Glades	提里斯法林地	112	zone	0
+1421	130	Silverpine Forest	銀松森林	46	zone	0
+1422	28	Western Plaguelands	西瘟疫之地	39	zone	0
+1423	139	Eastern Plaguelands	東瘟疫之地	70	zone	0
+1424	267	Hillsbrad Foothills	希爾斯布萊德丘陵	83	zone	0
+1425	47	The Hinterlands	辛特蘭	46	zone	0
+1426	1	Dun Morogh	丹莫洛	115	zone	0
+1427	51	Searing Gorge	灼熱峽谷	26	zone	0
+1428	46	Burning Steppes	燃燒平原	29	zone	0
+1429	12	Elwynn Forest	艾爾文森林	120	zone	0
+1430	41	Deadwind Pass	逆風小徑	4	zone	0
+1431	10	Duskwood	暮色森林	59	zone	0
+1432	38	Loch Modan	洛克莫丹	95	zone	0
+1433	44	Redridge Mountains	赤脊山	66	zone	0
+1434	33	Stranglethorn Vale	荊棘谷	139	zone	0
+1435	8	Swamp of Sorrows	悲傷沼澤	41	zone	0
+1436	40	Westfall	西部荒野	34	zone	0
+1437	11	Wetlands	濕地	81	zone	0
+1438	141	Teldrassil	泰達希爾	80	zone	0
+1439	148	Darkshore	黑海岸	55	zone	0
+1440	331	Ashenvale	梣谷	104	zone	0
+1441	400	Thousand Needles	千針石林	50	zone	0
+1442	406	Stonetalon Mountains	石爪山脈	45	zone	0
+1443	405	Desolace	淒涼之地	69	zone	0
+1444	357	Feralas	菲拉斯	78	zone	0
+1445	15	Dustwallow Marsh	塵泥沼澤	74	zone	0
+1446	440	Tanaris	塔納利斯	64	zone	0
+1447	16	Azshara	艾薩拉	46	zone	0
+1448	361	Felwood	費伍德森林	45	zone	0
+1449	490	Un'Goro Crater	安戈洛環形山	26	zone	0
+1450	493	Moonglade	月光林地	36	zone	0
+1451	1377	Silithus	希利蘇斯	59	zone	0
+1452	618	Winterspring	冬泉谷	60	zone	0
+1453	1519	Stormwind City	暴風城	231	city	1
+1454	1637	Orgrimmar	奧格瑪	214	city	0
+1455	1537	Ironforge	鐵爐堡	218	city	0
+1456	1638	Thunder Bluff	雷霆崖	146	city	0
+1457	1657	Darnassus	達納蘇斯	134	city	0
+1458	1497	Undercity	幽暗城	172	city	0
+1459	2597	Alterac Valley	奧特蘭克山谷	75	battleground	0
+1460	3277	Warsong Gulch	戰歌峽谷	2	battleground	0
+1461	3358	Arathi Basin	阿拉希盆地	2	battleground	0
+2482	616	Mount Hyjal	海加爾山	61	zone	0
+2521	16593	Zephras Isle	微風島	109	zone	0
+2548	16591	Riverglades	河川林地	88	zone	0
+2652	16651	Shen'dralas	辛德拉斯	18	zone	0

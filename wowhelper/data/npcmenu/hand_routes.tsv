@@ -1,0 +1,89 @@
+npc_id	script	start_x	start_y	note
+5498	hand_1126/mage_tower_tour_b5.sh	51.3464	86.8108	Elsharin, sanctum room
+331	hand_1126/mage_tower_tour_b5.sh	51.3464	86.8108	Maginor Dumas, sanctum room
+5497	hand_1126/mage_tower_tour_b5.sh	51.3464	86.8108	Jennea Cannon, sanctum room
+2485	hand_1126/mage_tower_tour_b5.sh	51.3464	86.8108	Larimaine Purdue
+5694	hand_1126/mage_tower_tour_b5.sh	51.3464	86.8108	High Sorcerer Andromath, behind the exit portal
+14394	hand_1126/routes/talk_14394.sh	67.3980	83.8992	Major Mattingly
+482	hand_1126/routes/talk_482.sh	65.7300	75.8796	Elling Trias
+1301	hand_1126/routes/talk_1301.sh	59.8416	77.0808	Julia Gallina
+11068	hand_1126/routes/talk_11068.sh	53.6596	72.7312	Betty Quin
+1318	hand_1126/routes/talk_11068.sh	53.6596	72.7312	Jessara Cordell
+1317	hand_1126/routes/talk_11068.sh	53.6596	72.7312	Lucan Cordell
+376	hand_1126/routes/talk_376.sh	50.4064	46.0092	High Priestess Laurena
+1351	hand_1126/routes/talk_1351.sh	52.1688	45.6000	Brother Cassius
+5514	hand_1126/routes/talk_5514.sh	60.7264	36.5672	Brooke Stonebraid
+11069	hand_1126/routes/talk_11069.sh	66.5412	37.7340	Jenova Stoneshield
+1323	hand_1126/routes/talk_1323.sh	76.1924	60.6664	Osric Strang
+1341	hand_1126/routes/talk_1323.sh	76.1924	60.6664	Wilhelm Strang
+5500	hand_1126/routes/talk_5500.sh	54.3924	84.2624	Tel'Athir
+1313	hand_1126/routes/talk_5500.sh	54.3924	84.2624	Maria Lumere
+1305	hand_1126/routes/talk_1305.sh	44.1744	83.3708	Jarel Moor
+1311	hand_1126/routes/talk_1311.sh	51.3460	86.8128	[round:last] Joachim Brenlow
+1141	hand_1126/routes/talk_1141.sh	51.3460	86.8128	[round:last] Angus Stern
+5081	hand_1126/routes/talk_5081.sh	51.3460	86.8128	[round:last] Connor Rivers
+1316	hand_1126/routes/talk_1316.sh	52.9748	71.6424	Adair Gilroy
+338	hand_1126/routes/talk_1316.sh	52.9748	71.6424	Mazen Mac'Nadir
+5479	hand_1126/routes/talk_5479.sh	77.0916	65.3984	[round:last] Wu Shen
+5480	hand_1126/routes/talk_5479.sh	77.0916	65.3984	[round:last] Ilsa Corbin
+914	hand_1126/routes/talk_914.sh	77.0916	65.3984	[round:last] Ander Germaine
+332	hand_1126/routes/talk_332_pm.sh	79.2616	70.6508	Master Mathias Shaw
+6946	hand_1126/routes/talk_6946_pm.sh	79.2616	70.6508	Renzik "The Shiv"
+7207	hand_1126/routes/talk_7207.sh	79.2616	70.6508	[round:last] Doc Mixilpixil
+340	hand_1126/routes/talk_340.sh	77.0260	53.0960	Kendor Kabonka
+1721	hand_1126/routes/seek_1721.sh	73.0561	62.1476	since walkers3
+9584	hand_1126/routes/talk_9584.sh	44.1824	83.4300	[round:last] Jalane Ayrole
+1435	hand_1126/routes/talk_1435.sh	44.1824	83.4300	[round:last] Zardeth of the Black Claw
+5496	hand_1126/routes/talk_5496.sh	44.1824	83.4300	[round:last] Sandahl
+5520	hand_1126/routes/talk_5520.sh	44.1824	83.4300	[round:last] Spackle Thornberry
+6122	hand_1126/routes/talk_461.sh	44.1824	83.4300	[round:last] Gakin the Darkbinder
+461	hand_1126/routes/talk_461.sh	44.1824	83.4300	[round:last] Demisette Cloyce
+5495	hand_1126/routes/talk_5495.sh	44.1824	83.4300	[round:last] Ursula Deline
+5499	hand_1126/routes/talk_5503.sh	54.3784	84.2632	Lilyssia Nightbreeze
+5503	hand_1126/routes/talk_5503.sh	54.3784	84.2632	Eldraeith
+2708	hand_1126/routes/talk_2708.sh	51.3460	86.8092	Archmage Malin
+1308	hand_1126/routes/talk_1308.sh	48.1604	84.5640	Owen Vaughn
+2198	hand_1126/routes/seek_2198.sh	53.6528	78.8302	[round:skip] since walkers3
+5386	hand_1126/routes/talk_5386.sh	53.6772	72.7252	Acolyte Dellis
+1349	hand_1126/routes/talk_1349.sh	54.9436	57.0372	Agustus Moulaine
+1350	hand_1126/routes/talk_1349.sh	54.9436	57.0372	Theresa Moulaine
+12336	hand_1126/routes/talk_12336.sh	52.1540	45.6204	[round:last] Brother Crowley
+4982	hand_1126/routes/seek_4982.sh	51.0408	47.3660	[round:skip]
+1257	hand_1126/routes/talk_1257.sh	63.2788	74.8432	Keldric Boucher
+1319	hand_1126/routes/talk_1319.sh	70.1404	57.9496	Bryan Cross
+1348	hand_1126/routes/talk_1348.sh	54.9436	57.0372	Gregory Ardus
+278088	hand_1126/routes/talk_278088.sh	54.9436	57.0372	Abigail Lawson
+10782	hand_1126/routes/talk_10782.sh	56.7680	48.5700	Royal Factor Bathrilor
+5517	hand_1126/routes/talk_5517.sh	67.6220	36.1988	Thorfin Stoneshield
+277024	hand_1126/routes/talk_277024.sh	61.7556	65.9912	Jelinek Sharpshear
+14991	hand_1126/routes/talk_14991.sh	61.8484	73.1464	League of Arathor Emissary
+14721	hand_1126/routes/talk_14721.sh	70.2520	80.3956	Field Marshal Stonebridge
+1339	hand_1126/routes/talk_1339.sh	70.1404	57.9496	Mayda Thane
+5510	hand_1126/routes/talk_5510.sh	61.8252	34.4772	Thulman Flintcrag
+1307	hand_1126/routes/talk_1307.sh	44.1744	83.3708	Charys Yserian
+1304	hand_1126/routes/talk_1304.sh	44.1744	83.3708	Darian Singh
+203475	hand_1126/routes/talk_203475.sh	36.2772	67.5425	Liv Bradford
+267118	hand_1126/routes/talk_267118.sh	44.8096	53.5324	Gilbert Gray
+268511	hand_1126/routes/talk_268511.sh	44.8096	53.5324	Manifest Clerk Philmor
+1312	hand_1126/routes/talk_1312.sh	53.6528	78.8302	Ardwyn Cailen
+1315	hand_1126/routes/talk_1315.sh	53.6528	78.8302	Allan Hafgan
+1333	hand_1126/routes/talk_1333.sh	77.0320	57.6036	Gerik Koen
+1440	hand_1126/routes/talk_1440.sh	75.3356	30.1904	meshgo 11-27 03:28: 3D mesh route, replans 0
+3518	hand_1126/routes/seek_3518.sh	63.9600	73.3212	since walkers3
+4959	hand_1126/routes/talk_4959.sh	76.1688	85.2280	
+1733	hand_1126/routes/talk_1733.sh	44.1824	83.4300	[round:last]
+3520	hand_1126/routes/seek_3520.sh	61.7556	65.9912	[round:skip]
+11827	hand_1126/routes/seek_11827.sh	38.7328	62.2420	[round:skip]
+5493	hand_1126/routes/talk_5493.sh	56.2000	68.7000	Arnold Leland
+5494	hand_1126/routes/talk_5494.sh	56.2000	68.7000	Catherine Leland
+5504	hand_1126/routes/talk_5504.sh	36.6040	67.1724	Sheldras Moontree
+5505	hand_1126/routes/talk_5505.sh	37.6224	64.1332	Theridran
+5506	hand_1126/routes/talk_5506.sh	37.6224	64.1332	Maldryn
+11397	hand_1126/routes/talk_11397.sh	37.6224	64.1332	Nara Meideros
+270112	hand_1126/routes/talk_270112.sh	75.0532	44.4332	Saera Wirraway
+1439	hand_1126/routes/talk_1439.sh	75.0532	44.4332	Lord Baurles K. Wishock
+2285	hand_1126/routes/talk_2285.sh	75.0532	44.4332	Count Remington Ridgewell
+7410	hand_1126/routes/talk_7410.sh	79.2172	38.5148	[round:skip] Thelman Slatefist
+15008	hand_1126/routes/talk_15008.sh	79.2172	38.5148	[round:skip] Lady Hoteshem
+15102	hand_1126/routes/talk_15102.sh	61.8484	73.1464	[round:skip] Silverwing Emissary
+15103	hand_1126/routes/talk_15103.sh	61.8484	73.1464	[round:skip] Stormpike Emissary

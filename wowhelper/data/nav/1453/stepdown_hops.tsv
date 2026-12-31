@@ -1,0 +1,12 @@
+x0	y0	x1	y1	src	evidence	air_ms	lat_yd	dir	pass_src	pass_t	note
+77.6240	41.2712	77.7104	41.1680	demo:d030	pass	758	0.11	down	demo:d030		
+77.9752	40.8616	78.0628	40.7576	demo:d030	pass	759	0.04	down	demo:d030		
+78.9020	40.0788	78.9884	39.9648	demo:d030	pass	752	0.46	down	demo:d030		
+63.5536	80.2216	63.6948	80.6264	demo:d030	both_ways	852	0.01	both	demo:d030		
+63.6796	80.5840	63.5856	80.3160	demo:d030	both_ways	852	0.01	both	demo:d030		
+63.5640	80.2128	63.7072	80.5928	demo:d030	both_ways	802	0.32	both	demo:d030		
+62.1884	74.5676	62.2296	75.2824	demo:d039	pass	861	0.23	down	demo:d030		
+63.5668	79.2968	63.9284	79.7496	demo:d039	both_ways	853	0.39	both	demo:d070		
+62.0396	73.7536	62.1312	74.4472	demo:d039	pass	852	0.10	down	demo:d030		
+64.0320	79.8124	63.9208	79.5108	demo:d050	pass	852	0.24	down	demo:d039		
+63.7556	79.5976	63.5468	79.1500	demo:d070	both_ways	805	0.39	both	demo:d039		

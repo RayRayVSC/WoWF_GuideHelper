@@ -1,0 +1,240 @@
+npc_id	name_zh	name_en	roles	positions	stand	state	attempts	last_result	reason	t_first	t_last	visits
+68	暴風城衛兵	Stormwind City Guard	gossip,roaming	59.50,46.00;52.60,55.91;45.18,74.35;52.60,70.92;49.51,69.73;49.36,69.43;68.00,74.10;63.83,71.58;66.57,77.04;69.34,81.36;66.05,77.68;68.24,82.40;62.57,76.96;67.96,72.27;62.31,77.16;62.40,58.71;66.05,59.45;62.56,59.02;65.86,59.69;52.92,70.60;57.55,72.59;68.85,83.66;69.85,82.39;73.81,93.47;74.98,92.06		todo	0					0
+277	羅伯特·奧布斯	Roberto Pupellyverbos	gossip,vendor	60.03,76.86		todo	0					0
+279	摩根·匹斯特	Morgan Pestle	questgiver,quest	63.16,74.41		todo	0					0
+297	管理員弗索姆	Caretaker Folsom	questgiver,quest	42.53,72.36		todo	0					0
+331	瑪姬諾·仲馬	Maginor Dumas	gossip,questgiver,trainer,quest	49.25,87.77		todo	0					0
+332	馬迪亞斯·肖爾	Master Mathias Shaw	gossip,questgiver,quest	78.31,70.74		todo	0					0
+338	馬森·馬克納迪爾	Mazen Mac'Nadir	questgiver,quest	51.80,74.24		todo	0					0
+340	肯多爾·卡邦卡	Kendor Kabonka	vendor	77.47,52.69		todo	0					0
+352	杜加爾·朗德瑞克	Dungar Longdrink	gossip,questgiver,flightmaster,quest	71.29,72.23		todo	0					0
+376	高階牧師勞瑞娜	High Priestess Laurena	gossip,questgiver,trainer,quest	49.53,44.60		todo	0					0
+461	德米賽特·克勞斯	Demisette Cloyce	gossip,questgiver,trainer,quest	39.24,84.96		todo	0					0
+466	馬庫斯·喬納森將軍	General Marcus Jonathan	questgiver,quest	69.17,82.72		todo	0					0
+482	伊林·提亞斯	Elling Trias	questgiver,quest	66.03,74.10		todo	0					0
+483	伊萊恩·提亞斯	Elaine Trias	gossip,vendor,quest	66.56,73.37		todo	0					0
+656	維爾德·薊草	Wilder Thistlenettle	questgiver,quest	70.31,40.82		todo	0					0
+914	安得爾·傑曼	Ander Germaine	gossip,trainer	80.19,61.26		todo	0					0
+918	『夜行者』奧斯伯	Osborne the Night Man	gossip,questgiver,trainer,quest	77.43,65.31		todo	0					0
+928	格雷森·破影者領主	Lord Grayson Shadowbreaker	gossip,questgiver,trainer,quest	48.43,50.22		todo	0					0
+957	丹恩·林德雷	Dane Lindgren	gossip,trainer	64.12,37.02		todo	0					0
+1141	安古斯·斯特恩	Angus Stern	questgiver,quest	51.79,93.64		todo	0					0
+1212	主教法席恩	Bishop Farthing	questgiver,quest	49.93,45.99		todo	0					0
+1257	凱德雷克·布舍爾	Keldric Boucher	gossip,vendor	62.80,75.03		todo	0					0
+1275	凱拉·布舍爾	Kyra Boucher	gossip,vendor	63.11,74.94		todo	0					0
+1284	大主教本尼迪塔斯	Archbishop Benedictus	questgiver,quest	50.31,45.47		todo	0					0
+1285	薩爾曼·穆比	Thurman Mullby	gossip,vendor	64.84,72.16		todo	0					0
+1286	艾德娜·穆比	Edna Mullby	gossip,vendor	64.73,71.26		todo	0					0
+1287	瑪爾達·維勒	Marda Weller	gossip,vendor,repair	64.07,68.36		todo	0					0
+1289	岡瑟爾·維勒	Gunther Weller	gossip,vendor,repair	64.21,68.60		todo	0					0
+1291	卡拉·格蘭治	Carla Granger	vendor,repair	62.02,67.79		todo	0					0
+1292	馬瑞斯·格蘭治	Maris Granger	gossip,trainer	72.14,62.21		todo	0					0
+1294	奧德瑞克·摩爾	Aldric Moore	gossip,vendor,repair	61.91,67.18		todo	0					0
+1295	蘿拉·摩爾	Lara Moore	gossip,vendor,repair	61.97,67.47		todo	0					0
+1297	黎娜·斯圖瓦	Lina Stover	gossip,vendor,repair	58.72,68.72		todo	0					0
+1298	弗德瑞克·斯圖瓦	Frederick Stover	gossip,vendor,repair	58.35,69.04		todo	0					0
+1299	利斯貝·斯涅德	Lisbeth Schneider	gossip,vendor,repair	58.30,67.15		todo	0					0
+1300	勞倫斯·瑟尼德	Lawrence Schneider	gossip,trainer	53.48,81.47		todo	0					0
+1301	朱莉安·加林納	Julia Gallina	gossip,vendor	59.93,77.70		todo	0					0
+1302	伯納德·加姆	Bernard Gump	gossip,vendor	69.24,71.84		todo	0					0
+1303	菲利希亞·加姆	Felicia Gump	gossip,vendor	69.34,71.33		todo	0					0
+1304	達利安·辛格	Darian Singh	gossip,vendor	42.44,76.92		todo	0					0
+1305	札雷·莫爾	Jarel Moor	gossip,vendor	41.97,82.72		todo	0					0
+1307	查瑞斯·伊瑟里安	Charys Yserian	gossip,vendor	44.59,86.26		todo	0					0
+1308	歐文·沃弗恩	Owen Vaughn	gossip,vendor	47.44,82.46		todo	0					0
+1309	威恩·拉爾森	Wynne Larson	gossip,questgiver,vendor,repair,quest	51.84,83.51		todo	0					0
+1310	伊萬·拉爾森	Evan Larson	gossip,vendor,repair	52.65,83.69		todo	0					0
+1311	札希姆·布倫羅	Joachim Brenlow	gossip,vendor	51.45,94.10		todo	0					0
+1312	阿德溫·凱倫	Ardwyn Cailen	gossip,vendor,repair	52.86,74.82		todo	0					0
+1313	瑪麗亞·盧米爾	Maria Lumere	gossip,vendor	55.90,85.64		todo	0					0
+1314	鄧肯·庫侖	Duncan Cullen	gossip,vendor,repair	53.18,82.04		todo	0					0
+1315	艾倫·哈弗甘	Allan Hafgan	gossip,vendor,repair	53.01,74.90		todo	0					0
+1316	艾代爾·吉爾羅	Adair Gilroy	vendor	51.83,75.08		todo	0					0
+1317	魯坎·考迪爾	Lucan Cordell	gossip,trainer	52.90,74.46		todo	0					0
+1318	傑薩拉·考迪爾	Jessara Cordell	gossip,vendor	52.80,74.26		todo	0					0
+1319	布賴恩·克羅斯	Bryan Cross	gossip,vendor,repair	69.19,57.64		todo	0					0
+1320	希歐曼·格瑞菲斯	Seoman Griffith	gossip,vendor,repair	71.87,61.99		todo	0					0
+1321	艾莉莎·格瑞菲斯	Alyssa Griffith	gossip,vendor	71.69,62.20		todo	0					0
+1323	奧斯瑞克·斯圖恩	Osric Strang	gossip,questgiver,vendor,repair,quest	77.17,60.99		todo	0					0
+1324	亨里克·斯通	Heinrich Stone	gossip,vendor,repair	77.22,57.37		todo	0					0
+1325	賈斯伯·菲爾	Jasper Fel	gossip,vendor,quest	80.28,70.07		todo	0					0
+1326	斯洛安·麥考伊	Sloan McCoy	gossip,vendor	78.63,70.86		todo	0					0
+1327	瑞斯·朗斯頓	Reese Langston	gossip	77.04,52.70		todo	0					0
+1328	艾麗·朗斯頓	Elly Langston	vendor	76.48,54.30		todo	0					0
+1333	格瑞克·考恩	Gerik Koen	gossip,vendor,repair	73.00,57.45		todo	0					0
+1339	梅達·希恩	Mayda Thane	gossip,vendor,repair	71.69,58.19		todo	0					0
+1341	維爾海姆·斯圖恩	Wilhelm Strang	gossip,vendor,repair	77.51,61.30		todo	0					0
+1346	喬吉奧·波利羅	Georgio Bolero	gossip,trainer	53.08,81.35		todo	0					0
+1347	亞歷山卓·波利羅	Alexandra Bolero	gossip,vendor	53.14,81.76		todo	0					0
+1348	葛列格里·阿杜斯	Gregory Ardus	gossip,vendor,repair	48.13,55.12		todo	0					0
+1349	阿古塔斯·莫萊恩	Agustus Moulaine	gossip,vendor,repair	53.51,57.56		todo	0					0
+1350	泰瑞莎·莫萊恩	Theresa Moulaine	gossip,vendor,repair	53.21,57.93		todo	0					0
+1351	卡蘇斯修士	Brother Cassius	gossip,vendor	53.34,45.30		todo	0					0
+1416	格瑞曼德·艾爾默	Grimand Elmore	gossip,questgiver,quest	59.73,33.78		todo	0					0
+1423	暴風城衛兵	Stormwind Guard	gossip,quest	74.57,93.02		todo	0					0
+1427	哈蘭·巴格雷	Harlan Bagley	questgiver,quest	62.32,67.95		todo	0					0
+1428	雷瑪·施涅德	Rema Schneider	questgiver,quest	58.09,67.49		todo	0					0
+1429	薩爾曼·斯涅德	Thurman Schneider	questgiver,quest	52.59,83.40		todo	0					0
+1431	蘇澤塔·加林納	Suzetta Gallina	questgiver,quest	60.28,76.75		todo	0					0
+1432	雷納多·加林納	Renato Gallina	gossip,questgiver,quest	63.76,73.59		todo	0					0
+1435	黑爪加爾德斯	Zardeth of the Black Claw	questgiver,quest	40.14,85.31		todo	0					0
+1439	鮑雷斯·維沙克領主	Lord Baurles K. Wishock	questgiver,quest	77.88,48.95		todo	0					0
+1440	密爾頓·西弗	Milton Sheaf	questgiver,vendor,quest	77.07,30.21		todo	0					0
+1444	克里斯多夫修士	Brother Kristoff	questgiver,quest	55.04,54.16		todo	0					0
+1646	巴洛斯·艾力克斯頓	Baros Alexston	questgiver,quest	57.74,47.86		todo	0					0
+1719	典獄官塞爾沃特	Warden Thelwater	questgiver,quest	51.49,69.38		todo	0					0
+1721	尼科瓦·拉斯克	Nikova Raskol	questgiver,quest	76.42,63.67		todo	0					0
+1733	茲吉	Zggi	questgiver,quest	40.21,85.31		todo	0					0
+1747	安度因·烏瑞恩國王	Anduin Wrynn	questgiver	80.11,38.32		skip	0					0
+1748	大領主伯瓦爾·弗塔根	Highlord Bolvar Fordragon	questgiver,quest	80.21,38.35		todo	0					0
+1749	卡特拉娜·普瑞斯托女士	Lady Katrana Prestor	gossip,questgiver,quest	80.10,38.17		todo	0					0
+1976	暴風城巡邏兵	Stormwind City Patroller	gossip,roaming	59.13,46.15;49.50,52.66;69.94,78.82;66.35,82.71;66.24,64.13;66.19,76.98;58.46,53.44;55.91,49.05;45.40,74.04		todo	0					0
+2198	公告員古德曼	Crier Goodman	gossip,questgiver,quest	56.39,74.09		todo	0					0
+2285	雷明頓·瑞治維爾伯爵	Count Remington Ridgewell	questgiver,quest	76.94,47.83		todo	0					0
+2327	珊娜·弗勒	Shaina Fuller	gossip,trainer	53.00,44.68		todo	0					0
+2439	山繆森少校	Major Samuelson	gossip,questgiver,quest	75.83,36.72		todo	0					0
+2455	奧利維亞·伯恩賽德	Olivia Burnside	gossip,banker	64.29,80.75		todo	0					0
+2456	牛頓·伯恩賽德	Newton Burnside	gossip,banker	63.87,81.10		todo	0					0
+2457	約翰·伯恩賽德	John Burnside	gossip,banker	63.45,81.45		todo	0					0
+2485	拉瑞麥尼·普爾度	Larimaine Purdue	gossip,trainer	50.39,85.99		todo	0					0
+2504	丹亞·托瓦爾德	Donyal Tovald	questgiver,quest	75.05,30.12		todo	0					0
+2708	大法師馬林	Archmage Malin	gossip,questgiver,quest	50.50,87.47		todo	0					0
+2879	卡瑞娜·麥肯達	Karrina Mekenda	gossip,questgiver,trainer	67.32,36.81		todo	0					0
+3518	湯瑪斯·米勒	Thomas Miller	gossip,vendor,roaming	67.91,72.14		todo	0					0
+3520	艾瑪	Ol' Emma	questgiver,quest	60.20,57.03		todo	0					0
+3628	史蒂文·洛漢	Steven Lohan	gossip	51.74,93.94		todo	0					0
+4078	科林·馬倫	Collin Mauren	questgiver,quest	53.02,86.64		todo	0					0
+4959	喬貞	Jorgen	questgiver,quest	76.29,85.12		todo	0					0
+4960	德拉維主教	Bishop DeLavey	questgiver,quest	80.24,44.07		todo	0					0
+4961	達舍爾·石拳	Dashel Stonefist	questgiver,quest	74.26,59.17		avoid_area	0		avoid_area			0
+4974	奧德文·拉弗林	Aldwin Laughlin	gossip,petitioner,tabard	63.80,76.78		todo	0					0
+4981	本·提亞斯	Ben Trias	gossip,vendor	66.36,73.51		todo	0					0
+4982	湯瑪斯	Thomas	questgiver,quest	49.64,44.48		todo	0					0
+4984	阿茍斯·夜語	Argos Nightwhisper	questgiver,quest	36.24,67.61		todo	0					0
+5081	科諾爾·瑞沃斯	Connor Rivers	questgiver,quest	51.12,95.52		todo	0					0
+5193	瑞貝卡·拉弗林	Rebecca Laughlin	gossip,vendor,tabard	63.98,77.50		todo	0					0
+5384	布羅哈恩·鐵桶	Brohann Caskbelly	questgiver,quest	69.45,40.40		todo	0					0
+5386	隨從迪利斯	Acolyte Dellis	questgiver,quest	51.40,73.81		todo	0					0
+5413	弗倫·長鬚	Furen Longbeard	questgiver,quest	64.62,37.23		todo	0					0
+5479	武神	Wu Shen	gossip,questgiver,trainer,quest	80.55,59.87		todo	0					0
+5480	伊爾莎·考賓	Ilsa Corbin	gossip,questgiver,trainer,quest	80.41,59.80		todo	0					0
+5482	斯蒂芬·雷百克	Stephen Ryback	gossip,trainer	78.17,53.10		todo	0					0
+5483	艾瑞卡·塔特	Erika Tate	gossip,vendor	78.53,52.88		todo	0					0
+5484	本傑明修士	Brother Benjamin	gossip,trainer	52.28,47.65		todo	0					0
+5489	喬舒修士	Brother Joshua	gossip,questgiver,trainer,quest	49.50,45.21		todo	0					0
+5491	虔誠的亞瑟	Arthur the Faithful	gossip,questgiver,trainer	49.61,49.84		todo	0					0
+5492	純潔的凱薩琳	Katherine the Pure	gossip,questgiver,trainer,quest	48.48,49.09		todo	0					0
+5493	阿諾德·利蘭	Arnold Leland	gossip,trainer	54.99,69.65		todo	0					0
+5494	凱薩琳·利蘭	Catherine Leland	gossip,vendor	55.09,69.76		todo	0					0
+5495	厄蘇拉·德林	Ursula Deline	gossip,questgiver,trainer,quest	39.89,84.19		todo	0					0
+5496	山達爾	Sandahl	gossip,questgiver,trainer	39.66,85.74		todo	0					0
+5497	詹妮亞·坎農	Jennea Cannon	gossip,questgiver,trainer,quest	49.56,85.80		todo	0					0
+5498	艾爾莎林	Elsharin	gossip,questgiver,trainer	48.21,87.22		todo	0					0
+5499	莉琳希亞·夜風	Lilyssia Nightbreeze	gossip,trainer	55.66,86.09		todo	0					0
+5500	泰蘭希爾	Tel'Athir	gossip,trainer	55.46,85.65		todo	0					0
+5502	莎拉米爾	Shylamiir	gossip,trainer,quest	31.50,62.61		todo	0					0
+5503	艾達伊斯	Eldraeith	gossip,vendor	55.78,85.29		todo	0					0
+5504	沙德拉斯·月樹	Sheldras Moontree	gossip,questgiver,trainer,quest	35.84,67.38		todo	0					0
+5505	塞瑞德蘭	Theridran	gossip,questgiver,trainer,quest	36.11,64.39		todo	0					0
+5506	瑪爾德利恩	Maldryn	gossip,trainer	34.44,65.18		todo	0					0
+5509	卡斯魯姆·斧拳	Kathrum Axehand	gossip,vendor,repair	59.30,33.82		todo	0					0
+5510	蘇爾曼·火崖	Thulman Flintcrag	gossip,vendor,repair	61.95,36.56		todo	0					0
+5511	瑟魯姆·深爐	Therum Deepforge	gossip,trainer	63.66,37.01		todo	0					0
+5512	凱塔·深爐	Kaita Deepforge	gossip,questgiver,vendor,repair	63.26,37.74		todo	0					0
+5513	吉爾曼·石手	Gelman Stonehand	gossip,trainer,quest	59.25,37.83		todo	0					0
+5514	布魯克·石衣	Brooke Stonebraid	gossip,vendor	59.15,37.50		todo	0					0
+5515	恩瑞斯·銳矛	Einris Brightspear	gossip,questgiver,trainer,quest	67.35,36.25		todo	0					0
+5516	奧菲爾·鐵鬚	Ulfir Ironbeard	gossip,questgiver,trainer,quest	67.59,35.78		todo	0					0
+5517	托爾芬·石盾	Thorfin Stoneshield	gossip,questgiver,trainer	68.00,35.99		todo	0					0
+5518	利廉姆·火軸	Lilliam Sparkspindle	gossip,questgiver,trainer,quest	62.09,30.31		todo	0					0
+5519	比利巴布·考格斯賓	Billibub Cogspinner	gossip,vendor	62.43,29.90		todo	0					0
+5520	斯巴克爾	Spackle Thornberry	gossip,questgiver,vendor,quest	39.53,84.53		todo	0					0
+5564	西蒙·坦納爾	Simon Tanner	gossip,trainer	71.69,63.00		todo	0					0
+5565	基利安·坦納爾	Jillian Tanner	gossip,vendor	71.57,62.77		todo	0					0
+5566	塔尼莎	Tannysa	gossip,questgiver,trainer,quest	54.29,84.10		todo	0					0
+5567	塞拉多斯	Sellandus	gossip,trainer	52.17,83.14		todo	0					0
+5694	高階巫士安多瑪斯	High Sorcerer Andromath	questgiver,quest	48.71,87.62		todo	0					0
+6089	哈里·伯加德	Harry Burlguard	questgiver,quest	77.13,53.26		todo	0					0
+6090	巴托比	Bartleby	questgiver,quest	76.76,52.55		todo	0					0
+6122	『黑暗縛靈師』加金	Gakin the Darkbinder	gossip,questgiver,quest	39.22,85.23		todo	0					0
+6171	達索瑞恩·拉爾	Duthorian Rall	questgiver,quest	50.48,47.49		todo	0					0
+6173	傑生·坦諾姆	Gazin Tenorm	questgiver,quest	49.53,44.99		todo	0					0
+6174	斯蒂芬妮·特納	Stephanie Turner	questgiver,quest	63.84,72.21		todo	0					0
+6579	沉默的舒尼	Shoni the Shilent	questgiver,quest	62.63,34.11		todo	0					0
+6740	旅店老闆奧里森	Innkeeper Allison	gossip,questgiver,vendor,innkeeper,quest	60.39,75.27		todo	0					0
+6946	『剃刃』雷吉克	"Renzik ""The Shiv"""	questgiver,quest	78.29,71.14		todo	0					0
+7207	道克·米希匹克斯	Doc Mixilpixil	gossip,questgiver,quest	80.06,69.90		todo	0					0
+7232	博古斯·鋼拳	Borgus Steelhand	gossip,trainer,quest	59.40,34.26		todo	0					0
+7410	塞爾曼·岩拳	Thelman Slatefist	gossip,battlemaster	79.43,37.01		todo	0					0
+7766	泰里恩	Tyrion	gossip,questgiver,quest	73.23,35.58		todo	0					0
+7798	『巨錘』漢克	Hank the Hammer	questgiver,quest	62.85,36.81		todo	0					0
+7917	薩爾努修士	Brother Sarno	questgiver,quest	51.05,48.39		todo	0					0
+8666	利爾·迪米	Lil Timmy	questgiver,vendor,roaming	46.65,55.73		todo	0					0
+8670	拍賣師希爾頓	Auctioneer Chilton	auctioneer	60.85,71.52		todo	0					0
+8719	拍賣師費奇	Auctioneer Fitch	auctioneer	61.18,71.28		todo	0					0
+9584	嘉萊恩·艾羅	Jalane Ayrole	gossip,trainer	40.35,84.62		todo	0					0
+9977	塞麗斯塔	Sylista	gossip,stablemaster	42.57,64.07		todo	0					0
+10782	皇家代理人巴瑟羅爾	Royal Factor Bathrilor	gossip,questgiver,quest	57.17,48.07		todo	0					0
+11026	斯普萊特	Sprite Jumpsprocket	gossip,trainer,quest	61.88,30.56		todo	0					0
+11068	貝蒂·奎恩	Betty Quin	gossip,trainer,quest	53.03,73.73		todo	0					0
+11069	耶諾瓦·石盾	Jenova Stoneshield	gossip,stablemaster	67.24,37.72		todo	0					0
+11096	蘭達爾·沃斯	Randal Worth	gossip,trainer	72.14,62.85		todo	0					0
+11397	娜拉·梅德隆	Nara Meideros	gossip,questgiver,trainer,quest	35.68,63.18		todo	0					0
+11827	金伯利·格蘭特	Kimberly Grant	questgiver,quest	37.78,64.80		todo	0					0
+11828	科莉·格蘭特	Kelly Grant	questgiver	37.82,64.85		todo	0					0
+11867	吳平	Woo Ping	gossip,trainer	63.88,69.09		todo	0					0
+12336	克羅雷修士	Brother Crowley	questgiver,quest	52.62,43.18		todo	0					0
+12580	雷吉納德·溫德索爾	Reginald Windsor	questgiver,quest	73.61,91.05		event	0		event: quest_event			0
+12805	埃雷恩	Officer Areyn	vendor,repair	76.80,65.96		todo	0					0
+13283	東尼·羅曼諾領主	Lord Tony Romano	gossip,questgiver,trainer	80.28,68.58		todo	0					0
+13435	霍勒	Khole Jinglepocket	quest	62.24,70.29		event	0		event: winter_veil			0
+13436	古奇	Guchie Jinglepocket	vendor	62.60,70.03		event	0		event: winter_veil			0
+14305	人類孤兒	Human Orphan	gossip,questgiver,quest	56.29,54.29		event	0		event: childrens_week			0
+14394	瑪丁雷少校	Major Mattingly	gossip,questgiver,quest	67.16,85.51		todo	0					0
+14450	孤兒監護員南丁格爾	Orphan Matron Nightingale	gossip,questgiver,vendor,quest	56.31,53.99		todo	0					0
+14481	艾米蘇·斯麥爾	Emmithue Smails	questgiver,vendor	61.27,74.99		event	0		event: childrens_week			0
+14721	戰場元帥石橋	Field Marshal Stonebridge	gossip,questgiver,quest	71.46,80.45		todo	0					0
+14722	克拉維斯·納文哈姆	Clavicus Knavingham	gossip,questgiver,quest	53.93,81.69		todo	0					0
+14981	艾弗拉蘭	Elfarran	gossip,battlemaster	80.81,39.61		todo	0					0
+15008	赫塔希姆女士	Lady Hoteshem	gossip,battlemaster	80.24,36.66		todo	0					0
+15102	銀翼大使	Silverwing Emissary	gossip,battlemaster	61.67,72.77		todo	0					0
+15103	雷矛大使	Stormpike Emissary	gossip,battlemaster	61.67,72.77		todo	0					0
+15310	賈斯伯	Jesper	questgiver,quest	56.53,51.76		event	0		event: hallows_end			0
+15351	聯盟准將	Alliance Brigadier General	gossip,questgiver,vendor,quest	81.24,38.25		todo	0					0
+15562	錘嘯長者	Elder Hammershout	gossip,questgiver,quest	36.27,66.14		event	0		event: lunar_festival			0
+15659	拍賣師亞克森	Auctioneer Jaxon	auctioneer	61.16,70.68		todo	0					0
+15708	軍士長瑪克盧爾	Master Sergeant Maclure	gossip,questgiver,quest	61.51,70.61		event	0		event: aq_war_effort			0
+15732	歡樂製造器操作員	Wonderform Operator	gossip,questgiver,quest	67.87,71.43		event	0		event: winter_veil			0
+15760	冬天狂歡者	Winter Reveler	gossip	60.24,75.15;60.25,74.96		event	0		event: winter_veil			0
+15766	軍官馬婁爾夫	Officer Maloof	gossip,questgiver,quest	62.43,74.53		event	0		event: aq_war_effort			0
+15892	新年特使	Lunar Festival Emissary	questgiver,quest	61.74,75.73		event	0		event: lunar_festival			0
+15895	新年預告者	Lunar Festival Harbinger	gossip,questgiver,quest	37.65,65.63		event	0		event: lunar_festival			0
+15898	新年商人	Lunar Festival Vendor	vendor	37.30,64.05		event	0		event: lunar_festival			0
+15991	戴娜·甘迺迪女士	Lady Dena Kennedy	quest	68.00,28.90		todo	0					0
+16002	克萊拉·迪恩	Colara Dean	gossip,questgiver,quest	61.71,75.48		event	0		event: love_is_in_the_air			0
+16005	中尉賈克林·海德	Lieutenant Jocryn Heldric	questgiver,quest	63.83,70.55		event	0		event: love_is_in_the_air			0
+16075	丘比特·傳播者	Kwee Q. Peddlefeet	gossip,questgiver,quest	80.55,37.94		event	0		event: love_is_in_the_air			0
+16105	艾里斯坦·莫塔	Aristan Mottar	questgiver,quest	61.92,74.96		event	0		event: love_is_in_the_air			0
+16106	艾佛特·索里山姆	Evert Sorisam	questgiver,quest	50.50,60.78		event	0		event: love_is_in_the_air			0
+16241	銀色黎明招募員	Argent Recruiter	questgiver,quest	62.16,72.26		event	0		event: scourge_invasion			0
+16285	銀色黎明特使	Argent Emissary	gossip	62.28,72.09		event	0		event: scourge_invasion			0
+16478	歐令中尉	Lieutenant Orrin	questgiver,quest	69.04,82.93		event	0		event: scourge_invasion			0
+16786	銀色黎明軍需官	Argent Quartermaster	questgiver,quest	62.08,72.51;61.88,72.58		event	0		event: scourge_invasion			0
+16788	節慶營火管理者	Festival Flamekeeper	questgiver,quest	49.39,71.86		event	0		event: midsummer			0
+16817	節慶傳說大師	Festival Loremaster	gossip,questgiver,quest	50.03,71.95		event	0		event: midsummer			0
+17804	侍衛洛義	Squire Rowe	gossip	74.17,90.33		todo	0					0
+203475	莉芙·巴福德	Liv Bradford	vendor	37.10,74.17		todo	0					0
+211033	加利昂‧溫德爾	Garion Wendell	quest	48.94,86.54		todo	0					0
+213077		Elaine Compton	vendor			skip	0		no spawn position			0
+218160		Aeonas the Vindicated	quest	48.65,49.13		event	0		event: quest_event			0
+253092	艾芭‧皎月	Alba Fairmoon	quest			skip	0					0
+258568	安東尼奧‧波利羅	Antonio Bolero	vendor	53.49,81.84		todo	0					0
+263349	詹姆士‧戰翼	James Battlewing	gossip,battlemaster	81.19,38.74		todo	0					0
+267118	吉爾伯特‧格雷	Gilbert Gray	quest	26.12,47.06		todo	0					0
+268511	貨單辦事員菲爾莫爾	Manifest Clerk Philmor	quest	30.49,28.75		todo	0					0
+268568	羅伊‧路威爾斯	Roy Lewells	quest	38.84,62.35		todo	0					0
+270581	費倫斯‧審視者	Fyrenz Vishonar	gossip,transmogrifier	47.96,84.60		todo	0					0
+277024	捷林奈克‧利剪	Jelinek Sharpshear	gossip,barber	61.44,64.94		todo	0					0
+278088	阿比蓋爾‧勞森	Abigail Lawson	quest	50.12,51.55		todo	0					0
+14991	阿拉索聯軍大使	League of Arathor Emissary	gossip,battlemaster	61.80,72.90		todo	0					0
+270112	賽菈‧威拉維	Saera Wirraway	quest	78.61,48.10		todo	0					0

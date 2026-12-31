@@ -1,0 +1,61 @@
+key	label_zh	parent	order	rule
+trainer	訓練師		10	trainer
+vendor	商人		20	vendor
+repair	修理		30	repair
+banker	銀行		40	banker
+auctioneer	拍賣場		50	auctioneer
+innkeeper	旅店		60	innkeeper
+flight	飛行管理員		70	flightmaster
+stable	獸欄管理員		80	stablemaster
+battlemaster	戰場軍官		90	battlemaster
+guild	公會和外袍		100	petitioner|tabard
+barber	理髮師		110	barber
+transmog	塑形師		120	transmogrifier
+spirit	靈魂醫者		130	spirithealer|spiritguide
+quest	任務		140	quest
+other	其他可對話的人		150	*
+tr_warrior	戰士訓練師	trainer	10	Warrior
+tr_paladin	聖騎士訓練師	trainer	20	Paladin|Church of the Holy Light
+tr_hunter	獵人訓練師	trainer	30	Hunter
+tr_rogue	盜賊訓練師	trainer	40	Rogue
+tr_priest	牧師訓練師	trainer	50	Priest
+tr_shaman	薩滿訓練師	trainer	60	Shaman
+tr_mage	法師訓練師	trainer	70	Mage
+tr_warlock	術士訓練師	trainer	80	Warlock
+tr_druid	德魯伊訓練師	trainer	90	Druid
+tr_portal	傳送門訓練師	trainer	100	Portal
+tr_pet	寵物訓練師	trainer	110	Pet Trainer
+tr_riding	騎術訓練師	trainer	120	Riding|Mechanostrider Pilot
+tr_weapon	武器大師	trainer	130	Weapon Master
+tr_alchemy	鍊金術	trainer	140	Alchem
+tr_blacksmithing	鍛造	trainer	150	Blacksmith|Armorsmith|Weaponsmith|Metalsmith|Armor Crafter|Weapon Crafter
+tr_enchanting	附魔	trainer	160	Enchant
+tr_engineering	工程學	trainer	170	Engineer
+tr_herbalism	草藥學	trainer	180	Herbalis
+tr_leatherworking	製皮	trainer	190	Leatherwork|Leathercraft
+tr_mining	採礦	trainer	200	Mining|Miner
+tr_skinning	剝皮	trainer	210	Skinn
+tr_tailoring	裁縫	trainer	220	Tailor
+tr_cooking	烹飪	trainer	230	Cook|Butcher
+tr_firstaid	急救	trainer	240	First Aid|Medic|Physician|Trauma Surgeon
+tr_fishing	釣魚	trainer	250	Fishing|Fisher
+tr_other	其他訓練師	trainer	900	*
+ve_tabard	外袍	vendor	10	Tabard
+ve_fireworks	煙火	vendor	20	Fireworks
+ve_quartermaster	軍需官和陣營物資	vendor	30	Quartermaster|Supply Officer|Morale Officer|Coin of Ancestry|Argent Dawn|Thorium Brotherhood
+ve_mount	坐騎	vendor	40	Breeder|Handler|Mount|Mechanostrider Merchant|Undead Horse|War Harness|Wintersaber
+ve_pet	寵物	vendor	50	kittens|Puppies|Cat Lady|Cockroach|Snake Vendor|Prairie Dog|Owl Trainer
+ve_demon	惡魔訓練師（術士寵物技能書）	vendor	60	Demon
+ve_bags	背包	vendor	70	Bag|Sacks|Basket
+ve_general	雜貨和商品	vendor	80	General|Trade Goods|Trade Supp|Tradesman|Tradeswoman|Merchant Supreme|Traveling Merchant|Traveling Salesman|Camp Trader|Undermine Trader|Venture Co. Merchant|Free Wheeling|Freewheeling
+ve_profession	專業技能材料和配方	vendor	90	Supplies|Supplier|Recipe|Alchem|Enchant|Engineer|Gearhead|Herbalis|Mining|Miner|Blacksmith|Tailoring|Leatherworking|Skinner|Fishing|Fisherman|Fisher|Tackle|Bait|Cooking|Florist|Book|Scribe|Skinning|Metalsmith
+ve_reagent	施法材料、毒藥和藥水	vendor	85	Reagent|Poison|Potion|Scroll|Arcane|Trinket|Magical|Mystic|Shady|Black Market
+ve_food	食物和飲料	vendor	110	Food|Drink|Baker|Bread|Butcher|Meat|Fruit|Apple|Cheese|Bartender|Barmaid|Waitress|Brewmaid|Wine|Vintner|Ale|Beverage|Pie|Mushroom|Fungus|Fish Merchant|Fish Vendor|Chef|Cook|Ice Cream|Treats|Merlot|Mustard|Innkeeper|Smokywood
+ve_weapon	武器和彈藥	vendor	120	Weapon|Blade|Sword|Axe|Mace|Staff|Staves|Dagger|Gun|Bow|Fletch|Ammunition|Ammo|Wand|Thrown
+ve_cloth	布甲和服飾	vendor	130	Cloth|Robe|Tailor|Hatter|Fashion|Dress|Cloak
+ve_leather	皮甲	vendor	140	Leather Armor|Leather Goods|Leatherworker|Cobbler
+ve_mail	鎖甲	vendor	150	Mail
+ve_heavy	重甲	vendor	160	Heavy Armor|Plate|Armorer|Armorsmith|Armor Crafter|Armorcrafter
+ve_shield	盾牌	vendor	170	Shield
+ve_armor	其他護甲	vendor	180	Armor
+ve_other	其他商人	vendor	900	*

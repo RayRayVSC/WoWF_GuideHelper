@@ -1,0 +1,11 @@
+map 1453
+scale 17.7 11.8
+mmscale 21.3
+mmscale_in 23.7
+p 51.3460 86.8092 run
+p 51.2068 86.8840 run
+p 51.0692 86.9672 run
+p 50.9372 87.0476 run narrow noedge
+p 50.8020 87.1312 run narrow noedge
+p 50.7384 87.1816 run narrow noedge
+p 50.6197 87.3295 run narrow noedge stop

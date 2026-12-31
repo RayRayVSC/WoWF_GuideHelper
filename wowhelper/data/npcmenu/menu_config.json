@@ -1,0 +1,27 @@
+{
+  "python_supervisor": true,
+  "enabled_maps": [
+    1453
+  ],
+  "compact_map": true,
+  "compact_incremental_snapshot": true,
+  "side": "A",
+  "default_action": "visit",
+  "page_size": 20,
+  "district_labels": {
+    "1453": {
+      "park": "花園（公園）"
+    }
+  },
+  "canal_own_district": true,
+  "warn_npcs": {
+    "15351": "warn_throne_room",
+    "263349": "warn_throne_room",
+    "14981": "warn_throne_room"
+  },
+  "interactive_stay_at_npc": true,
+  "interactive_keep_window": true,
+  "mesh_here_max_yd": 200,
+  "hold_npcs": {},
+  "browse_maps": []
+}
